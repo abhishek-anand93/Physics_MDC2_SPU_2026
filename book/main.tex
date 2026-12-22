@@ -1,0 +1,269 @@
+% ======================================================================
+%  ASTRONOMY AND ASTROPHYSICS -- Lecture Notes and Practice Book
+%  BPHYS-MDC-201, B.Sc. Physics (Major), Semester II (MDC)
+%  Independent study material based on the syllabus provided by
+%  Sardar Patel University, Mandi (not affiliated with or endorsed by SPU)
+%
+%  Compile with:  pdflatex main.tex  (run twice for cross-references)
+%  or:            latexmk -pdf main.tex
+% ======================================================================
+\documentclass[11pt,openany,twoside]{book}
+
+% ----------------------------- Page layout -----------------------------
+\usepackage[a4paper,twoside,inner=2.5cm,outer=2.0cm,top=2.6cm,bottom=2.4cm,headsep=0.6cm]{geometry}
+
+% ----------------------------- Fonts & encoding ------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{textcomp}
+
+% ----------------------------- Mathematics -----------------------------
+\usepackage{amsmath,amssymb}
+
+% ----------------------------- Graphics & colours ----------------------
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,%
+  decorations.pathmorphing,backgrounds,fit,angles,quotes}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% ----------------------------- Tables ----------------------------------
+\usepackage{booktabs,array,tabularx,multirow}
+
+% ----------------------------- Lists & headings ------------------------
+\usepackage{enumitem}
+\setlist{itemsep=1pt,parsep=1pt,topsep=3pt}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{caption}
+\usepackage{tocloft}
+
+% ----------------------------- Colours ---------------------------------
+\definecolor{spublue}{RGB}{16,48,96}
+\definecolor{spugold}{RGB}{183,132,34}
+\definecolor{spulight}{RGB}{237,242,250}
+
+% ----------------------------- Hyperlinks -------------------------------
+\let\cleardoublepage\clearpage
+\renewcommand{\bibname}{References and Further Resources}
+\usepackage{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=spublue,
+  urlcolor=spublue,
+  citecolor=spublue,
+  pdftitle={Astronomy and Astrophysics: A Conceptual Journey from the Night Sky to the Cosmos},
+  pdfauthor={Independent study resource; prepared with DeepSeek's deepseek-flash model via DeepSeek Harness},
+  pdfsubject={Independent lecture notes based on the syllabus of BPHYS-MDC-201, Sardar Patel University, Mandi},
+  bookmarksnumbered=true
+}
+
+% ----------------------------- Spacing ---------------------------------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\emergencystretch=2em
+
+% ----------------------------- Captions --------------------------------
+\captionsetup{font=small,labelfont={bf,color=spublue},labelsep=colon}
+
+% ----------------------------- Headers & footers -----------------------
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\itshape\leftmark}
+\fancyhead[RO]{\small\itshape\rightmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection.\ #1}}
+
+% ----------------------------- Chapter / section styling ---------------
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{spublue}}
+  {\large\MakeUppercase{\chaptertitlename}\ \thechapter}
+  {8pt}
+  {\LARGE}
+  [\vspace{6pt}{\color{spugold}\rule{\linewidth}{1.2pt}}]
+\titlespacing*{\chapter}{0pt}{-18pt}{28pt}
+
+\titleformat{\section}
+  {\normalfont\large\bfseries\color{spublue}}
+  {\thesection}{0.7em}{}
+\titleformat{\subsection}
+  {\normalfont\normalsize\bfseries\color{spublue!85!black}}
+  {\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries\itshape}
+  {\thesubsubsection}{0.6em}{}
+
+\titleformat{\part}[display]
+  {\centering\normalfont\bfseries\color{spublue}}
+  {\Large Part \thepart}
+  {18pt}
+  {\Huge}
+\titlespacing*{\part}{0pt}{40pt}{30pt}
+
+% ----------------------------- Contents styling -------------------------
+\renewcommand{\cfttoctitlefont}{\hfill\Huge\bfseries\color{spublue}}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftchapfont}{\bfseries}
+\renewcommand{\cftchappagefont}{\bfseries}
+\renewcommand{\cftpartfont}{\bfseries\color{spublue}}
+\renewcommand{\cftpartpagefont}{\bfseries\color{spublue}}
+\setlength{\cftbeforechapskip}{2pt}
+\setcounter{tocdepth}{1}
+
+% ----------------------------- Text boxes ------------------------------
+\newtcolorbox{objectives}{
+  enhanced,breakable,
+  colback=spublue!5,colframe=spublue,coltitle=white,
+  title={\sffamily\bfseries Learning Outcomes},
+  fonttitle=\bfseries,boxrule=0.6pt,arc=2mm,
+  left=3mm,right=3mm,top=2mm,bottom=2mm,
+  before upper={\small}
+}
+
+\newtcolorbox{keyidea}[1][Key idea]{
+  enhanced,breakable,
+  colback=spublue!3,colframe=spublue!75,coltitle=white,
+  title={#1},fonttitle=\bfseries,
+  boxrule=0.5pt,arc=2mm,left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm
+}
+
+\newtcolorbox{didyouknow}{
+  enhanced,breakable,
+  colback=spugold!8,colframe=spugold,coltitle=white,
+  title={Did You Know?},fonttitle=\bfseries,
+  boxrule=0.5pt,arc=2mm,left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm
+}
+
+\newtcolorbox[auto counter,number within=chapter]{worked}{
+  enhanced,breakable,
+  colback=spugold!4,colframe=spugold!90!black,coltitle=white,
+  title={Worked Example \thetcbcounter},fonttitle=\bfseries,
+  boxrule=0.5pt,arc=2mm,left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm
+}
+
+\newtcolorbox[auto counter,number within=chapter]{practice}{
+  enhanced,breakable,
+  colback=white,colframe=spublue!80,coltitle=white,
+  title={Practice Problems \thetcbcounter},fonttitle=\bfseries,
+  boxrule=0.6pt,arc=2mm,left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm
+}
+
+% A shaded box for short chapter-opening quotations
+\newtcolorbox{chapterquote}{
+  enhanced,breakable,
+  colback=white,colframe=white,
+  borderline west={2pt}{0pt}{spugold},
+  left=4mm,right=3mm,top=1mm,bottom=1mm,
+  fontupper=\itshape
+}
+
+% ----------------------------- Utility macros ---------------------------
+\newcommand{\degree}{\ensuremath{^\circ}}
+\newcommand{\AU}{\ensuremath{\,\mathrm{AU}}}
+\newcommand{\ly}{\ensuremath{\,\mathrm{ly}}}
+\newcommand{\pc}{\ensuremath{\,\mathrm{pc}}}
+\newcommand{\kms}{\ensuremath{\,\mathrm{km\,s^{-1}}}}
+\newcommand{\Msun}{\ensuremath{M_\odot}}
+\newcommand{\Lsun}{\ensuremath{L_\odot}}
+\newcommand{\Rsun}{\ensuremath{R_\odot}}
+\newcommand{\Teff}{\ensuremath{T_{\mathrm{eff}}}}
+\newcommand{\answer}[1]{\par\smallskip\noindent\textbf{Answer.} #1}
+
+% Shorthand for a table caption note
+\newcommand{\smalltable}[1]{\par\vspace{2pt}{\footnotesize #1}\par}
+
+% ======================================================================
+\begin{document}
+
+% ----------------------------- Title page ------------------------------
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[spublue] (current page.north west) rectangle ([yshift=-5.2cm]current page.north east);
+  \fill[spugold] ([yshift=-5.2cm]current page.north west) rectangle ([yshift=-5.33cm]current page.north east);
+  \node[white,anchor=north,font=\Large\bfseries] at ([yshift=-0.8cm]current page.north)
+       {LECTURE NOTES AND PRACTICE BOOK};
+  \node[white,anchor=north,font=\large] at ([yshift=-1.65cm]current page.north)
+       {BPHYS-MDC-201 \quad$\cdot$\quad B.Sc. Physics (Major) \quad$\cdot$\quad Semester II};
+  \node[white,anchor=north,font=\normalsize] at ([yshift=-2.35cm]current page.north)
+       {Multidisciplinary Course (MDC)};
+  \node[white,anchor=north,font=\normalsize] at ([yshift=-2.95cm]current page.north)
+       {Based on the syllabus provided by Sardar Patel University, Mandi};
+  \node[white,anchor=north,font=\small\itshape] at ([yshift=-3.55cm]current page.north)
+       {Open to students of all disciplines};
+\end{tikzpicture}
+
+\vspace*{6.2cm}
+{\color{spublue}\rule{\linewidth}{1pt}}\par
+\vspace{0.35cm}
+{\Huge\bfseries Astronomy and Astrophysics\par}
+\vspace{0.25cm}
+{\Large\itshape A Conceptual Journey from the Night Sky to the Cosmos\par}
+\vspace{0.35cm}
+{\color{spublue}\rule{\linewidth}{1pt}}\par
+\vspace{0.6cm}
+{\large Lecture Notes, Worked Examples, Practice Problems\\[2pt] and Formative Assignments\par}
+\vfill
+{\large\textbf{Course:} BPHYS-MDC-201 --- Astronomy and Astrophysics}\\[3pt]
+{\large 45 Lectures \quad$\cdot$\quad 3 Credits \quad$\cdot$\quad 30 Marks CCA + 70 Marks End-Semester}\\[3pt]
+{\large For the academic sessions 2026--27, 2027--28 and 2028--29}\\[8pt]
+{\small\itshape Independent, unofficial study material based on the syllabus provided by\\ Sardar Patel University, Mandi. Not affiliated with, sponsored by, or endorsed by the University.}\\[3pt]
+{\small Prepared with AI assistance: DeepSeek's \texttt{deepseek-flash} model via DeepSeek Harness 0.3.0-rc.4.}\par
+\vspace{0.7cm}
+\end{titlepage}
+
+\frontmatter
+
+% ----------------------------- About this edition ----------------------
+\input{front/edition}
+
+% ----------------------------- Preface ----------------------------------
+\input{front/preface}
+
+\clearpage
+\tableofcontents
+
+% ----------------------------- Main matter ------------------------------
+\mainmatter
+
+\part[The Sky and the Solar System]{The Sky and the Solar System\\[4pt]\large Unit I \textbullet\ 15 Lectures}
+\input{chapters/ch01}
+\input{chapters/ch02}
+\input{chapters/ch03}
+\input{chapters/ch04}
+
+\part[Telescopes and the Lives of Stars]{Telescopes and the Lives of Stars\\[4pt]\large Unit II \textbullet\ 15 Lectures}
+\input{chapters/ch05}
+\input{chapters/ch06}
+\input{chapters/ch07}
+\input{chapters/ch08}
+
+\part[Galaxies and Cosmology]{Galaxies and Cosmology\\[4pt]\large Unit III \textbullet\ 15 Lectures}
+\input{chapters/ch09}
+\input{chapters/ch10}
+\input{chapters/ch11}
+\input{chapters/ch12}
+
+% ----------------------------- Appendices ------------------------------
+\appendix
+\input{chapters/appA}
+\input{chapters/appB}
+
+% ----------------------------- References ------------------------------
+\backmatter
+\input{chapters/references}
+
+\end{document}

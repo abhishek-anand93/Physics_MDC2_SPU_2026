@@ -1,0 +1,304 @@
+\chapter{Light and Telescopes}
+\chaptermark{Light and Telescopes}
+\label{ch:light}
+
+\begin{chapterquote}
+``The history of astronomy is a history of receding horizons.''\\[2pt]
+--- Edwin P. Hubble
+\end{chapterquote}
+
+Almost everything we know about the universe comes from light and other electromagnetic radiation. Astronomy is therefore a science of remote sensing: we cannot visit a star, but we can analyse the light that reaches us. Telescopes are our principal instruments for collecting that light. In this chapter we learn what light is, how the electromagnetic spectrum is used in astronomy, how telescopes work, and why the biggest telescope is not always the one with the highest magnification.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item describe light as an electromagnetic wave and relate wavelength, frequency and colour;
+  \item explain why different regions of the electromagnetic spectrum reveal different aspects of the universe;
+  \item describe refracting and reflecting telescopes and compare their advantages;
+  \item explain magnification, light-gathering power and resolving power, and calculate simple values;
+  \item explain why the Earth's atmosphere blocks some wavelengths and why space telescopes are used.
+\end{itemize}
+\end{objectives}
+
+\section{Light as an electromagnetic wave}
+
+Light is an \emph{electromagnetic wave}: it consists of oscillating electric and magnetic fields travelling through space at the speed of light, $c\approx3.0\times10^8$~m\,s$^{-1}$. A wave is characterised by its \emph{wavelength} $\lambda$ (the distance between successive crests) and its \emph{frequency} $f$ (the number of cycles per second). They are related by
+\[
+c=\lambda f.
+\]
+Visible light has wavelengths from about 400~nm (violet) to 700~nm (red); 1~nm $=10^{-9}$~m. Red light has longer wavelength and lower frequency than blue light. The colours of the rainbow, in order of increasing wavelength, are violet, blue, green, yellow, orange and red.
+
+Light also behaves as a stream of particles called \emph{photons}. A photon carries energy $E=hf$, where $h$ is Planck's constant. This dual wave--particle nature is one of the central lessons of modern physics. For astronomy, the wave picture is most useful for understanding diffraction and colour, while the photon picture is useful for understanding detectors and the energy carried by radiation.
+
+The intensity of light from a point source decreases as the inverse square of distance: moving twice as far away makes the source four times dimmer. This is why distant stars look faint even if they are very luminous. It is also why astronomers prefer larger telescopes: a larger collecting area gathers more photons and lets us see fainter objects.
+
+\begin{worked}
+Green light has a wavelength of about $550$~nm. What is its frequency?
+\[
+f=\frac{c}{\lambda}=\frac{3.0\times10^8\ \mathrm{m\,s^{-1}}}{550\times10^{-9}\ \mathrm{m}}\approx5.5\times10^{14}\ \mathrm{Hz}.
+\]
+So green light oscillates about 550 trillion times per second.
+\end{worked}
+
+\section{The electromagnetic spectrum}
+
+The electromagnetic spectrum is the full range of wavelengths, from gamma rays with wavelengths smaller than a nucleus to radio waves with wavelengths of metres or kilometres. In astronomy, different bands reveal different physical processes and different types of object:
+
+\begin{itemize}
+  \item \textbf{Gamma rays} ($\lambda<0.01$~nm) are produced by the most energetic events: supernovae, neutron stars, black hole jets and the Big Bang. They are absorbed by the atmosphere.
+  \item \textbf{X-rays} (0.01--10~nm) come from hot gas at millions of kelvin, such as the coronae of stars, supernova remnants and accretion disks around black holes. The atmosphere blocks X-rays.
+  \item \textbf{Ultraviolet} (10--400~nm) comes from hot stars and high-energy processes. Most UV is absorbed by the ozone layer.
+  \item \textbf{Visible light} (400--700~nm) is produced by stars, galaxies and reflection nebulae. The atmosphere is transparent to visible light, which is why astronomy began with the eye.
+  \item \textbf{Infrared} (0.7~$\mu$m--1~mm) is emitted by cool objects: dust, planets, brown dwarfs and distant galaxies redshifted by expansion. Much of it is absorbed by water vapour in the atmosphere, though some windows exist at high, dry sites.
+  \item \textbf{Microwaves} (1~mm--1~m) include the cosmic microwave background and emission from cold molecular clouds. Radio and microwave windows allow ground-based observations.
+  \item \textbf{Radio waves} (longer than about 1~m) reveal cold hydrogen gas, pulsars, radio galaxies and the cosmic microwave background at longer wavelengths. The atmosphere is largely transparent to radio waves, although human-made interference is a growing problem.
+\end{itemize}
+
+Figure~\ref{fig:emspectrum} summarises the spectrum. The key point is that the universe is not visible only in the narrow range our eyes detect. Each wavelength band is a different ``window'' onto the same objects, and combining the views gives a far richer picture than any single band. Modern astronomy is therefore \emph{multi-wavelength} astronomy.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\scriptsize]
+  \def\w{1.7}
+  \fill[violet!70] (0,0) rectangle (1*\w,0.6);
+  \fill[blue!65] (1*\w,0) rectangle (2*\w,0.6);
+  \fill[cyan!55] (2*\w,0) rectangle (3*\w,0.6);
+  \fill[green!45!black] (3*\w,0) rectangle (4*\w,0.6);
+  \fill[orange!80] (4*\w,0) rectangle (5*\w,0.6);
+  \fill[brown!45] (5*\w,0) rectangle (6*\w,0.6);
+  \fill[gray!35] (6*\w,0) rectangle (7*\w,0.6);
+  \draw (0,0) rectangle (7*\w,0.6);
+  \foreach \i in {1,...,6} \draw (\i*\w,0) -- (\i*\w,0.6);
+  \node[anchor=south] at (0.5*\w,0.65) {$\gamma$-ray};
+  \node[anchor=south] at (1.5*\w,0.65) {X-ray};
+  \node[anchor=south] at (2.5*\w,0.65) {UV};
+  \node[anchor=south] at (3.5*\w,0.65) {Visible};
+  \node[anchor=south] at (4.5*\w,0.65) {Infrared};
+  \node[anchor=south] at (5.5*\w,0.65) {Microwave};
+  \node[anchor=south] at (6.5*\w,0.65) {Radio};
+  \node[font=\tiny] at (0.5*\w,-0.35) {$<0.01$ nm};
+  \node[font=\tiny] at (1.5*\w,-0.35) {$0.01$--$10$ nm};
+  \node[font=\tiny] at (2.5*\w,-0.35) {$10$--$400$ nm};
+  \node[font=\tiny] at (3.5*\w,-0.35) {$400$--$700$ nm};
+  \node[font=\tiny] at (4.5*\w,-0.35) {$0.7$ $\mu$m--$1$ mm};
+  \node[font=\tiny] at (5.5*\w,-0.35) {$1$ mm--$1$ m};
+  \node[font=\tiny] at (6.5*\w,-0.35) {$>1$ m};
+\end{tikzpicture}
+\caption{The electromagnetic spectrum, shown schematically and not to scale. The visible band is a tiny part of the whole. Wavelengths increase and frequencies decrease from left to right.}
+\label{fig:emspectrum}
+\end{figure}
+
+\subsection{Spectra and what they tell us}
+
+A \emph{spectrum} is the distribution of light intensity with wavelength. In the 19th century, astronomers discovered that stars have dark absorption lines superimposed on a continuous spectrum. Each chemical element produces a unique pattern of lines, like a fingerprint. By matching stellar spectra with laboratory spectra, astronomers can determine the composition of stars, their temperature, density and motion. This is how we know that the Sun is mostly hydrogen and helium, and that stars contain heavy elements forged in earlier generations of stars.
+
+The \emph{Doppler effect} shifts spectral lines when a source moves relative to the observer. A source moving toward us has its lines shifted to shorter wavelengths (\emph{blueshift}); a source moving away has them shifted to longer wavelengths (\emph{redshift}). The same principle applies to light from galaxies and is the basis of Hubble's law (Chapter~11). Thermal motion of gas also broadens spectral lines, giving information about temperature and turbulence.
+
+\begin{keyidea}[Why many wavelengths?]
+Each band of the electromagnetic spectrum is produced by different physical processes and is blocked by the atmosphere to different degrees. Combining radio, infrared, visible, ultraviolet, X-ray and gamma-ray observations reveals the full picture of objects ranging from cold dust clouds to million-degree gas and black hole jets.
+\end{keyidea}
+
+\begin{worked}
+Light from a distant galaxy shows a spectral line that normally has wavelength $500$~nm at a wavelength of $505$~nm. Is the galaxy moving toward us or away from us?
+
+\textbf{Solution.} The wavelength has increased by $5$~nm, so the line is redshifted. The galaxy must be moving away from us. (In cosmology, the redshift is due to the expansion of space, but the qualitative result is the same: longer wavelength means receding.)
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is an electromagnetic wave? Relate wavelength, frequency and speed of light.
+  \item Which has higher frequency, red light or blue light? Which has more energy per photon?
+  \item Arrange these in order of increasing wavelength: visible, X-ray, radio, ultraviolet, infrared, gamma ray.
+  \item Why do astronomers build telescopes that observe in radio and X-ray bands as well as visible light?
+  \item What is a spectrum? What can stellar absorption lines tell us?
+  \item Explain the Doppler effect for light. What is a redshift?
+  \item Why does the intensity of light fall as the square of the distance?
+  \item Why is the atmosphere transparent to visible light but opaque to X-rays?
+  \item A star is moving toward the Earth. Would its spectral lines be shifted to the red or the blue?
+\end{enumerate}
+\end{practice}
+
+\section{Refracting telescopes}
+
+A \emph{refracting telescope} uses lenses to collect and focus light. The main lens, called the \emph{objective}, forms an image of a distant object at its focal plane. A second, smaller lens, the \emph{eyepiece}, magnifies this image for the eye. The angular magnification is
+\[
+M=\frac{f_{\mathrm{objective}}}{f_{\mathrm{eyepiece}}},
+\]
+where $f$ denotes focal length. For example, an objective of focal length 1000~mm and an eyepiece of focal length 25~mm give a magnification of $1000/25=40\times$. The image is inverted in a simple refractor, which does not matter for astronomy but is inconvenient for terrestrial viewing.
+
+The refractor has a long history. Galileo's first telescopes, made in 1609--1610, used a small objective lens and a diverging eyepiece, and dramatically changed our view of the Solar System by revealing the moons of Jupiter, the phases of Venus, the mountains of the Moon and the stars of the Milky Way. Larger refractors followed, including the 19th-century Yerkes refractor with a 102~cm lens. But refractors have serious limitations:
+
+\begin{itemize}
+  \item \emph{Chromatic aberration.} A simple lens bends different colours by different amounts, producing coloured fringes around images. This can be partly corrected by using two or more lenses of different glass types, but not perfectly over a wide wavelength range.
+  \item \emph{Weight and sag.} A large lens can only be supported around its rim, so it sags under its own weight. This limits practical refracting telescopes to about one metre in diameter.
+  \item \emph{Absorption.} Light must pass through the glass, which absorbs some wavelengths, especially in the ultraviolet and infrared.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth,font=\scriptsize,scale=0.95]
+  % (a) refractor
+  \begin{scope}
+    \draw[thick] (-3.0,-0.75) -- (1.6,-0.75);
+    \draw[thick] (-3.0,0.75) -- (1.6,0.75);
+    \draw[fill=cyan!20] (-2.8,-0.85) rectangle (-2.65,0.85);
+    \draw[fill=cyan!20] (1.35,-0.35) rectangle (1.45,0.35);
+    \foreach \y in {-0.55,0.55} {
+      \draw[->] (-4.1,\y) -- (-2.9,\y);
+    }
+    \draw[orange!85!black] (-2.65,0.8) -- (0.25,0);
+    \draw[orange!85!black] (-2.65,-0.8) -- (0.25,0);
+    \draw[orange!85!black] (0.25,0) -- (1.35,0.3);
+    \draw[orange!85!black] (0.25,0) -- (1.35,-0.3);
+    \draw[->] (1.5,0) -- (2.5,0);
+    \node[above] at (-2.72,0.95) {Objective lens};
+    \node[above] at (1.40,0.95) {Eyepiece};
+    \node at (-0.6,-1.6) {(a)};
+  \end{scope}
+  % (b) reflector
+  \begin{scope}[xshift=6.2cm]
+    \draw[thick] (-3.0,-0.75) -- (2.0,-0.75);
+    \draw[thick] (-3.0,0.75) -- (2.0,0.75);
+    \draw[very thick] (1.9,-0.85) .. controls (2.45,-0.5) and (2.45,0.5) .. (1.9,0.85);
+    % diagonal secondary
+    \draw[thick,fill=gray!40] (-0.35,0.15) -- (-0.15,0.35) -- (-0.05,0.25) -- (-0.25,0.05) -- cycle;
+    \foreach \y in {-0.55,0.55} {
+      \draw[->] (-4.1,\y) -- (-2.9,\y);
+    }
+    % rays to primary and back to focus
+    \draw[orange!85!black] (-2.9,0.55) -- (2.05,0.55);
+    \draw[orange!85!black] (-2.9,-0.55) -- (2.05,-0.55);
+    \draw[orange!85!black] (2.05,0.55) -- (-0.05,0.05);
+    \draw[orange!85!black] (2.05,-0.55) -- (-0.05,-0.05);
+    \draw[orange!85!black] (-0.2,0.2) -- (-0.9,-0.75);
+    \draw[->] (-0.85,-0.75) -- (-1.0,-1.0) node[below] {To eyepiece};
+    \node[above] at (2.15,0.95) {Primary mirror};
+    \node[above left] at (-0.15,0.42) {Secondary};
+    \node at (-0.6,-1.6) {(b)};
+  \end{scope}
+\end{tikzpicture}
+\caption{Schematic diagrams of (a) a refracting telescope, with objective lens and eyepiece, and (b) a reflecting telescope, with a curved primary mirror and a small secondary mirror that directs light to the eyepiece. Ray paths and proportions are schematic; real telescopes use more complex optics.}
+\label{fig:telescopes}
+\end{figure}
+
+\begin{worked}
+A refracting telescope has an objective of focal length $1200$~mm and an eyepiece of focal length $20$~mm. What is its angular magnification? If the eyepiece is replaced by one of focal length $10$~mm, what happens to the magnification and to the field of view?
+
+\textbf{Solution.} $M=1200/20=60\times$. With a 10~mm eyepiece, $M=1200/10=120\times$: the magnification doubles. Higher magnification makes the object look larger but shows a smaller field of view and a dimmer image, and it magnifies atmospheric blur. Magnification is therefore not the only measure of a telescope's quality.
+\end{worked}
+
+\section{Reflecting telescopes}
+
+A \emph{reflecting telescope} uses a curved mirror, called the \emph{primary mirror}, to collect and focus light. The most common designs are the \emph{Newtonian} reflector, in which a flat diagonal secondary mirror directs the converging beam to an eyepiece at the side of the tube, and the \emph{Cassegrain} reflector, in which a convex secondary mirror reflects the light back through a hole in the primary mirror to an eyepiece at the rear. Large professional telescopes often use Cassegrain or Nasmyth configurations, with instruments attached at the focus.
+
+Reflectors have several advantages over refractors:
+
+\begin{itemize}
+  \item A mirror has no chromatic aberration: all wavelengths are reflected equally.
+  \item A mirror can be supported from behind over its entire area, so it can be made much larger than a lens. Modern telescope mirrors are several metres across; the James Webb Space Telescope\footnote{JWST is named after James E. Webb, NASA administrator during the Apollo era.} uses 18 hexagonal gold-coated beryllium segments to make a 6.5~m primary mirror, and the European Extremely Large Telescope is designed with a 39~m segmented mirror.
+  \item Mirrors can be lightweighted, actively controlled and made from low-expansion materials, reducing thermal distortion.
+\end{itemize}
+
+The disadvantages include the obstruction caused by the secondary mirror and its supports, which slightly reduces light and produces diffraction spikes; the need for precise alignment (collimation); and the fact that mirrors require periodic recoating. For most professional and amateur astronomy, however, the reflector is the instrument of choice.
+
+\begin{keyidea}[Why big mirrors?]
+A telescope's most important property is its aperture (the diameter of the objective lens or primary mirror). A larger aperture collects more light and resolves finer detail. Magnification is comparatively easy to increase with eyepieces; aperture is not.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item Describe the difference between a refracting and a reflecting telescope.
+  \item What are the advantages of a reflecting telescope over a refracting one?
+  \item What is chromatic aberration? Why do refractors suffer from it but reflectors do not?
+  \item A telescope has an objective focal length of 1500~mm and an eyepiece of 15~mm. What is its magnification?
+  \item Why is the secondary mirror of a reflector a nuisance? How is its effect minimized?
+  \item What is the famous 6.5~m space telescope with hexagonal mirror segments, and why are the segments gold-coated?
+  \item Why can mirrors be made larger than lenses?
+  \item What does ``collimation'' mean for a reflecting telescope?
+\end{enumerate}
+\end{practice}
+
+\section{What makes a telescope good?}
+
+Three properties determine the performance of a telescope:
+
+\subsection{Light-gathering power}
+
+The amount of light a telescope collects is proportional to the area of its aperture, and hence to the square of its diameter: $A\propto D^2$. A 2~m telescope collects $(2/0.25)^2=64$ times as much light as a 25~cm telescope, and about $(2/0.007)^2\approx8\times10^4$ times as much as a 7~mm dark-adapted eye. This is why large telescopes can see extremely faint galaxies and quasars. Astronomers measure brightness on a logarithmic magnitude scale (Chapter~6): each factor of 100 in brightness is 5 magnitudes.
+
+\subsection{Resolving power}
+
+The \emph{resolving power} is the smallest angular separation at which two point sources can be distinguished. Because of diffraction, a telescope of aperture $D$ observing at wavelength $\lambda$ has a theoretical minimum angular resolution, the \emph{Rayleigh limit},
+\[
+\theta\approx1.22\frac{\lambda}{D}\quad\text{radians}.
+\]
+The larger the aperture and the shorter the wavelength, the better (smaller) the resolution. In visible light ($\lambda\approx550$~nm), a 10~cm telescope has $\theta\approx1.4$~arcseconds; a 2.4~m telescope such as Hubble has about $0.06$~arcseconds. A human eye with a 7~mm pupil has a theoretical limit of about 20~arcseconds, though in practice the eye's resolution is closer to 1~arcminute because of the retina and optical imperfections.
+
+\begin{worked}
+Calculate the Rayleigh resolution of a 10~cm telescope at a wavelength of $550$~nm. Express your answer in arcseconds.
+
+\textbf{Solution.}
+\[
+\theta=1.22\frac{550\times10^{-9}\ \mathrm{m}}{0.10\ \mathrm{m}}
+=6.7\times10^{-6}\ \mathrm{rad}.
+\]
+Since 1~rad $=206{,}265$ arcseconds, $\theta\approx1.4$ arcseconds. This is about the size of a baseball at a distance of 10~km.
+\end{worked}
+
+\subsection{Atmospheric seeing and adaptive optics}
+
+For ground-based telescopes, the atmosphere is a limiting factor. Turbulence in the air makes star images shimmer and broadens them to typically $0.5$--$1.5$ arcseconds (the ``seeing''), far worse than the diffraction limit of a large telescope. Observatories are therefore built on high mountains in dry, stable locations (Mauna Kea in Hawaii, the Atacama Desert in Chile, the Canary Islands, and Hanle in Ladakh, India), where the air is thin and steady. \emph{Adaptive optics} uses deformable mirrors and a reference star (natural or artificial laser guide star) to measure and correct atmospheric distortions many times per second, often achieving resolutions close to the diffraction limit. In space, there is no atmosphere at all, which is why the Hubble and James Webb telescopes produce such sharp images.
+
+\subsection{Detectors and instruments}
+
+The human eye is a poor detector for astronomy: it cannot accumulate light over long exposures, and it is insensitive to many wavelengths. Modern telescopes use electronic detectors such as charge-coupled devices (CCDs) and infrared arrays, which can record millions of pixels, accumulate light for hours, and measure brightness with high precision. Behind the telescope, instruments such as cameras, spectrographs (which disperse light into a spectrum), photometers and polarimeters extract different kinds of information. The design of a modern observatory is therefore a system problem: telescope, mount, adaptive optics, detectors and software all work together.
+
+A telescope also needs a mount that can track the sky as the Earth rotates. Altitude--azimuth mounts are simple and strong but require computer control to compensate for the sky's rotation; equatorial mounts are aligned with the celestial pole and track with a single rotation. Modern large telescopes use alt-az mounts with sophisticated control systems.
+
+\begin{worked}
+How much more light does a 4~m telescope collect than a 0.5~m telescope? How does its theoretical resolution compare at the same wavelength?
+
+\textbf{Solution.} The collecting area ratio is $(4/0.5)^2=64$: the 4~m telescope collects 64 times as much light. The resolution scales as $1/D$, so the 4~m telescope has $4/0.5=8$ times finer theoretical resolution.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What are the three main properties that determine a telescope's performance? Explain each.
+  \item Why is a larger aperture better for seeing faint objects?
+  \item How does resolving power depend on aperture and wavelength?
+  \item Calculate the theoretical resolution of a 2~m telescope at 550~nm.
+  \item What is atmospheric seeing? Why do observatories prefer high, dry sites?
+  \item What is adaptive optics? What problem does it solve?
+  \item Why are electronic detectors better than the human eye for astronomy?
+  \item Why is magnification not the most important property of a telescope?
+  \item Compare the light-gathering power of a 10~m and a 1~m telescope.
+  \item Why do space telescopes have an advantage over ground-based telescopes?
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item Light is an electromagnetic wave with $c=\lambda f$; visible light spans about 400--700~nm. It also behaves as photons of energy $hf$.
+  \item The electromagnetic spectrum includes gamma rays, X-rays, ultraviolet, visible, infrared, microwaves and radio waves. Different bands reveal different physical processes, and the atmosphere is transparent only in visible and radio windows (with some infrared windows).
+  \item Refracting telescopes use lenses; they suffer from chromatic aberration and size limits. Reflecting telescopes use mirrors, avoid chromatic aberration, and can be made much larger.
+  \item A telescope's performance depends on light-gathering power ($\propto D^2$), resolving power ($\theta\approx1.22\lambda/D$) and the quality of the site and detectors. Magnification alone is not a measure of quality.
+  \item The atmosphere blurs images (seeing), and space telescopes avoid this completely. Adaptive optics can correct much of the blur.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Electromagnetic wave}, \textbf{wavelength}, \textbf{frequency}, \textbf{photon}, \textbf{spectrum}, \textbf{absorption line}, \textbf{Doppler effect}, \textbf{redshift}, \textbf{blueshift}, \textbf{refracting telescope}, \textbf{objective lens}, \textbf{eyepiece}, \textbf{magnification}, \textbf{chromatic aberration}, \textbf{reflecting telescope}, \textbf{primary mirror}, \textbf{secondary mirror}, \textbf{Cassegrain}, \textbf{Newtonian}, \textbf{aperture}, \textbf{light-gathering power}, \textbf{resolving power}, \textbf{Rayleigh limit}, \textbf{seeing}, \textbf{adaptive optics}, \textbf{CCD}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 5.1.} (1) Electromagnetic wave: oscillating electric and magnetic fields; $c=\lambda f$. (2) Blue has higher frequency and higher photon energy. (3) Gamma, X-ray, ultraviolet, visible, infrared, radio. (4) Because different bands reveal different objects and processes, and many are blocked by the atmosphere. (5) Spectrum: intensity versus wavelength; absorption lines identify composition, temperature and motion. (6) Doppler effect: wavelength changes with relative motion; redshift means receding. (7) Because the same light is spread over a sphere of area $4\pi d^2$. (8) The atmosphere absorbs high-energy photons; visible light passes through the ``visible window''. (9) Blue (blueshift).
+
+\textbf{Practice Problems 5.2.} (1) A refractor uses lenses; a reflector uses mirrors. (2) No chromatic aberration, can be supported from behind, can be made much larger, lighter for the aperture. (3) Chromatic aberration is the wavelength-dependent focusing of a lens; mirrors reflect all wavelengths equally. (4) $M=1500/15=100\times$. (5) The secondary mirror and its support block some light and produce diffraction spikes; designed as small as possible. (6) JWST; gold coating improves reflectivity in the infrared. (7) A mirror can be supported across its entire back, while a lens can only be supported at its edge. (8) Collimation is the precise alignment of the mirror(s) and optical axis.
+
+\textbf{Practice Problems 5.3.} (1) Aperture (light gathering and resolution), resolving power, and detector/site quality. (2) Larger aperture collects more photons, allowing fainter objects to be detected. (3) $\theta\propto\lambda/D$: larger aperture and shorter wavelength give finer resolution. (4) $\theta=1.22(550\times10^{-9})/2=3.4\times10^{-7}$~rad $\approx0.07$~arcsec. (5) Seeing is blurring by atmospheric turbulence; high dry sites have less turbulence and water vapour. (6) Adaptive optics corrects atmospheric distortions with a deformable mirror and a reference star. (7) CCDs have high quantum efficiency, linear response, wide dynamic range and can integrate over long exposures. (8) Magnification can be increased by changing eyepieces, but cannot create detail beyond the aperture's resolution limit. (9) $(10/1)^2=100$ times. (10) Space telescopes avoid atmospheric absorption, turbulence and light pollution, and can observe UV, X-rays and parts of the infrared.
+
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos}, chapters on light, telescopes and the electromagnetic spectrum.
+  \item NASA's \emph{Hubble} and \emph{James Webb Space Telescope} websites for images and instrument descriptions.
+  \item ESO, \emph{The Extremely Large Telescope} pages; GMRT and AstroSat pages of NCRA/ISRO.
+  \item B.~W. Carroll and D.~A. Ostlie, \emph{An Introduction to Modern Astrophysics}, Chapter 5 on light and telescopes.
+\end{itemize}

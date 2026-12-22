@@ -1,0 +1,120 @@
+SPU Mandi – B.Sc. Physics (Major)                                                        Physics Curriculum
+
+
+2    BPHYS-MDC-201: Astronomy and Astrophysics
+
+     Course Details                        Value
+     Institution                           Sardar Patel University (SPU), Mandi
+     Program                               B.Sc. Physics (Major)
+     Course Title                          Astronomy and Astrophysics
+     Course Code                           BPHYS-MDC-201
+     Semester / Type                       II | Multidisciplinary Course (MDC)
+     Credits                               03
+     Duration / Contact Hours              45 Lectures
+     Eligibility                           Open to all disciplines.
+     Total Marks / Pass Marks              100 | 40
+     End Semester Examination              70 Marks (3 Hours)
+     CCA                                   30 Marks
+
+
+Course Description
+Have you ever looked up at a clear night sky and wondered what you were seeing? This course is an
+invitation to understand the universe — from the Moon and planets visible to the naked eye, to distant
+galaxies billions of light-years away. The approach is entirely conceptual and descriptive; no advanced
+mathematics is used. Students develop the ability to read the night sky, understand how astronomers
+study the cosmos, and appreciate the grand story of how the universe formed and evolved — from
+the Big Bang to the search for life on other worlds. The course also celebrates India’s remarkable
+astronomical heritage, from the ancient astronomer Aryabhata and the Jantar Mantar observatories to
+ISRO’s modern missions and the AstroSat space telescope.
+
+Course Outcomes
+On completion, students will be able to:
+    1. Describe the celestial sphere, the daily and yearly motions of the sky, and explain in everyday
+       language why seasons change, what causes eclipses, and how calendars are constructed.
+    2. Outline the structure of the solar system and describe the distinctive features of each planet, along
+       with the roles of moons, comets, and asteroids, and the origin of the solar system.
+    3. Explain how telescopes and the different regions of the electromagnetic spectrum (radio, infrared,
+       ultraviolet, X-ray) are used to study the universe, and how astronomers measure the distances and
+       brightnesses of stars.
+    4. Describe how stars are born, how they shine, how they age, and what they leave behind, including
+       white dwarfs, neutron stars, pulsars, and black holes.
+    5. Discuss the Milky Way and the variety of galaxies; the expanding universe, the Big Bang, and the
+       cosmic microwave background; the ideas of dark matter and dark energy; exoplanets; and India’s
+       contributions to astronomy.
+
+Theory Syllabus
+Unit I: The Sky and the Solar System (15 Lectures)
+     • Understanding the Sky: The celestial sphere; constellations and the zodiac. Altitude–azimuth
+       and equatorial coordinate systems (qualitative). Diurnal and annual motion of the sky; phases
+
+                                                      26
+SPU Mandi – B.Sc. Physics (Major)                                                        Physics Curriculum
+
+
+      of the Moon; solar and lunar eclipses; cause of the seasons. Why the Northern and Southern
+      hemispheres have opposite seasons. Timekeeping: sidereal and solar day; the basis of calendars;
+      India’s traditional lunisolar calendar.                                              (8 Lectures)
+    • The Solar System: The Sun as a typical star — composition, energy, and sunspots. Terrestrial
+      and Jovian planets and their main features, with everyday comparisons. Kepler’s laws of planetary
+      motion (qualitative, conceptual). Moons, asteroids, comets, meteors, and meteorites; the differ-
+      ence between a meteor and a meteorite. Formation of the solar system: the nebular hypothesis
+      (qualitative).                                                                       (7 Lectures)
+
+Unit II: Telescopes and the Lives of Stars (15 Lectures)
+    • Tools of Astronomy: The electromagnetic spectrum in astronomy — why different “eyes” re-
+      veal different universes. Refracting and reflecting telescopes; magnification and resolving power
+      (qualitative). Radio, infrared, ultraviolet, and X-ray astronomy; space telescopes (Hubble, James
+      Webb). India’s GMRT and AstroSat. Measuring the sky: apparent and absolute magnitude scale;
+      stellar parallax and the measurement of distance.                                       (7 Lectures)
+    • Stars and Their Lives: Brightness, colour, temperature, and spectral classification of stars (OBAFGKM,
+      qualitative); the Hertzsprung–Russell diagram. Stellar energy from nuclear fusion (qualitative).
+      The life cycle of stars: birth in nebulae, the main sequence, red giants, white dwarfs, supernovae,
+      neutron stars, pulsars, and black holes (qualitative). Cosmic recycling: how the atoms in our bod-
+      ies were forged in stars.                                                               (8 Lectures)
+
+Unit III: Galaxies and Cosmology (15 Lectures)
+    • Galaxies and the Universe: The Milky Way and our place in it; the interstellar medium and
+      stellar nurseries. Types of galaxies: spiral, elliptical, and irregular; galaxy clusters and the large-
+      scale structure of the universe (the “cosmic web”); the idea of dark matter (qualitative).
+                                                                                                (8 Lectures)
+    • Cosmology and Modern Topics: The expanding universe and Hubble’s law (qualitative); the
+      Big Bang and the cosmic microwave background; the idea of dark energy and the accelerating
+      universe. Exoplanets, the habitable zone, and the search for life beyond Earth. Indian contribu-
+      tions to astronomy: Aryabhata, the Jantar Mantar observatories, ISRO, GMRT, AstroSat, and the
+      Chandrayaan and Aditya-L1 missions.                                                       (7 Lectures)
+
+Suggested Activities / Demonstrations
+Optional, non-examined activities that may be used within lecture hours. Several require no equipment.
+    • Identify major constellations and planets using a printed star chart or a free sky-map app (e.g.
+      Stellarium).
+    • Observe and sketch the Moon’s phases every few days over a month.
+    • Use a small telescope or binoculars to view the Moon’s craters, Jupiter’s moons, or sunspots (with
+      proper solar filter).
+    • Build a scale model of the solar system on the campus grounds.
+    • Plot a simple Hertzsprung–Russell diagram from supplied star data.
+    • Watch a NASA or ISRO documentary and write a brief reflection on one surprising fact.
+    • Use a free online tool (e.g. NASA Eyes on the Solar System) to compare two planets of your
+      choice.
+
+Recommended References
+    • J. M. Pasachoff and A. Filippenko, The Cosmos: Astronomy in the New Millennium, Cambridge
+      University Press.
+
+                                                    27
+SPU Mandi – B.Sc. Physics (Major)                                               Physics Curriculum
+
+
+    • N. DeGrasse Tyson, Astrophysics for People in a Hurry, Norton (popular reading; recommended
+      for non-science students).
+    • P. G. Hewitt, Conceptual Physics, Pearson (selected chapters on light, gravity, and nuclear energy).
+    • B. W. Carroll and D. A. Ostlie, An Introduction to Modern Astrophysics, Pearson (selected quali-
+      tative sections).
+    • K. S. Krishnasamy, Astrophysics: A Modern Perspective, New Age International.
+    • Carl Sagan, Cosmos: A Personal Voyage (book/TV series, popular reading).
+    • NASA and ISRO educational web resources (www.nasa.gov; www.isro.gov.in); Stellarium (www.stellarium.org).
+
+
+
+
+                                               28
+

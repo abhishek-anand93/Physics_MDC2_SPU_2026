@@ -1,0 +1,277 @@
+\chapter{The Moon, Eclipses, Seasons and Timekeeping}
+\chaptermark{The Moon, Eclipses, Seasons and Timekeeping}
+\label{ch:moon}
+
+\begin{chapterquote}
+``The Moon is the first milestone on the road to the stars.''\\[2pt]
+--- Arthur C. Clarke
+\end{chapterquote}
+
+The Moon is our nearest neighbour in space and the only other world humans have visited. Its changing phases have been used to mark time for millennia, and its gravity raises the tides. In this chapter we follow the Moon through its monthly cycle, see why eclipses happen only occasionally, explain the origin of the seasons, and discover how the motions of the Earth and Moon shape our clocks and calendars. The ideas here are simple, but they correct some very common misconceptions.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item describe the Moon's motion and explain why it always shows us the same face;
+  \item name and sequence the phases of the Moon and relate them to its position relative to the Sun;
+  \item explain the geometry of solar and lunar eclipses and why they do not occur every month;
+  \item explain the cause of the seasons and why the two hemispheres experience opposite seasons;
+  \item distinguish the sidereal and solar day and explain the basis of lunar, solar and lunisolar calendars, including India's traditional Panchang.
+\end{itemize}
+\end{objectives}
+
+\section{The Moon's orbit and its locked face}
+
+The Moon orbits the Earth at an average distance of about $384{,}400$~km, which is roughly 30 times the diameter of the Earth. Light from the Moon takes about $1.3$~seconds to reach us. The Moon's diameter is $3474$~km, about one quarter of the Earth's, and its mass is about $1/81$ of the Earth's. Because it is relatively large compared with its parent planet, the Earth--Moon system is sometimes described as a ``double planet''.
+
+The Moon takes about $27.3$~days to complete one orbit relative to the stars. This is the \emph{sidereal month}. However, the phases of the Moon repeat every $29.5$~days. This longer interval is the \emph{synodic month}, or lunation. The difference arises because the Earth moves around the Sun while the Moon orbits the Earth. After one sidereal revolution the Moon is back in the same direction relative to the stars, but the Sun has moved eastward, so the Moon needs about two more days to return to the same position relative to the Sun (for example, from one new moon to the next).
+
+The Moon rotates on its own axis once in the same time that it takes to orbit the Earth: about $27.3$~days. This is called \emph{synchronous rotation}. As a result, the same hemisphere of the Moon always faces the Earth; we never see the ``far side'' from the ground. This is not because the Moon does not rotate---it does---but because its rotation period exactly matches its orbital period. The far side was first photographed by the Soviet Luna~3 spacecraft in 1959, and it is not darker than the near side; it simply faces away from us. Small {\em libration} effects, caused by the Moon's slightly eccentric orbit and the tilt of its axis, allow us to see about 59\% of the lunar surface over time.
+
+\begin{keyidea}[Two months]
+The \emph{sidereal month} (27.3 days) is measured against the stars. The \emph{synodic month} (29.5 days) is measured against the Sun and governs the phases. The two differ by about 2.2 days because the Earth--Sun direction changes during the month.
+\end{keyidea}
+
+\begin{worked}
+The Moon is new today. Approximately when will it be full, and how many sidereal months have elapsed between the two dates?
+
+\textbf{Solution.} From new moon to full moon is half a synodic month, about $14.8$~days. In that time the Moon has completed slightly more than half a sidereal revolution. The number of sidereal months is $14.8/27.3\approx0.54$. The difference between the two kinds of month is a direct consequence of the Earth's motion around the Sun.
+\end{worked}
+
+\section{The phases of the Moon}
+
+The Moon does not produce its own visible light; it shines by reflecting sunlight. At any moment, half of the Moon is illuminated by the Sun. What we see from Earth depends on how much of that illuminated hemisphere faces us. As the Moon orbits the Earth, the angle between the Earth--Moon line and the Earth--Sun line changes, and so the phase changes.
+
+\begin{itemize}
+  \item \emph{New Moon}: the Moon lies between the Earth and the Sun. Its dark side faces us, so it is invisible in the daytime sky and absent at night.
+  \item \emph{Waxing crescent}: a thin crescent of light appears in the western sky shortly after sunset. ``Waxing'' means growing.
+  \item \emph{First quarter}: half the visible disc is illuminated. The Moon rises around midday and sets around midnight.
+  \item \emph{Waxing gibbous}: more than half is lit, approaching full.
+  \item \emph{Full Moon}: the Earth lies between the Sun and the Moon, and the whole visible disc is illuminated. The Moon rises at sunset and sets at sunrise.
+  \item \emph{Waning gibbous}: the lit fraction decreases; the Moon rises later in the evening.
+  \item \emph{Last quarter}: half is lit again, but on the opposite side from first quarter. It rises around midnight and sets around midday.
+  \item \emph{Waning crescent}: a thin crescent before sunrise, gradually returning to new.
+\end{itemize}
+
+The cycle takes about 29.5 days. A useful memory aid is that the Moon rises about 50 minutes later each day, because it moves about $13^\circ$ eastward against the stars each day while the Earth rotates. The phases are the same in both hemispheres, but the illuminated part appears on the opposite side to observers in the northern and southern hemispheres, since they see the sky from opposite orientations.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=0.92,>=Stealth,font=\scriptsize]
+  % Sunlight
+  \foreach \y in {-2.3,-1.15,0,1.15,2.3} {
+    \draw[->,orange!80!black] (-4.7,\y) -- (-3.35,\y);
+  }
+  \node[orange!80!black,anchor=east] at (-4.15,0) {Sunlight};
+  % orbit
+  \draw[dashed,gray] (0,0) circle (2.3);
+  % Earth
+  \fill[blue!55!black] (0,0) circle (0.28);
+  \node[white,font=\tiny] at (0,0) {Earth};
+  % Moons, lit half toward Sun (left)
+  \foreach \ang/\lab in {
+      180/{New},
+      225/{Waxing\\crescent},
+      270/{First\\quarter},
+      315/{Waxing\\gibbous},
+      0/{Full},
+      45/{Waning\\gibbous},
+      90/{Last\\quarter},
+      135/{Waning\\crescent}} {
+    \coordinate (M) at (\ang:2.3);
+    \fill[gray!75] (M) circle (0.17);
+    \begin{scope}
+      \clip (M) circle (0.17);
+      \fill[white] ($(M)+(-0.22,-0.22)$) rectangle ($(M)+(0,0.22)$);
+    \end{scope}
+    \node[align=center] at (\ang:3.1) {\lab};
+  }
+\end{tikzpicture}
+\caption{The Moon's phases seen from above the Earth's north pole. Sunlight comes from the left, so the left half of every Moon is lit (white) and the right half is dark (grey). The phase seen from Earth depends on the Moon's position in its orbit around the Earth. The diagram is not to scale.}
+\label{fig:phases}
+\end{figure}
+
+\begin{worked}
+A student sees a half-lit Moon high in the sky at sunset. Which quarter is it, and roughly where should the Moon be?
+
+\textbf{Solution.} At sunset the Sun is near the western horizon. A half-lit Moon high in the sky at sunset is at first quarter: it is $90^\circ$ east of the Sun, and its illuminated half faces the Sun (west). It will set around midnight.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Why do we always see the same side of the Moon from Earth? Is it because the Moon does not rotate?
+  \item Distinguish the sidereal and synodic months. Which one determines the phases, and why?
+  \item What phase is the Moon in when it rises at sunset? When it rises at midnight? When it rises at sunrise?
+  \item Why does the Moon rise about 50 minutes later each day?
+  \item A crescent Moon is seen in the western sky just after sunset. Is it waxing or waning? What will its phase be a week later?
+  \item The Moon's phase cycle is 29.5 days. How many lunations are there in one year? Why is this number not an integer?
+\end{enumerate}
+\end{practice}
+
+\section{Solar and lunar eclipses}
+
+An eclipse occurs when one body passes into the shadow of another. With the Sun, Earth and Moon, this can happen in two ways. In a \emph{solar eclipse}, the Moon passes between the Sun and the Earth and casts a shadow on the Earth. In a \emph{lunar eclipse}, the Earth passes between the Sun and the Moon and the Moon enters the Earth's shadow.
+
+\subsection{Geometry of shadows}
+
+An extended light source such as the Sun produces two kinds of shadow. The \emph{umbra} is the dark central region from which the Sun is completely blocked; an observer in the umbra sees a total eclipse. The \emph{penumbra} is the lighter outer region from which the Sun is only partly blocked; an observer there sees a partial eclipse. The Sun is much larger than the Moon and the Earth, and the shadows form tapering cones. The Moon's umbral shadow is only about 100--270~km wide where it falls on the Earth's surface, which is why a total solar eclipse is visible only along a narrow track. A lunar eclipse, in contrast, can be seen from the entire night side of the Earth at once.
+
+\subsection{Why not every month?}
+
+A solar eclipse can only occur at new moon, when the Moon is between the Earth and the Sun. A lunar eclipse can only occur at full moon. But eclipses do not happen at every new and full moon because the Moon's orbit is tilted by about $5.1^\circ$ relative to the Earth's orbital plane. Most of the time, the Moon passes above or below the Earth's shadow. Eclipses occur only when the new or full moon occurs near one of the two points where the Moon's orbital plane crosses the Earth's orbital plane---the \emph{nodes}. The Sun crosses the line of nodes twice a year, producing two ``eclipse seasons'', so there are at least two solar eclipses and usually two lunar eclipses in a year, though some years have more.
+
+\subsection{Types of eclipse}
+
+\begin{itemize}
+  \item \emph{Total solar eclipse}: the Moon's umbra reaches the Earth's surface and completely covers the Sun. The sky darkens, the corona becomes visible, and the temperature drops. Totality lasts at most about seven minutes at any one location.
+  \item \emph{Partial solar eclipse}: the observer is in the penumbra and sees only part of the Sun covered.
+  \item \emph{Annular solar eclipse}: the Moon is near apogee and appears slightly smaller than the Sun, so a ring of sunlight remains around the dark Moon.
+  \item \emph{Total lunar eclipse}: the Moon enters the Earth's umbra completely and turns a deep reddish colour (``blood Moon'') because sunlight refracted through the Earth's atmosphere falls on it.
+  \item \emph{Partial lunar eclipse}: only part of the Moon enters the umbra.
+  \item \emph{Penumbral lunar eclipse}: the Moon passes through the penumbra and dims only slightly; it is often hard to notice.
+\end{itemize}
+
+The cycle of eclipses repeats after about 18 years and 11 days, a period called the \emph{Saros cycle}. This is because the relative positions of the Sun, Earth and Moon return nearly to the same configuration after that interval. Ancient civilisations, including those of India, Babylon and China, identified such cycles and could predict eclipses without knowing the full geometry.
+
+\begin{didyouknow}
+Never look at the Sun directly, even during a partial eclipse, and never use ordinary sunglasses or smoked glass. Use certified solar-viewing glasses or a pinhole projector. A total solar eclipse is safe to view only during the brief phase of totality, when the bright photosphere is completely covered.
+\end{didyouknow}
+
+\begin{practice}
+\begin{enumerate}
+  \item Explain, with a diagram in words, the difference between the umbra and the penumbra of the Moon's shadow.
+  \item Why can a total solar eclipse be seen only from a narrow path on Earth, while a lunar eclipse is visible from a whole hemisphere?
+  \item Why do eclipses not occur at every new moon and full moon?
+  \item What is the difference between an annular and a total solar eclipse? Which one is more dangerous to view and why?
+  \item Why does the Moon look red during a total lunar eclipse?
+  \item A solar eclipse is observed today. What phase is the Moon in? Could a lunar eclipse happen in the same month?
+\end{enumerate}
+\end{practice}
+
+\section{Why the seasons change}
+
+The Earth's rotation axis is tilted by about $23.4^\circ$ relative to the perpendicular to its orbital plane. The axis maintains nearly the same direction in space throughout the year---a property called \emph{axial parallelism}. As the Earth orbits the Sun, the northern and southern hemispheres alternately lean toward and away from the Sun. This tilt is the primary cause of the seasons.
+
+At the June solstice (around 21 June) the northern hemisphere is tilted toward the Sun. Sunlight strikes the northern hemisphere more directly, the Sun is higher in the sky at noon, and the daylight hours are longer. The northern summer coincides with the southern winter. At the December solstice (around 22 December) the situation is reversed. At the equinoxes (around 20 March and 22 September) neither hemisphere is tilted toward the Sun, and day and night are roughly equal everywhere.
+
+A common misconception is that the seasons are caused by the changing distance between the Earth and the Sun. In fact, the Earth is closest to the Sun in early January, during the northern winter. The difference in distance (about 3.4\%) is far too small to explain the large differences between summer and winter. The tilt controls both the angle at which sunlight strikes the ground and the number of daylight hours. A useful way to see the effect of angle is to imagine a flashlight beam: shine it straight down and you illuminate a small, bright circle; tilt it and the same beam spreads over a larger, dimmer area. Sunlight is spread over a larger area at high latitudes, and hence the average heating is lower.
+
+\begin{keyidea}[Seasons are about angle and time]
+In summer, sunlight is more direct and lasts longer; in winter, it is more slanted and lasts for fewer hours. Both effects come from the Earth's axial tilt of about $23.4^\circ$, not from changing distance.
+\end{keyidea}
+
+Other planets have seasons too, with very different tilts. Mars has a tilt of about $25^\circ$, similar to the Earth's. Uranus is tilted by about $98^\circ$ and essentially rolls around the Sun, giving extreme seasonal cycles. Venus has a retrograde and very slow rotation and virtually no seasonal variation in temperature.
+
+\begin{worked}
+Why do the northern and southern hemispheres have opposite seasons?
+
+\textbf{Solution.} The Earth's axis points in essentially the same direction in space throughout its orbit. When the northern hemisphere is tilted toward the Sun, the southern hemisphere is tilted away from it. Therefore, when the northern hemisphere receives more direct sunlight and longer days, the southern hemisphere receives more slanted sunlight and shorter days. Six months later the roles are reversed.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Explain how the tilt of the Earth's axis causes the seasons. Use the words ``angle of incidence'' and ``day length''.
+  \item Why is it incorrect to say that summer occurs when the Earth is closer to the Sun?
+  \item Why do the northern and southern hemispheres have opposite seasons?
+  \item What is the difference between a solstice and an equinox? Give approximate dates.
+  \item If the Earth's axis were not tilted at all, what would the seasons be like? What would happen to the length of the day at different latitudes?
+  \item Why is the midday Sun higher in summer than in winter at Mandi? What does this imply for the energy received per square metre?
+\end{enumerate}
+\end{practice}
+
+\section{Solar day, sidereal day and the clock}
+
+We usually define a day as the time between successive sunrises or successive passages of the Sun across the meridian. This is the \emph{solar day}, about 24 hours. But the Earth's rotation period relative to the distant stars is slightly shorter: about 23 hours, 56 minutes and 4 seconds. This is the \emph{sidereal day}.
+
+Why the difference? Imagine the Earth at a certain position in its orbit, with a distant star and the Sun on your local meridian. As the Earth rotates once relative to the stars, it also moves a little along its orbit. The Earth must rotate a bit more---about $1^\circ$, taking about 4 minutes---for the Sun to return to the same meridian. The stars, being effectively infinitely far away, do not show this extra shift. Thus a solar day is about 4 minutes longer than a sidereal day.
+
+A second complication is that the Earth's orbit is elliptical and the Earth's axis is tilted. As a result, the length of the apparent solar day varies a little through the year, and the Sun is not exactly on the meridian at clock noon every day. The difference between clock time and apparent solar time is called the \emph{equation of time}, and it can amount to about $\pm15$ minutes. Sundials, which show apparent solar time, can therefore disagree with clocks by a quarter of an hour. To keep timekeeping simple, we use \emph{mean solar time}, averaged over the year, and divide the world into time zones. India uses Indian Standard Time (IST), which is 5 hours 30 minutes ahead of UTC (Universal Time Coordinated), based on the longitude $82.5^\circ$E.
+
+\begin{worked}
+Why is a solar day longer than a sidereal day? If the Earth rotated on its axis in exactly 24 hours relative to the stars, would the solar day be longer or shorter than 24 hours?
+
+\textbf{Solution.} During one sidereal rotation the Earth also moves along its orbit, so it must turn slightly more for the Sun to return to the meridian. Hence the solar day is longer. If the sidereal rotation were exactly 24 hours, the solar day would be longer than 24 hours (by about 4 minutes) because of the extra orbital motion.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Define sidereal day and solar day. Why is the sidereal day shorter?
+  \item How many minutes longer is the solar day than the sidereal day? Explain the origin of this difference.
+  \item What is the equation of time? Why is it not zero every day?
+  \item Why do we use mean solar time rather than apparent solar time for clocks?
+  \item If you observe a star crossing your meridian tonight at 10:00 p.m.\ local time, roughly what time will it cross the meridian a month later? (Hint: the star rises about 2 hours earlier each month.)
+  \item What is UTC? Why is IST 5 hours 30 minutes ahead of UTC?
+\end{enumerate}
+\end{practice}
+
+\section{Calendars and India's lunisolar tradition}
+
+A calendar is a system for dividing time into days, months and years. The basic astronomical cycles are the day (Earth's rotation), the lunar month (phases of the Moon) and the year (Earth's revolution around the Sun). Unfortunately these cycles are not commensurable: a year contains about 365.24 days, and a lunar month is about 29.53 days, so about 12.37 lunar months fit into a year. No simple integer combination makes all three cycles agree. Every calendar is therefore an approximation, and different cultures have chosen different compromises.
+
+\subsection{Lunar calendars}
+
+A purely lunar calendar defines months by the phases of the Moon and ignores the Sun. The Islamic Hijri calendar is the best-known example. It has 12 lunar months of 29 or 30 days, giving a year of about 354 or 355 days. Because this is about 11 days shorter than the solar year, the dates of its months drift backward through the seasons over a cycle of about 33 years. Ramadan, for example, moves through the seasons over time.
+
+\subsection{Solar calendars}
+
+A solar calendar keeps the year in step with the seasons. The Julian calendar, introduced by Julius Caesar in 46~BCE, assumed a year of 365.25 days and used a leap year every fourth year. This is close to the true tropical year of 365.2422 days, but not exact: the error accumulates by about one day every 128 years. By the 16th century the calendar had drifted by about 10 days from the seasons, so Pope Gregory XIII introduced the Gregorian calendar in 1582. The Gregorian rule is: every fourth year is a leap year, except that centuries are not leap years unless they are divisible by 400. Thus 1900 was not a leap year, 2000 was, and 2100 will not be. The Gregorian year has an average length of 365.2425 days, accurate to about one day in 3300 years. India adopted the Gregorian calendar for official use in the modern period, and it is the civil calendar used throughout the country today.
+
+\subsection{Lunisolar calendars and the Indian Panchang}
+
+Many cultures, including India's, use a lunisolar calendar: months are lunar, but the year is adjusted to keep festivals in the correct seasons. India's traditional calendar system is described in the \emph{Panchang}, which is not one calendar but a family of regional systems based on shared astronomical principles. The Panchang records five pieces of information for each day: the \emph{tithi} (lunar day, determined by the Moon's elongation from the Sun), the \emph{vara} (weekday), the \emph{nakshatra} (the Moon's lunar mansion), the \emph{yoga} and the \emph{karana}. The year is divided into 12 lunisolar months, beginning with Chaitra (around March--April). Because 12 lunar months are about 11 days short of a solar year, an extra month, called \emph{adhika masa} (intercalary month), is inserted about every $2\frac{1}{2}$ years. Occasionally a month is omitted (\emph{kshaya masa}). The insertion keeps the lunar months aligned with the seasons, so festivals such as Diwali, Holi and Janmashtami fall at the correct time of year.
+
+The Indian national calendar, adopted in 1957, is based on the Saka era and uses the solar months. Its year begins on 22 March (21 March in leap years), near the vernal equinox, and its first month is Chaitra. This civil calendar is a solar calendar adapted to Indian tradition, while the many regional Panchangs used for religious and cultural purposes are lunisolar. Both systems illustrate how astronomy and culture interact: calendars are not just lists of dates but attempts to harmonise the motions of the Sun and Moon with human life.
+
+\begin{didyouknow}
+The word ``calendar'' comes from the Latin \emph{kalendae}, the first day of the Roman month. The Indian word \emph{Panchang} literally means ``five limbs'', referring to its five astronomical components. The study of the calendar is one of the oldest branches of astronomy, and many of its technical terms---intercalation, ecliptic, equinox---were developed by ancient astronomers in India, Mesopotamia, Greece and China.
+\end{didyouknow}
+
+\begin{worked}
+Why is there an extra lunar month roughly every two to three years in the Indian lunisolar calendar?
+
+\textbf{Solution.} Twelve lunar months contain about $12\times29.53=354.4$~days, while the solar year is about $365.24$~days. The shortfall is about $10.9$~days per year. To keep the lunar months aligned with the seasons, an extra month must be inserted when the accumulated shortfall reaches about one lunar month ($29.5$~days). This happens roughly every $29.5/10.9\approx2.7$ years.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Why can no calendar be perfectly accurate for both lunar and solar cycles? Explain the basic mismatch.
+  \item Compare a lunar calendar and a solar calendar. Give one example of each.
+  \item State the Gregorian leap-year rule. Was 2000 a leap year? Was 1900? Will 2100 be?
+  \item What is the Panchang? List its five components.
+  \item Why does Diwali fall on a different date each year in the Gregorian calendar? Why does Makar Sankranti fall on almost the same date?
+  \item What is an adhika masa and why is it needed?
+  \item Explain the connection between the Moon's phases and the tithi. How many tithis are there in a lunar month?
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item The Moon's sidereal month is 27.3 days, while its synodic (phase) month is 29.5 days. Synchronous rotation keeps the same face toward Earth.
+  \item The phases of the Moon are produced by the changing angle between the Earth--Moon line and the Earth--Sun line.
+  \item Solar eclipses occur at new moon and lunar eclipses at full moon. Eclipses are not monthly because the Moon's orbit is tilted by about $5.1^\circ$ to the ecliptic; they occur near the nodes.
+  \item The seasons are caused by the Earth's $23.4^\circ$ axial tilt and axial parallelism, which change the angle of sunlight and the length of the day. The two hemispheres have opposite seasons.
+  \item The sidereal day is 23 h 56 m 4 s; the solar day is about 24 h, longer because of the Earth's orbital motion. Mean solar time and time zones smooth out variations.
+  \item Lunar, solar and lunisolar calendars adopt different compromises between the day, the lunar month and the year. India's Panchang is lunisolar, with an intercalary month added every few years.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Sidereal month}, \textbf{synodic month}, \textbf{synchronous rotation}, \textbf{phase of the Moon}, \textbf{umbra}, \textbf{penumbra}, \textbf{solar eclipse}, \textbf{lunar eclipse}, \textbf{node}, \textbf{eclipse season}, \textbf{Saros cycle}, \textbf{axial tilt}, \textbf{axial parallelism}, \textbf{solstice}, \textbf{equinox}, \textbf{sidereal day}, \textbf{solar day}, \textbf{equation of time}, \textbf{mean solar time}, \textbf{lunar calendar}, \textbf{solar calendar}, \textbf{lunisolar calendar}, \textbf{Panchang}, \textbf{tithi}, \textbf{adhika masa}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 2.1.} (1) Synchronous rotation: the Moon rotates once in the same period as it orbits, so the same hemisphere faces Earth. (2) Sidereal month is relative to stars; synodic relative to Sun; synodic governs phases because sunlight direction matters. (3) Full Moon rises at sunset; last quarter rises at midnight; new Moon rises at sunrise. (4) It moves about $13^\circ$ eastward per day, so Earth must rotate an extra $\sim50$ min. (5) Waxing crescent; about a week later it is near first quarter. (6) About $365.24/29.53\approx12.37$ lunations; not an integer because the cycles are incommensurable.
+
+\textbf{Practice Problems 2.2.} (1) Umbra is the region of total shadow; penumbra is the region of partial shadow. (2) The Moon's umbra is narrow where it hits Earth; Earth's shadow is much larger than the Moon. (3) The Moon's orbit is inclined by $5.1^\circ$, so at most new/full moons it misses the shadow. (4) Annular occurs when the Moon is farther away and appears smaller, leaving a ring; a total eclipse can be viewed safely only during totality, while annular eclipses always require a filter. (5) Sunlight refracted through Earth's atmosphere, with blue light scattered away, illuminates the Moon red. (6) The Moon is new. A lunar eclipse can occur about two weeks later at full moon if the Moon is then near the opposite node; solar and lunar eclipses often occur in pairs during an eclipse season.
+
+\textbf{Practice Problems 2.3.} (3) The axis keeps the same direction; the two hemispheres tilt oppositely. (4) Solstices are extremes of tilt (about 21 June and 22 December); equinoxes have equal day and night (about 20 March and 22 September). (5) With no tilt, seasons would be absent; day and night would always be equal everywhere. (6) The Sun is higher in summer, so a given beam spreads over a smaller area; more energy per square metre.
+
+\textbf{Practice Problems 2.4.} (2) About 4 minutes; the Earth must rotate through an extra $\sim1^\circ$ to bring the Sun back to the meridian. (3) Difference between apparent and mean solar time, caused by orbital eccentricity and axial tilt. (4) To avoid variable-length apparent days. (5) About 2 hours earlier (around 8:00 p.m.). (6) UTC is a uniform world time; IST is defined at $82.5^\circ$E, i.e.\ $82.5/15=5.5$~h ahead.
+
+\textbf{Practice Problems 2.5.} (3) Every 4th year except century years not divisible by 400; 2000 yes, 1900 no, 2100 no. (4) Panchang: tithi, vara, nakshatra, yoga, karana. (5) Diwali follows the lunar month, so it drifts against the Gregorian calendar; Makar Sankranti is solar and occurs near 14 January. (6) Adhika masa is an extra lunar month inserted to align lunar months with seasons. (7) A tithi is a lunar day defined by the Moon--Sun separation; about 30 tithis per lunation.
+
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos}, Chapters 2--3 on the Moon, eclipses and seasons.
+  \item NASA Science, ``Moon Phases'' and ``Eclipses'' (science.nasa.gov) with interactive tools.
+  \item Stellarium or timeanddate.com to follow the Moon's phases and eclipse dates.
+  \item Any standard guide to the Indian calendar; see also the Indian National Calendar description published by the Government of India.
+\end{itemize}

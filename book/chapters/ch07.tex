@@ -1,0 +1,329 @@
+\chapter{Stars and the Hertzsprung--Russell Diagram}
+\chaptermark{Stars and the Hertzsprung--Russell Diagram}
+\label{ch:stars}
+
+\begin{chapterquote}
+``We are made of star-stuff. We are a way for the cosmos to know itself.''\\[2pt]
+--- Carl Sagan
+\end{chapterquote}
+
+The Sun is one star among hundreds of billions in our galaxy, and every point of light in the night sky is a distant sun. Yet stars are not all alike: some are blue and brilliant, others red and dim; some are tiny dense remnants, others swollen giants hundreds of times the Sun's diameter. In this chapter we learn how astronomers measure stellar brightness, colour and temperature, how these properties are displayed on the Hertzsprung--Russell diagram, and how stars generate their energy.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item explain how colour, temperature and spectral lines are used to classify stars;
+  \item describe the OBAFGKM spectral sequence and the main luminosity classes;
+  \item relate apparent brightness, absolute luminosity, radius and temperature;
+  \item interpret the Hertzsprung--Russell diagram and identify its main regions;
+  \item explain how nuclear fusion powers stars and why the Sun has shone for billions of years.
+\end{itemize}
+\end{objectives}
+
+\section{Stars as distant suns}
+
+A star is a self-luminous sphere of plasma held together by its own gravity. Its energy comes from nuclear fusion in its interior. Stars are enormous: even the Sun, a rather average star, contains 99.86\% of the Solar System's mass and could hold about 1.3 million Earths. Yet compared with the distances between stars, even the Sun is a tiny point: the nearest star is about 270,000 times farther away than the Sun.
+
+Astronomers can measure several basic properties of stars:
+\begin{itemize}
+  \item \textbf{Distance}, from parallax (Chapter~6) or other methods.
+  \item \textbf{Apparent brightness}, from the amount of light received.
+  \item \textbf{Colour and spectrum}, which give temperature and chemical composition.
+  \item \textbf{Radius}, from luminosity and temperature, or directly from interferometry or eclipsing binaries.
+  \item \textbf{Mass}, usually from the orbital motion of binary stars.
+\end{itemize}
+
+These measurements reveal a remarkable fact: stars have a wide range of masses, from about $0.08\Msun$ (below which they cannot sustain hydrogen fusion) to perhaps $100\Msun$ or more, and their masses largely determine their luminosities, temperatures and lifetimes.
+
+\section{Colour and temperature}
+
+A hot solid, liquid or dense gas radiates a continuous spectrum approximated by a \emph{blackbody}. The spectrum peaks at a wavelength given by \emph{Wien's law}:
+\[
+\lambda_{\max}T \approx 2.9\times10^{-3}\ \mathrm{m\,K}.
+\]
+A hotter object peaks at shorter wavelengths and therefore looks bluer; a cooler object peaks at longer wavelengths and looks redder. This is why the colour of a star is a direct indicator of its surface temperature. Blue stars are hot (tens of thousands of kelvin), yellow stars like the Sun are about 6000~K, and red stars are cooler (3000--4000~K). The Sun's spectrum peaks near 500~nm, in the green part of the visible range; the Sun looks yellow-white to our eyes because of the way our eyes and atmosphere combine the colours.
+
+The \emph{Stefan--Boltzmann law} says that the total power radiated per unit area of a blackbody is proportional to the fourth power of its temperature:
+\[
+\frac{L}{A}=\sigma T^4,
+\]
+where $\sigma$ is the Stefan--Boltzmann constant. For a spherical star of radius $R$, the luminosity is therefore
+\[
+L=4\pi R^2\sigma T^4.
+\]
+This relation is powerful: if we know a star's temperature and luminosity, we can estimate its radius. A red supergiant such as Betelgeuse is cool (about 3500~K) but enormously luminous, so it must be huge---hundreds of times the Sun's radius. A white dwarf is hot (up to 100,000~K) but faint, so it must be very small.
+
+\begin{worked}
+The Sun's surface temperature is about $5800$~K. At what wavelength does its spectrum peak?
+
+\textbf{Solution.}
+\[
+\lambda_{\max}=\frac{2.9\times10^{-3}\ \mathrm{m\,K}}{5800\ \mathrm{K}}
+\approx5.0\times10^{-7}\ \mathrm{m}=500\ \mathrm{nm}.
+\]
+This is in the blue-green part of the visible spectrum, consistent with the Sun's yellow-white appearance.
+\end{worked}
+
+\begin{worked}
+Betelgeuse has a surface temperature of about $3500$~K and a radius about $700$ times the Sun's. Estimate its luminosity relative to the Sun.
+
+\textbf{Solution.} Using $L=4\pi R^2\sigma T^4$,
+\[
+\frac{L}{L_\odot}
+=\left(\frac{R}{R_\odot}\right)^2\left(\frac{T}{T_\odot}\right)^4
+=(700)^2\left(\frac{3500}{5800}\right)^4
+\approx4.9\times10^5\times0.132
+\approx6.5\times10^4.
+\]
+Betelgeuse is roughly 65,000 times more luminous than the Sun. Its apparent brightness is modest because it is hundreds of light-years away.
+\end{worked}
+
+\begin{keyidea}[Colour is a thermometer]
+Nothing in the night sky tells you a star's temperature more directly than its colour: blue-white means hot, yellow means intermediate, red means cool. The peak wavelength of a blackbody is inversely proportional to temperature.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is a blackbody? Why do hot objects look blue and cool objects red?
+  \item State Wien's law and use it to find the peak wavelength of a star at 3000~K.
+  \item A star is twice as hot as the Sun and has the same radius. How much more luminous is it than the Sun?
+  \item A star is half the Sun's radius but twice the Sun's temperature. How does its luminosity compare with the Sun's?
+  \item Why can we estimate a star's radius from its luminosity and temperature?
+  \item Betelgeuse appears red; Rigel appears blue-white. Which is hotter? Which is likely more luminous?
+  \item Why does the Sun look yellow-white rather than green, even though its spectrum peaks in the green?
+\end{enumerate}
+\end{practice}
+
+\section{Spectra and spectral classification}
+
+When starlight is dispersed by a prism or grating, it shows a continuous spectrum crossed by dark \emph{absorption lines}. These lines are produced when light from the hot interior passes through the cooler outer layers of the star: atoms in those layers absorb specific wavelengths, corresponding to the energy differences between their electron states. Each element has a unique set of lines, so stellar spectra reveal the chemical composition of stellar atmospheres.
+
+In the late 19th and early 20th centuries, astronomers at Harvard College Observatory, including Williamina Fleming, Annie Jump Cannon and Cecilia Payne-Gaposchkin, classified hundreds of thousands of stellar spectra. They arranged stars by the strength of their hydrogen absorption lines and, eventually, by temperature, into the sequence
+\[
+\mathrm{O, B, A, F, G, K, M}.
+\]
+A common mnemonic is ``Oh Be A Fine Girl/Guy, Kiss Me.'' The sequence runs from the hottest stars (O, blue, above 30,000~K) to the coolest (M, red, around 2500--3500~K). Approximate temperature ranges are:
+
+\begin{center}
+\small
+\begin{tabular}{@{}cll@{}}
+\toprule
+\textbf{Type} & \textbf{Colour} & \textbf{Approximate temperature} \\
+\midrule
+O & blue & $>30{,}000$~K \\
+B & blue-white & $10{,}000$--$30{,}000$~K \\
+A & white & $7{,}500$--$10{,}000$~K \\
+F & yellow-white & $6{,}000$--$7{,}500$~K \\
+G & yellow & $5{,}200$--$6{,}000$~K \\
+K & orange & $3{,}700$--$5{,}200$~K \\
+M & red & $2{,}400$--$3{,}700$~K \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The Sun is a G2 star, with a temperature of about 5800~K. The spectral sequence is a temperature sequence, but the absorption-line strengths also depend on temperature and density, which is why the classification is not simply by colour. Cecilia Payne-Gaposchkin's 1925 doctoral thesis showed that stars are composed overwhelmingly of hydrogen and helium, contrary to the then-prevailing belief that they were similar to Earth's crust.
+
+Astronomers also assign \emph{luminosity classes}: I for supergiants, II for bright giants, III for giants, IV for subgiants, V for main-sequence dwarfs, and additional classes for white dwarfs and subdwarfs. The Sun is a G2V star. A star's full spectral type, such as M2I (a red supergiant) or A0V (a hot main-sequence star), combines temperature class and luminosity class and gives a remarkably complete description of the star.
+
+\begin{didyouknow}
+The absorption lines of hydrogen are strongest in A-type stars, not in the hottest O stars. Why? At the temperature of A stars, a large fraction of hydrogen atoms have their sole electron in the first excited state, which is the state that produces the visible Balmer lines. In hotter stars, hydrogen is ionised; in cooler stars, most hydrogen atoms are in the ground state. Spectral classification therefore requires careful physics, not just colour.
+\end{didyouknow}
+
+\begin{worked}
+Two stars have spectral types M and B. Which is hotter? Which would appear redder? Which is likely more luminous if both are on the main sequence?
+
+\textbf{Solution.} B stars are hotter than M stars. M stars appear redder, B stars blue-white. On the main sequence, a typical B star is much more massive and luminous than an M star; B stars can be hundreds of thousands of times more luminous, while M dwarfs are faint.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is an absorption line? How do stellar spectra reveal composition?
+  \item List the spectral sequence from hottest to coolest. What mnemonic helps remember it?
+  \item What is the spectral type of the Sun?
+  \item Why do the hydrogen lines peak in A-type stars rather than O-type stars?
+  \item What are luminosity classes? What does the ``V'' in G2V mean?
+  \item Why did Cecilia Payne-Gaposchkin's work change our understanding of stellar composition?
+  \item A star has type K. What is its approximate temperature and colour?
+  \item How can a star's spectrum reveal that it is moving away from us?
+\end{enumerate}
+\end{practice}
+
+\section{Brightness, luminosity and the magnitude of stars}
+
+The apparent brightness of a star depends on its intrinsic luminosity and its distance. If two stars have the same luminosity but one is twice as far away, the farther one appears four times fainter. This is the inverse-square law. In Chapter~6 we learned how to use apparent magnitude $m$, absolute magnitude $M$ and the distance modulus $m-M=5\log_{10}(d/10\ \mathrm{pc})$ to connect brightness and distance.
+
+Absolute magnitude is a logarithmic measure of luminosity:
+\[
+M=M_\odot-2.5\log_{10}\left(\frac{L}{L_\odot}\right),
+\]
+with $M_\odot\approx+4.8$. A star with $M=1$ has about 30 times the Sun's luminosity; a star with $M=-5$ is about 9000 times more luminous. The Sun's luminosity is $L_\odot\approx3.8\times10^{26}$~W.
+
+\begin{worked}
+A star has absolute magnitude $M=-2$. What is its luminosity in solar units?
+
+\textbf{Solution.}
+\[
+-2=4.8-2.5\log_{10}\left(\frac{L}{L_\odot}\right)
+\Rightarrow
+\log_{10}\left(\frac{L}{L_\odot}\right)=\frac{6.8}{2.5}=2.72.
+\]
+Thus $L/L_\odot=10^{2.72}\approx525$. The star is about 500 times more luminous than the Sun.
+\end{worked}
+
+\section{The Hertzsprung--Russell diagram}
+
+In the early 20th century, Ejnar Hertzsprung and Henry Norris Russell independently plotted stellar luminosity against temperature (or colour) and discovered that stars are not distributed at random. The resulting \emph{Hertzsprung--Russell (H--R) diagram} is one of the most important tools in astrophysics.
+
+On an H--R diagram, the vertical axis is luminosity (or absolute magnitude) and the horizontal axis is surface temperature, conventionally plotted \emph{decreasing} from left to right (or colour index increasing). This convention means that hot blue stars are on the left and cool red stars on the right. Figure~\ref{fig:hr} shows the main features:
+
+\begin{itemize}
+  \item \textbf{The main sequence} is a diagonal band from hot, luminous blue stars at the upper left to cool, faint red stars at the lower right. About 90\% of stars, including the Sun, lie on it. Main-sequence stars are fusing hydrogen in their cores.
+  \item \textbf{Red giants} are cool but luminous stars above the main sequence on the right. They have exhausted their core hydrogen and are burning hydrogen in a shell around an inert helium core. Their radii are tens to hundreds of solar radii.
+  \item \textbf{Supergiants} are the most luminous stars, spanning a wide range of temperatures at the top of the diagram. They are massive stars in late evolutionary stages.
+  \item \textbf{White dwarfs} are hot but faint stars below the main sequence on the left. They are dense, Earth-sized remnants of low-mass stars that have shed their outer layers.
+\end{itemize}
+
+The H--R diagram also reveals a \emph{mass--luminosity relation} for main-sequence stars: $L\propto M^{3.5}$ approximately. A star ten times the Sun's mass is about $10^{3.5}\approx3000$ times more luminous. This relation is crucial for understanding lifetimes: more massive stars have more fuel, but they use it far faster.
+
+The H--R diagram of a star cluster is especially informative. Because all the stars in a cluster formed at about the same time, the position where the main sequence ``turns off'' (the \emph{turn-off point}) indicates the cluster's age. More massive stars leave the main sequence first, so clusters with a low turn-off are old, while clusters with a high turn-off are young. This is how astronomers date star clusters.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=9.6cm,height=8.2cm,
+  x dir=reverse,
+  xmin=2000,xmax=40000,
+  ymode=log,ymin=1e-4,ymax=1e6,
+  xlabel={Surface temperature (K)},
+  ylabel={Luminosity ($L_\odot$)},
+  grid=major,
+  legend style={at={(1.03,1)},anchor=north west,draw=none,fill=white,font=\scriptsize},
+  tick label style={font=\scriptsize},
+  label style={font=\small}
+]
+  \addplot[only marks,mark=*,mark size=1.5pt,color=spublue] coordinates {
+    (35000,3e5) (25000,5e4) (18000,1e4) (12000,500) (9500,80)
+    (8000,25) (7000,7) (6000,1.5) (5800,1) (5000,0.4)
+    (4000,0.08) (3300,0.015) (3000,0.01)
+  };
+  \addlegendentry{Main sequence}
+  \addplot[only marks,mark=square*,mark size=1.6pt,color=orange!80!black] coordinates {
+    (5000,40) (4500,80) (4000,200) (3500,400) (3200,600)
+  };
+  \addlegendentry{Giants}
+  \addplot[only marks,mark=triangle*,mark size=1.8pt,color=red!75!black] coordinates {
+    (20000,1e5) (15000,2e5) (10000,2e5) (7000,2e5) (5000,1.5e5) (3500,1e5)
+  };
+  \addlegendentry{Supergiants}
+  \addplot[only marks,mark=diamond*,mark size=1.7pt,color=teal] coordinates {
+    (30000,1e-2) (20000,1e-2) (15000,1e-2) (10000,1e-2) (8000,1e-3)
+  };
+  \addlegendentry{White dwarfs}
+  \node[font=\scriptsize,fill=white,inner sep=1pt] (sunlabel) at (axis cs:8500,0.15) {Sun};
+  \draw[->,thick] (sunlabel.north) -- (axis cs:5800,1);
+\end{axis}
+\end{tikzpicture}
+\caption{An approximate Hertzsprung--Russell diagram. The vertical axis is luminosity in solar units (logarithmic scale); the horizontal axis is surface temperature, decreasing to the right. Most stars lie on the main sequence; giants, supergiants and white dwarfs occupy distinct regions. The data are schematic.}
+\label{fig:hr}
+\end{figure}
+
+\begin{worked}
+Use the mass--luminosity relation $L\propto M^{3.5}$ to estimate the luminosity of a $2\Msun$ main-sequence star and its main-sequence lifetime relative to the Sun's.
+
+\textbf{Solution.} $L/L_\odot=(2)^{3.5}\approx11.3$. The lifetime is proportional to fuel divided by luminosity, $t\propto M/L$, so
+\[
+\frac{t}{t_\odot}\approx\frac{M/M_\odot}{L/L_\odot}=\frac{2}{11.3}\approx0.18.
+\]
+If the Sun's main-sequence lifetime is about 10 billion years, the $2\Msun$ star lives about 1.8 billion years. Massive stars are much brighter but much shorter-lived.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is the Hertzsprung--Russell diagram? What is plotted on each axis?
+  \item Why is temperature plotted decreasing from left to right on an H--R diagram?
+  \item Identify the main regions of the H--R diagram and describe one characteristic of each.
+  \item Where is the Sun on the H--R diagram?
+  \item What is the mass--luminosity relation? What does it imply about stellar lifetimes?
+  \item Why does the main-sequence turn-off point indicate the age of a star cluster?
+  \item A star is cool and very luminous. Where does it lie on the H--R diagram?
+  \item A star is hot and very faint. Where does it lie?
+  \item How would the H--R diagram of a very young cluster differ from that of an old cluster?
+  \item Why is the H--R diagram described as the ``family portrait'' of stars?
+\end{enumerate}
+\end{practice}
+
+\section{Nuclear fusion: the source of starlight}
+
+For a long time, the source of the Sun's energy was a mystery. Chemical burning could power the Sun for only a few thousand years, and gravitational contraction (the Kelvin--Helmholtz mechanism) for a few tens of millions---far less than the age of the Earth. Arthur Eddington and others proposed that the answer lay in nuclear energy, and in 1920 Eddington suggested that stars derive their energy from the fusion of hydrogen into helium.
+
+The basic process is the \emph{proton--proton chain}, which dominates in stars like the Sun:
+\[
+4\,^1\mathrm{H}\rightarrow{}^{4}\mathrm{He}+2e^++2\nu_e+2\gamma+26.7\ \mathrm{MeV}.
+\]
+Four protons fuse to form a helium nucleus, releasing positrons, neutrinos and gamma-ray photons. The mass of the helium nucleus is about 0.7\% less than the mass of the four protons; this mass difference appears as energy according to $E=mc^2$. In the Sun, about 600 million tonnes of hydrogen are fused into helium each second, and about 4 million tonnes of mass are converted into energy. In more massive stars, the \emph{CNO cycle} (carbon--nitrogen--oxygen cycle) is the dominant pathway.
+
+Fusion requires extremely high temperatures (about 15 million kelvin in the Sun's core) because positively charged protons repel each other. Even at this temperature, the average proton energy is far below the Coulomb barrier; fusion occurs only because a small fraction of protons have enough energy, and because quantum mechanical \emph{tunnelling} allows them to penetrate the barrier. This makes the reaction rate extremely sensitive to temperature.
+
+The Sun is stable because of a feedback loop: if the core becomes hotter, fusion increases, the pressure rises, the core expands, and the temperature drops again. If the core cools, fusion decreases and gravity compresses and heats the core. This \emph{hydrostatic equilibrium} keeps the Sun shining steadily for billions of years. Neutrinos produced in the core escape almost freely and have been detected on Earth, providing direct confirmation of solar fusion. The ``solar neutrino problem''---the shortage of detected neutrinos compared with theory---was resolved by the discovery of neutrino oscillations, which showed that neutrinos change flavour on their way to Earth.
+
+\begin{worked}
+The Sun's luminosity is $3.8\times10^{26}$~W. Using $E=mc^2$, estimate the rate at which the Sun converts mass into energy.
+
+\textbf{Solution.}
+\[
+\dot m=\frac{L}{c^2}=\frac{3.8\times10^{26}}{(3.0\times10^8)^2}
+\approx4.2\times10^9\ \mathrm{kg\,s^{-1}}.
+\]
+This is about 4 million tonnes per second, in agreement with the value quoted from nuclear reaction calculations.
+\end{worked}
+
+\begin{worked}
+Why does the Sun not explode like a hydrogen bomb?
+
+\textbf{Solution.} A hydrogen bomb releases energy explosively because the fuel is compressed by a shock wave and the reaction is uncontrolled. In the Sun, the fusion rate is regulated by gravity and pressure: any increase in temperature causes expansion and cooling, which slows the reaction. The Sun's energy is released slowly and steadily over billions of years, not in a single explosion. The Sun is also confined by the weight of its own outer layers, so the process is self-regulating rather than explosive.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Why was chemical burning rejected as the source of the Sun's energy?
+  \item Describe the proton--proton chain. How much energy is released per helium nucleus formed?
+  \item What is the CNO cycle? In which stars does it dominate?
+  \item Why does fusion require high temperature? What role does quantum tunnelling play?
+  \item What is hydrostatic equilibrium? Why does it keep the Sun stable?
+  \item How do neutrinos confirm that fusion occurs in the Sun's core?
+  \item Use $E=mc^2$ to estimate the mass converted to energy by the Sun each second.
+  \item Why does the Sun's luminosity not increase explosively as fusion begins?
+  \item What is the solar neutrino problem, and how was it resolved?
+  \item Why do massive stars have shorter lifetimes than low-mass stars, even though they have more fuel?
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item Stars are self-luminous spheres of plasma powered by nuclear fusion. Their masses range from about $0.08\Msun$ to over $100\Msun$.
+  \item Colour indicates temperature: blue stars are hot, red stars cool. Wien's law gives the peak wavelength; the Stefan--Boltzmann law relates luminosity, radius and temperature: $L=4\pi R^2\sigma T^4$.
+  \item Stellar spectra show absorption lines and are classified into types O B A F G K M, from hottest to coolest. Luminosity classes (I--V) describe size and evolutionary state. The Sun is G2V.
+  \item The H--R diagram plots luminosity against temperature and reveals the main sequence, giants, supergiants and white dwarfs. Main-sequence stars obey $L\propto M^{3.5}$.
+  \item Stars shine by fusing hydrogen into helium, mainly via the proton--proton chain in the Sun and the CNO cycle in massive stars. About 0.7\% of the mass is converted to energy. Hydrostatic equilibrium keeps the Sun stable.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Blackbody}, \textbf{Wien's law}, \textbf{Stefan--Boltzmann law}, \textbf{absorption line}, \textbf{spectral type}, \textbf{OBAFGKM}, \textbf{luminosity class}, \textbf{apparent magnitude}, \textbf{absolute magnitude}, \textbf{luminosity}, \textbf{Hertzsprung--Russell diagram}, \textbf{main sequence}, \textbf{red giant}, \textbf{supergiant}, \textbf{white dwarf}, \textbf{mass--luminosity relation}, \textbf{turn-off point}, \textbf{nuclear fusion}, \textbf{proton--proton chain}, \textbf{CNO cycle}, \textbf{hydrostatic equilibrium}, \textbf{solar neutrino problem}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 7.1.} (1) A blackbody is an ideal radiator whose spectrum depends only on temperature; hotter objects peak at shorter wavelengths. (2) $\lambda_{\max}=2.9\times10^{-3}/3000\approx9.7\times10^{-7}$~m $\approx970$~nm (infrared). (3) $2^4=16$ times more luminous. (4) $(1/2)^2(2)^4=4$ times the Sun's luminosity. (5) Because $L$ and $T$ are measured; $R$ follows from $L=4\pi R^2\sigma T^4$. (6) Rigel is hotter (blue-white); Betelgeuse is cooler but much more luminous (supergiant). (7) The Sun's spectrum is broad and our eyes integrate the visible colours; the peak is a statistical property of the spectrum, not a single colour.
+
+\textbf{Practice Problems 7.2.} (1) An absorption line is a dark line in a spectrum where atoms have absorbed light; each element has a unique pattern. (2) O B A F G K M; ``Oh Be A Fine Girl/Guy, Kiss Me.'' (3) G2V. (4) In A stars, a large fraction of hydrogen atoms have electrons in the first excited state, which produces the visible Balmer lines; in hotter stars hydrogen is ionised. (5) Classes I--V describe size/luminosity; V means main-sequence dwarf. (6) She showed stars are mostly hydrogen and helium, unlike the Earth's composition. (7) K stars are about 3700--5200~K and orange. (8) A redshift of spectral lines.
+
+\textbf{Practice Problems 7.3.} (1) A plot of luminosity versus temperature for stars. (2) To match the historical colour--magnitude plot and because blue/hot stars were placed on the left. (3) Main sequence: hydrogen fusion; giants: cool, luminous, shell burning; supergiants: very luminous massive evolved stars; white dwarfs: hot, faint, compact remnants. (4) On the main sequence, about $T=5800$~K and $L=1L_\odot$. (5) $L\propto M^{3.5}$; massive stars are much more luminous and consume fuel faster, so they live shorter. (6) Because the most massive stars evolve off the main sequence first; the turn-off mass decreases with age. (7) Upper right (red giant/supergiant region). (8) Lower left (white dwarf region). (9) Young cluster: turn-off at high mass/high luminosity; old cluster: turn-off at low mass/low luminosity. (10) It displays the distinct evolutionary groups of stars.
+
+\textbf{Practice Problems 7.4.} (1) Chemical burning would last only thousands of years, far less than the age of the Earth. (2) Four protons fuse to form helium, with positrons, neutrinos and gamma rays; 26.7~MeV per helium nucleus. (3) CNO cycle uses carbon, nitrogen and oxygen as catalysts; dominates in stars more massive than the Sun. (4) Protons repel each other; high temperature gives enough energy, and tunnelling allows penetration. (5) Hydrostatic equilibrium is the balance of gravity and pressure; the fusion rate adjusts to maintain it. (6) Neutrinos produced by fusion escape the core and are detected; their flux agrees with solar models. (7) About $4.2\times10^9$~kg\,s$^{-1}$. (8) The core expands and cools when fusion increases, regulating the rate. (9) The observed neutrino flux was lower than predicted; neutrino oscillations (flavour change) explained it. (10) Their luminosity increases faster than their mass ($L\propto M^{3.5}$), so they exhaust fuel much faster.
+
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos}, chapters on stars, spectra and the H--R diagram.
+  \item B.~W. Carroll and D.~A. Ostlie, \emph{An Introduction to Modern Astrophysics}, Chapters 8--10 (stellar properties and the H--R diagram).
+  \item NASA's \emph{Stars} and \emph{Hertzsprung--Russell Diagram} educational pages; Gaia mission data visualisations.
+  \item Carl Sagan, \emph{Cosmos}, for the cultural and historical context.
+\end{itemize}

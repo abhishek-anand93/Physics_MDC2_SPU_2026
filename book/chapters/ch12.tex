@@ -1,0 +1,296 @@
+\chapter{Exoplanets, the Search for Life and India's Astronomy}
+\chaptermark{Exoplanets, the Search for Life and India's Astronomy}
+\label{ch:lifeindia}
+
+\begin{chapterquote}
+``Two possibilities exist: either we are alone in the universe or we are not. Both are equally terrifying.''\\[2pt]
+--- attributed to Arthur C. Clarke
+\end{chapterquote}
+
+For most of human history, the only known planets were the six visible to the naked eye. The discovery of planets around other stars has transformed our understanding of planetary systems and made the search for life a serious scientific enterprise. At the same time, India has a long and distinguished astronomical tradition, from the ancient \emph{Aryabhatiya} to ISRO's modern missions. This chapter explores exoplanets, the conditions for life, and India's place in astronomy.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item describe how exoplanets are discovered and what kinds of planets are known;
+  \item explain the concept of the habitable zone and the conditions needed for life;
+  \item discuss the search for life and the scientific status of biosignatures and SETI;
+  \item outline India's contributions to astronomy, from Aryabhata to ISRO, GMRT and AstroSat;
+  \item describe India's major space missions and their scientific results.
+\end{itemize}
+\end{objectives}
+
+\section{Exoplanets and how we find them}
+
+An \emph{exoplanet} is a planet that orbits a star other than the Sun. The first confirmed exoplanets were discovered in 1992 by Aleksander Wolszczan and Dale Frail, around a pulsar. In 1995 Michel Mayor and Didier Queloz announced the discovery of 51~Pegasi~b, a planet about half the mass of Jupiter orbiting a Sun-like star in only 4.2 days. This was the first exoplanet found around a main-sequence star and was awarded the 2019 Nobel Prize in Physics. Since then, thousands of exoplanets have been confirmed, and the number continues to grow.
+
+Because planets are faint and close to their stars, they are usually detected indirectly. The main methods are:
+
+\begin{itemize}
+  \item \textbf{Radial velocity.} A planet and star orbit their common centre of mass; the star wobbles slightly, and its spectral lines shift periodically due to the Doppler effect. The amplitude of the wobble gives a lower limit on the planet's mass, and the period gives the orbital period. This method found many early exoplanets, including hot Jupiters.
+  \item \textbf{Transit.} When a planet passes in front of its star, it blocks a small fraction of the starlight, producing a dip in the light curve. The depth of the dip gives the ratio of the planet's radius to the star's radius; combining transit and radial velocity gives the planet's density. The Kepler space telescope (launched 2009) used this method to discover thousands of candidates.
+  \item \textbf{Microlensing.} The gravity of a star with a planet can bend and magnify the light of a more distant star, producing a brief brightening; the planet's presence causes a characteristic anomaly. This method is sensitive to planets at wide separations and low masses.
+  \item \textbf{Direct imaging.} In some cases, the planet can be seen directly if it is far enough from its star and the star's light is blocked. This works best for young, hot, wide-orbit planets and requires advanced adaptive optics and coronagraphs.
+  \item \textbf{Astrometry.} Precise measurements of a star's position over time reveal the tiny wobble caused by an orbiting planet; Gaia is expected to contribute to this field.
+\end{itemize}
+
+The discovered planets are surprisingly diverse: \emph{hot Jupiters} (gas giants orbiting very close to their stars), \emph{super-Earths} (planets larger than Earth but smaller than Neptune), \emph{mini-Neptunes}, rocky worlds, and planets on highly eccentric or wide orbits. Some planets orbit two stars (circumbinary planets), and some are free-floating (rogue planets) with no star at all. Systems such as TRAPPIST-1, about 40 light-years away, contain seven Earth-sized planets, three of which may lie in the habitable zone. Proxima Centauri, the nearest star, has a planet, Proxima~b, with a minimum mass of about 1.3 Earth masses.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\scriptsize,>=Stealth]
+  % star and transit
+  \fill[yellow!80!orange] (0,0) circle (1.1);
+  \node at (0,-1.45) {Star};
+  \draw[dotted,thick] (-2.6,0.45) -- (2.6,0.45);
+  \draw[->,thick,blue!60!black] (-2.5,0.45) -- (2.5,0.45);
+  \fill[gray!75] (0.65,0.45) circle (0.12);
+  \node[above] at (0.65,0.65) {Planet};
+  % light curve
+  \begin{scope}[shift={(5.4,0)}]
+    \draw[->,thick] (0,0) -- (3.6,0) node[right] {time};
+    \draw[->,thick] (0,0) -- (0,1.55) node[above] {brightness};
+    \draw[thick,spublue] (0,1.25) -- (0.85,1.25) -- (1.0,0.9) -- (1.15,0.9) -- (1.3,1.25) -- (2.8,1.25);
+    \draw[dashed,gray] (0,1.25) -- (2.8,1.25);
+    \node[above] at (1.7,1.3) {light curve};
+  \end{scope}
+\end{tikzpicture}
+\caption{The transit method. As a planet crosses the face of its star (left), the observed brightness drops, producing a characteristic dip in the light curve (right). The depth of the dip depends on the relative sizes of the planet and star.}
+\label{fig:transit}
+\end{figure}
+
+\begin{worked}
+A planet transits a star whose radius is 10 times the Sun's radius. If the planet has the radius of Jupiter, what is the depth of the transit? If the planet has the radius of Earth, what is the depth?
+
+\textbf{Solution.} The transit depth is $(R_p/R_*)^2$. For Jupiter, $R_p\approx0.1\Rsun$, so the depth is $(0.1/10)^2=10^{-4}$, or 0.01\% (100 parts per million). For Earth, $R_p\approx0.009\Rsun$, so the depth is $(0.009/10)^2\approx8\times10^{-7}$, or 0.8 parts per million. Earth-sized planets around Sun-like stars produce tiny transits, which is why sensitive space telescopes are needed.
+\end{worked}
+
+\begin{worked}
+A star has luminosity $0.25\Lsun$. At what distance would a planet receive the same flux as the Earth receives from the Sun?
+
+\textbf{Solution.} The flux scales as $L/d^2$. Setting $L/d^2=1$ in solar units gives $d=\sqrt{L/L_\odot}=\sqrt{0.25}=0.5$~AU. The habitable zone of this star is closer than the Sun's, as expected for a dimmer star.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is an exoplanet? When and how were the first exoplanets discovered?
+  \item Describe the radial velocity method. What does it measure?
+  \item Describe the transit method. What can be learned from a transit?
+  \item Why are most exoplanets detected indirectly rather than by direct imaging?
+  \item What is a hot Jupiter? Why was its discovery surprising?
+  \item What are super-Earths and mini-Neptunes?
+  \item What is TRAPPIST-1? Why is it important?
+  \item What is Proxima~b?
+  \item What is microlensing? What kinds of planets does it detect?
+  \item How do Kepler and TESS differ from earlier exoplanet surveys?
+  \item What is a rogue planet? How might one form?
+  \item Why do transit and radial velocity measurements complement each other?
+\end{enumerate}
+\end{practice}
+
+\section{The habitable zone and conditions for life}
+
+The \emph{habitable zone} (HZ) is the region around a star where a planet could have liquid water on its surface. It depends on the star's luminosity and spectrum: a brighter star has its habitable zone farther out, while a dim red dwarf has it much closer. The zone is not a sharp boundary; it depends on the planet's atmosphere, albedo, greenhouse effect and cloud cover. For the Sun, the habitable zone is roughly 0.95--1.7~AU, which includes Earth and perhaps the outer edge of Venus and the inner edge of Mars.
+
+A planet in the habitable zone is not automatically habitable. It must also have:
+\begin{itemize}
+  \item a suitable mass and size to retain an atmosphere and support geological activity;
+  \item liquid water (or another solvent) and the right chemical elements (carbon, nitrogen, oxygen, phosphorus, sulfur);
+  \item a stable climate, possibly helped by a magnetic field and plate tectonics;
+  \item a non-hostile radiation environment; red dwarf planets may be subject to strong flares and tidal locking.
+\end{itemize}
+
+Earth is the only planet known to harbour life. Mars is in the outer part of the habitable zone but has a thin atmosphere and no liquid surface water today; it may have had rivers and lakes in the past. Venus is too hot because of its runaway greenhouse effect. Moons can be habitable too: Europa and Enceladus have subsurface oceans maintained by tidal heating, and Titan has liquid methane and ethane on its surface, though not liquid water.
+
+\begin{keyidea}[Habitable does not mean inhabited]
+The habitable zone is a useful guide, but it is not a guarantee. A planet can be in the habitable zone and still be sterile, and a planet outside it can have a subsurface ocean. The search for life therefore requires direct investigation of atmospheres and surfaces, not just orbital distance.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item Define the habitable zone. What factors determine its location?
+  \item Why is the habitable zone of a red dwarf closer to the star than that of the Sun?
+  \item What conditions are needed for a planet to be habitable?
+  \item Why is Venus not habitable today?
+  \item Why is Mars considered a possible past habitat?
+  \item Why are Europa and Enceladus of interest in the search for life?
+  \item What is tidal locking, and why might it matter for habitability?
+  \item How do planetary mass and gravity affect habitability?
+  \item Why is the habitable zone not a guarantee of life?
+  \item What is the ``Goldilocks'' condition?
+\end{enumerate}
+\end{practice}
+
+\section{The search for life}
+
+The search for life beyond Earth has two main approaches: searching for \emph{biosignatures}---chemical or physical signs of life---and searching for \emph{technosignatures}, such as artificial radio signals.
+
+\subsection{Biosignatures}
+
+A biosignature is a feature that is likely to be produced by life. The most promising atmospheric biosignatures are:
+\begin{itemize}
+  \item \textbf{Oxygen} and \textbf{ozone}: oxygen is produced by photosynthesis, and ozone is a product of oxygen.
+  \item \textbf{Methane}: produced by living organisms and by geological processes; its presence together with oxygen is a strong disequilibrium signal.
+  \item \textbf{Water vapour} and \textbf{carbon dioxide}: not biosignatures by themselves, but important indicators of habitability.
+  \item \textbf{Nitrous oxide} and \textbf{dimethyl sulfide}: potential biosignatures produced by certain microorganisms.
+\end{itemize}
+
+JWST can study the atmospheres of some exoplanets during transits by measuring how starlight is filtered through the planet's atmosphere at different wavelengths. It has already detected carbon dioxide, water and sulfur dioxide in exoplanet atmospheres. Future missions such as the Habitable Worlds Observatory aim to image Earth-like planets and search their spectra for oxygen and other biosignatures. In our own Solar System, the Mars rovers and landers search for organic molecules and signs of ancient water; the Europa Clipper and JUICE missions are headed to explore icy moons.
+
+\subsection{SETI and the Drake equation}
+
+The \emph{search for extraterrestrial intelligence} (SETI) looks for artificial radio or optical signals. Radio telescopes scan the sky for narrow-band signals that could not be produced by natural processes. So far no confirmed technosignature has been found. The \emph{Drake equation} expresses the number of communicating civilisations in the galaxy as the product of factors such as the rate of star formation, the fraction of stars with planets, the number of habitable planets per system, the fraction that develop life, the fraction that develop intelligence and technology, and the lifetime of the civilisation. Its numerical value is highly uncertain, but it is a useful framework for thinking about the question.
+
+The \emph{Fermi paradox} asks: if intelligent life is common, why have we not seen any evidence? Possible answers include that life is rare, that civilisations are short-lived, that interstellar travel is difficult, or that we simply have not listened long enough. Scientific exploration of the question is ongoing.
+
+\begin{didyouknow}
+Extremophiles---organisms that live in hot springs, deep-sea vents, acidic lakes and radioactive waste---show that life can survive in environments once thought impossible. This widens the range of places where we might look for life. Some of the most promising targets are not planets at all, but icy moons with subsurface oceans.
+\end{didyouknow}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is a biosignature? Give three examples.
+  \item Why are oxygen and methane together a strong biosignature?
+  \item How can JWST study exoplanet atmospheres?
+  \item Why is the presence of water vapour not by itself evidence of life?
+  \item What is SETI? What kind of signals does it search for?
+  \item What is the Drake equation? Why is it difficult to evaluate?
+  \item What is the Fermi paradox? Give two possible resolutions.
+  \item What are technosignatures? Give an example.
+  \item What is an extremophile? Why is it relevant to astrobiology?
+  \item Why is Europa considered a promising target in the search for life?
+  \item What is the difference between ``habitable'' and ``inhabited''?
+  \item Why is the search for life in our Solar System important?
+\end{enumerate}
+\end{practice}
+
+\section{India's astronomical heritage}
+
+India has one of the oldest astronomical traditions in the world. Vedic texts refer to the Sun, Moon, planets, nakshatras and eclipses. Later Indian astronomy combined careful observation, mathematics and a sophisticated calendar system. The following are some of the landmark contributions:
+
+\begin{itemize}
+  \item \textbf{Aryabhata} (476--550~CE), in his \emph{Aryabhatiya} (499~CE), described the Earth's rotation, explained eclipses as shadows cast by the Earth and Moon, gave the sidereal period of the Earth's rotation, computed $\pi$ to high accuracy and developed trigonometric tables. He correctly explained why the Sun and Moon appear to move around the sky.
+  \item \textbf{Varahamihira} (c.\ 505--587~CE) wrote the \emph{Panchasiddhantika}, a compendium of five astronomical systems, and the \emph{Brihat Samhita}, an encyclopaedic work.
+  \item \textbf{Brahmagupta} (c.\ 598--668~CE) wrote the \emph{Brahmasphutasiddhanta}, a major mathematical and astronomical treatise that discussed zero, negative numbers and planetary motions.
+  \item \textbf{Bhaskara II} (c.\ 1114--1185~CE) wrote the \emph{Siddhanta Shiromani}, a comprehensive work on planetary motion, eclipses and instruments.
+  \item The \textbf{Surya Siddhanta} is an early Sanskrit astronomical treatise that describes a spherical Earth, the sizes of the planets and the causes of eclipses, and a planetary model.
+  \item The \textbf{Jantar Mantar} observatories were built in the 18th century under Maharaja Jai Singh~II at Delhi, Jaipur, Ujjain, Varanasi and Mathura. They contain large masonry instruments such as the Samrat Yantra (a giant sundial), the Jai Prakash and the Rama Yantra, designed to measure the positions of stars and planets with remarkable accuracy. The Jaipur Jantar Mantar is a UNESCO World Heritage Site (2010).
+\end{itemize}
+
+In the modern era, Indian scientists have contributed to astrophysics and cosmology. \textbf{Meghnad Saha} (1893--1956) developed the Saha ionization equation, which explains the spectral classification of stars by relating ionisation to temperature and density; it is a cornerstone of modern stellar astrophysics. \textbf{Subrahmanyan Chandrasekhar} (1910--1995) discovered the Chandrasekhar limit for white dwarfs in 1930 and won the 1983 Nobel Prize in Physics. \textbf{Jayant Narlikar} and others have contributed to cosmology and alternative theories of gravity. \textbf{Rakesh Sharma} became the first Indian in space in 1984, and \textbf{Kalpana Chawla} and \textbf{Sunita Williams} are Indian-origin astronauts.
+
+\begin{keyidea}[A science of observation]
+Indian astronomy developed sophisticated instruments, mathematical methods and calendar systems long before modern telescopes. The Jantar Mantar instruments show how careful observation and geometry can measure the sky. The modern Indian space programme builds on this tradition with large telescopes, radio arrays, satellites and planetary missions.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item Who was Aryabhata? What were his main contributions to astronomy?
+  \item What is the Aryabhatiya? Why is it important?
+  \item What were the main contributions of Varahamihira, Brahmagupta and Bhaskara II?
+  \item What is the Surya Siddhanta?
+  \item What is the Jantar Mantar? Who built it, and where?
+  \item What is the Samrat Yantra?
+  \item Why is the Jaipur Jantar Mantar a UNESCO World Heritage Site?
+  \item What was Meghnad Saha's contribution to astrophysics?
+  \item What is the Chandrasekhar limit, and who discovered it?
+  \item Name two Indian-origin astronauts.
+  \item Why is India's astronomical heritage important for modern science?
+  \item How did ancient astronomers explain eclipses?
+\end{enumerate}
+\end{practice}
+
+\section{Modern Indian astronomy and space missions}
+
+The Indian Space Research Organisation (ISRO) was founded in 1969, with Vikram Sarabhai as a key architect. Its first satellite, \emph{Aryabhata}, was launched in 1975. India has since developed a broad programme in space science, Earth observation, communication and planetary exploration.
+
+\begin{itemize}
+  \item \textbf{GMRT} (Giant Metrewave Radio Telescope): 30 dishes of 45~m near Narayangaon, Pune, operated by NCRA--TIFR. It is a world-class low-frequency radio array, used for pulsars, radio galaxies, the interstellar medium and the early universe.
+  \item \textbf{Chandrayaan-1} (2008): India's first lunar mission, which discovered water molecules on the Moon and mapped its surface.
+  \item \textbf{Mangalyaan} (Mars Orbiter Mission, 2013--2014): India's first mission to Mars, and the first country to reach Mars orbit on its first attempt. It studied the Martian atmosphere and surface.
+  \item \textbf{AstroSat} (2015): India's first dedicated astronomy satellite, carrying instruments for ultraviolet (UVIT), X-ray (LAXPC, SXT) and gamma-ray observations. It has studied stars, pulsars, black holes, active galaxies and star-forming regions.
+  \item \textbf{Chandrayaan-2} (2019): orbiter and lander/rover mission; the orbiter continues to operate. \textbf{Chandrayaan-3} (2023) achieved a soft landing near the lunar south pole, making India the first country to land there and the fourth to land on the Moon.
+  \item \textbf{Aditya-L1} (launched September 2023, inserted into a halo orbit around L1 in January 2024): India's solar observatory, studying the Sun's corona, solar wind and space weather from the Sun--Earth Lagrange point L1, about 1.5 million kilometres from Earth.
+  \item \textbf{LIGO-India}: a gravitational-wave detector in Hingoli, Maharashtra, approved in 2023 and expected to join the international LIGO--Virgo network in the late 2020s or around 2030.
+  \item India is a partner in the \textbf{Thirty Meter Telescope} project and operates optical/infrared telescopes such as the 2~m \textbf{Hanle} telescope in Ladakh and the 3.6~m \textbf{Devasthal} telescope in Uttarakhand.
+\end{itemize}
+
+India's space science programme is still growing. Future missions include Gaganyaan (crewed spaceflight), additional lunar and solar missions, and participation in international projects. The combination of large ground-based facilities, space telescopes and international collaboration puts India at the forefront of several areas of astronomy.
+
+\begin{didyouknow}
+India's Mars Orbiter Mission, Mangalyaan, was launched in November 2013 and entered Mars orbit in September 2014. It was one of the least expensive planetary missions ever flown, costing less than many feature films, and it demonstrated India's ability to design and operate an interplanetary mission.
+\end{didyouknow}
+
+\begin{worked}
+Why is the L1 point useful for a solar observatory such as Aditya-L1?
+
+\textbf{Solution.} L1 is about 1.5 million kilometres from Earth toward the Sun. A spacecraft there can observe the Sun continuously without the Earth blocking the view or shadowing the instruments, and it is close enough for reliable communication. The Sun--Earth gravitational balance allows the spacecraft to maintain a stable halo orbit with little fuel. Similar reasons make L1 useful for space-weather monitoring.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item When was ISRO founded? Who was its key architect?
+  \item What is GMRT? Where is it located, and what does it study?
+  \item What did Chandrayaan-1 discover?
+  \item What was Mangalyaan? Why was it significant?
+  \item What is AstroSat? Name its main instruments.
+  \item What did Chandrayaan-3 achieve in 2023?
+  \item What is Aditya-L1? Where is it located?
+  \item What is LIGO-India? Where will it be located?
+  \item Name two Indian optical/infrared telescopes.
+  \item Why is India a partner in the Thirty Meter Telescope?
+  \item What is the significance of India's space programme for science and society?
+  \item Why is international collaboration important in astronomy?
+\end{enumerate}
+\end{practice}
+
+\section{Why astronomy matters}
+
+Astronomy is sometimes presented as a purely cultural or inspirational pursuit. It is that, but it is also a driver of technology and a training ground for critical thinking. Telescopes, detectors, image-processing algorithms, satellite navigation, remote sensing and medical imaging have all benefited from astronomical research. The search for exoplanets and the study of Earth's climate are connected. The study of the universe gives perspective: it reminds us that the Earth is one small planet in an ordinary galaxy, and that the atoms in our bodies were made in stars.
+
+Astronomy also faces a practical challenge: light pollution. Artificial lighting is making it harder for much of humanity to see the Milky Way. Dark-sky reserves, responsible lighting and public education are important for preserving our view of the universe and for the health of nocturnal ecosystems. The night sky is a shared heritage, and keeping it accessible is part of the work of astronomy.
+
+\begin{practice}
+\begin{enumerate}
+  \item Give three practical benefits of astronomical research.
+  \item Why is light pollution a problem for astronomy and for society?
+  \item How does astronomy contribute to critical thinking and scientific literacy?
+  \item Why is the study of exoplanets relevant to understanding Earth?
+  \item What can individuals do to reduce light pollution?
+  \item What is the ``overview effect''? How might astronomy affect human perspective?
+  \item Why should astronomy be part of a general education?
+  \item How does astronomy connect science, culture and technology?
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item Exoplanets are detected mainly by radial velocity, transit, microlensing and direct imaging. More than 6,000 are known; they include hot Jupiters, super-Earths, mini-Neptunes and rocky planets. TRAPPIST-1 and Proxima~b are key nearby systems.
+  \item The habitable zone is the region where liquid water could exist on a planet's surface. It depends on stellar luminosity; habitability also requires a suitable atmosphere, composition and environment.
+  \item The search for life uses biosignatures such as oxygen, ozone and methane, and technosignatures such as radio signals. JWST has begun characterising exoplanet atmospheres. SETI and the Fermi paradox frame the wider question.
+  \item India has a rich astronomical heritage, including Aryabhata, Varahamihira, Brahmagupta, Bhaskara, the Surya Siddhanta and the Jantar Mantar observatories. Modern Indian astrophysicists include Meghnad Saha and Subrahmanyan Chandrasekhar.
+  \item ISRO's missions include Aryabhata, Chandrayaan, Mangalyaan, AstroSat and Aditya-L1. GMRT and LIGO-India are major Indian facilities. Astronomy benefits technology, education and culture, and dark skies are worth preserving.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Exoplanet}, \textbf{radial velocity}, \textbf{transit}, \textbf{microlensing}, \textbf{direct imaging}, \textbf{astrometry}, \textbf{hot Jupiter}, \textbf{super-Earth}, \textbf{mini-Neptune}, \textbf{TRAPPIST-1}, \textbf{Proxima~b}, \textbf{habitable zone}, \textbf{biosignature}, \textbf{technosignature}, \textbf{SETI}, \textbf{Drake equation}, \textbf{Fermi paradox}, \textbf{extremophile}, \textbf{Aryabhata}, \textbf{Aryabhatiya}, \textbf{Surya Siddhanta}, \textbf{Jantar Mantar}, \textbf{Meghnad Saha}, \textbf{Chandrasekhar limit}, \textbf{ISRO}, \textbf{Chandrayaan}, \textbf{Mangalyaan}, \textbf{AstroSat}, \textbf{Aditya-L1}, \textbf{GMRT}, \textbf{LIGO-India}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 12.1.} (1) A planet orbiting another star; first confirmed around a pulsar in 1992 and 51~Peg~b in 1995. (2) The star's wobble is measured by Doppler shifts of its spectral lines; it gives a minimum mass and period. (3) A planet blocks starlight; the depth gives the radius ratio, and the period gives the orbit. (4) Planets are faint and close to bright stars; direct imaging requires extreme contrast. (5) A gas giant in a very close orbit; it was unexpected because giant planets should form farther out. (6) Super-Earths are larger than Earth but smaller than Neptune; mini-Neptunes are smaller Neptune-like planets. (7) A nearby ultracool dwarf with seven Earth-sized planets; three may be in the habitable zone. (8) A planet around Proxima Centauri, the nearest star, with a minimum mass of about 1.3 Earth masses. (9) The gravity of a foreground star magnifies a background star; a planet causes a brief anomaly. (10) Kepler monitored a large field for transits; TESS surveys bright nearby stars over the whole sky. (11) A planet not bound to a star; it may form in a disk and be ejected. (12) Transit gives the radius, radial velocity gives the mass; together they give the density and allow composition constraints.
+
+\textbf{Practice Problems 12.2.} (1) The region where liquid water can exist on a planet's surface; determined by stellar luminosity and atmosphere. (2) A red dwarf is dimmer, so the same flux is reached at a smaller distance. (3) Suitable mass, atmosphere, water, elements, stable climate, protection from radiation. (4) It has a thick CO$_2$ atmosphere and a runaway greenhouse effect. (5) It has evidence of ancient water and a warmer past. (6) They have subsurface oceans and energy sources. (7) Tidal locking means one hemisphere always faces the star; it can cause extreme temperature contrasts. (8) Gravity determines whether a planet can retain an atmosphere. (9) A planet in the HZ may lack water, atmosphere or other requirements, or be sterile. (10) Conditions must be neither too hot nor too cold for liquid water.
+
+\textbf{Practice Problems 12.3.} (1) A chemical/physical sign of life; oxygen, ozone, methane. (2) Oxygen and methane are out of equilibrium and would react; life keeps them in disequilibrium. (3) It measures starlight filtered through the atmosphere during transits. (4) Water can exist without life; it is a requirement, not proof. (5) The search for artificial signals; narrow-band radio or pulsed optical signals. (6) An equation multiplying factors for star formation, planets, life, intelligence and civilisation lifetime; each factor is highly uncertain. (7) If life is common, why no evidence? Answers: life is rare, civilisations are short-lived, travel is difficult, or we have not searched enough. (8) Signatures of technology, such as radio signals or industrial pollutants. (9) An organism that survives extreme conditions; widens the possible habitats for life. (10) It has an icy crust and a subsurface ocean with tidal heating and possible hydrothermal activity. (11) Habitable means conditions could support life; inhabited means life actually exists. (12) It can provide direct samples and test the conditions for life in our own neighbourhood.
+
+\textbf{Practice Problems 12.4.} (1) Aryabhata was a 5th--6th century Indian astronomer and mathematician; he explained the Earth's rotation and eclipses, gave the sidereal day and developed trigonometric tables. (2) His astronomical text, written in 499~CE, summarising his system of astronomy. (3) Varahamihira: compendium of astronomical systems; Brahmagupta: mathematics and planetary theory, zero; Bhaskara II: comprehensive astronomy and instruments. (4) An early Sanskrit astronomical treatise describing a spherical Earth and planetary motion. (5) Masonry observatories built by Maharaja Jai Singh~II in the 18th century at Delhi, Jaipur, Ujjain, Varanasi and Mathura. (6) A giant sundial at the Jantar Mantar. (7) It is the largest and best-preserved Jantar Mantar, an outstanding example of astronomical architecture. (8) Saha developed the ionization equation that explains stellar spectra. (9) The limiting mass of a white dwarf, about $1.4\Msun$; discovered by Subrahmanyan Chandrasekhar. (10) Rakesh Sharma and Kalpana Chawla (or Sunita Williams). (11) It shows the long tradition of observation and mathematics in India and connects to modern science. (12) As shadows of the Earth or Moon falling on the other body, not as a demon swallowing the Sun.
+
+\textbf{Practice Problems 12.5.} (1) 1969; Vikram Sarabhai. (2) Giant Metrewave Radio Telescope near Narayangaon, Pune; 30 dishes, low-frequency radio astronomy. (3) Water molecules on the Moon. (4) India's first Mars orbiter; first nation to reach Mars orbit on its first attempt. (5) India's first dedicated astronomy satellite; UVIT, LAXPC, SXT, CZTI, SSM. (6) First soft landing near the lunar south pole. (7) India's solar observatory at L1, launched 2023, halo orbit 2024. (8) A gravitational-wave detector in Hingoli, Maharashtra, approved 2023. (9) Hanle (2~m) and Devasthal (3.6~m). (10) To share in a next-generation extremely large optical/infrared telescope. (11) It develops technology, inspires students and provides data on climate, weather and the universe. (12) Large facilities are expensive and complex; sharing expertise and data accelerates discovery.
+
+\textbf{Practice Problems 12.6.} (1) Examples: satellite navigation, digital imaging detectors, remote sensing, medical imaging. (2) Light pollution hides the night sky, disrupts nocturnal ecosystems and wastes energy; use shielded, downward-directed lighting and support dark-sky reserves. (3) Astronomy trains quantitative reasoning, model building and the evaluation of evidence. (4) Exoplanets reveal the diversity of planetary systems and help us understand Earth's climate and habitability. (5) Use dark-sky-friendly lighting and avoid unnecessary outdoor illumination. (6) The overview effect is the shift in perspective reported by astronauts seeing the Earth from space. (7) Astronomy connects physics, mathematics, history, culture and technology and builds scientific literacy. (8) Astronomy links science, culture and technology through instruments, calendars, navigation and space exploration.
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos}, chapters on exoplanets and astrobiology.
+  \item NASA Exoplanet Exploration (\url{exoplanets.nasa.gov}) and the JWST exoplanet pages.
+  \item ISRO missions (\url{www.isro.gov.in}), AstroSat, Chandrayaan and Aditya-L1 pages; NCRA--TIFR GMRT pages.
+  \item \emph{Cosmos: A Personal Voyage} (Carl Sagan) and \emph{Cosmos: Possible Worlds} for the cultural and historical background.
+\end{itemize}

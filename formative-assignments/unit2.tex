@@ -1,0 +1,199 @@
+% ======================================================================
+%  FORMATIVE ASSIGNMENT 2 -- UNIT II
+%  BPHYS-MDC-201: Astronomy and Astrophysics
+%  Compile with: pdflatex unit2.tex  (run twice)
+% ======================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=2.0cm,top=2.0cm,bottom=2.0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs,tabularx}
+\usepackage{hyperref}
+
+\definecolor{spublue}{RGB}{16,48,96}
+\definecolor{spugold}{RGB}{183,132,34}
+\hypersetup{colorlinks=true,linkcolor=spublue,urlcolor=spublue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Formative Assignment 2}
+\fancyhead[R]{\small BPHYS-MDC-201}
+\fancyfoot[L]{\tiny\itshape Independent study material --- not affiliated with SPU Mandi}
+\fancyfoot[C]{\small Page \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\newcommand{\Msun}{\ensuremath{M_\odot}}
+
+\newtcolorbox{instructions}{
+  enhanced,breakable,colback=spublue!5,colframe=spublue,
+  title={Instructions},fonttitle=\bfseries,coltitle=white,
+  arc=2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  before upper={\small}
+}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Astronomy and Astrophysics}\\[2pt]
+{\small BPHYS-MDC-201 \quad$\cdot$\quad B.Sc. Physics (Major), Semester II (MDC)}\\[2pt]
+{\small Based on the syllabus provided by Sardar Patel University, Mandi}\\[8pt]
+{\large\bfseries Formative Assignment 2}\\[3pt]
+{\large Unit II: Telescopes and the Lives of Stars}\\[4pt]
+{\small Time: 45 minutes \quad$\cdot$\quad Maximum marks: 30}\\[4pt]
+{\small\itshape Independent, unofficial study material.}\\[1pt]
+{\small\itshape Not affiliated with, sponsored by, or endorsed by Sardar Patel University, Mandi.}\\[1pt]
+{\small\itshape Prepared with AI assistance: DeepSeek's \texttt{deepseek-flash} model via DeepSeek Harness 0.3.0-rc.4.}
+\end{center}
+
+\vspace{0.2cm}
+\noindent\textbf{Name:} \rule{5.0cm}{0.4pt}\qquad
+\textbf{Roll No.:} \rule{3.0cm}{0.4pt}\qquad
+\textbf{Date:} \rule{2.3cm}{0.4pt}
+
+\begin{instructions}
+\begin{itemize}
+  \item This is an independent formative assignment prepared in accordance with the syllabus provided by Sardar Patel University, Mandi. It is not an official University examination or assessment.
+  \item Attempt \textbf{all} questions. Section D has an internal choice: answer \textbf{either} (a) \textbf{or} (b).
+  \item The marks for each question are indicated in the section headings.
+  \item Write clearly and use diagrams wherever they help your answer.
+  \item It is intended to give you feedback on your understanding; explain your reasoning, not just the final answer.
+\end{itemize}
+\end{instructions}
+
+\vspace{0.2cm}
+\textcolor{spublue}{\rule{\linewidth}{0.8pt}}
+
+\section*{Section A: Multiple Choice Questions \hfill (6 $\times$ 1 = 6 marks)}
+\begin{enumerate}[label=\textbf{A\arabic*.},leftmargin=2.4em,itemsep=4pt]
+  \item Which band of the electromagnetic spectrum is used to study gas at millions of kelvin?
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item Radio
+    \item Infrared
+    \item X-ray
+    \item Visible
+  \end{enumerate}
+  \item The light-gathering power of a telescope is proportional to
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item the diameter $D$
+    \item $D^2$
+    \item $1/D^2$
+    \item the focal length
+  \end{enumerate}
+  \item The absolute magnitude of a star is its apparent magnitude if it were placed at a distance of
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item 1 AU
+    \item 1 light-year
+    \item 10 parsecs
+    \item 100 parsecs
+  \end{enumerate}
+  \item Which of the following spectral types is the hottest?
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item O
+    \item B
+    \item A
+    \item G
+  \end{enumerate}
+  \item The Sun is a G2V star. The letter ``V'' indicates that it is a
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item white dwarf
+    \item main-sequence star
+    \item supergiant
+    \item variable star
+  \end{enumerate}
+  \item The final remnant of a Sun-like star is expected to be a
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item neutron star
+    \item black hole
+    \item white dwarf
+    \item brown dwarf
+  \end{enumerate}
+\end{enumerate}
+
+\section*{Section B: Very Short Answers \hfill (4 $\times$ 2 = 8 marks)}
+\begin{enumerate}[label=\textbf{B\arabic*.},leftmargin=2.4em,itemsep=6pt]
+  \item Why are some telescopes placed in space? Name two space telescopes. \hfill (2)
+  \item Distinguish between a refracting and a reflecting telescope. Give one advantage of a reflector. \hfill (2)
+  \item What is stellar parallax? How is distance related to the parallax angle? \hfill (2)
+  \item What is the difference between apparent magnitude and absolute magnitude? Why is the magnitude scale described as ``backwards''? \hfill (2)
+\end{enumerate}
+
+\section*{Section C: Short Answers \hfill (3 $\times$ 3 = 9 marks)}
+\begin{enumerate}[label=\textbf{C\arabic*.},leftmargin=2.4em,itemsep=6pt]
+  \item Describe the Hertzsprung--Russell diagram. Label its main regions and state where the Sun lies. \hfill (3)
+  \item Explain how stars produce energy. Why is the Sun stable rather than exploding? \hfill (3)
+  \item Describe the life cycle of a Sun-like star from the main sequence to its final remnant. \hfill (3)
+\end{enumerate}
+
+\section*{Section D: Long Answer \hfill (1 $\times$ 7 = 7 marks)}
+\begin{enumerate}[label=\textbf{D\arabic*.},leftmargin=2.4em,itemsep=6pt]
+  \item Answer \textbf{either} (a) \textbf{or} (b). \hfill (7)
+  \begin{enumerate}[label=(\alph*),leftmargin=1.8em,itemsep=4pt,topsep=4pt]
+    \item Describe the life cycle of a massive star (more than about $8\Msun$) from its formation to its final remnant. Include the successive fusion stages, the role of the iron core, the supernova, and the formation of a neutron star or black hole. Mention how such stars enrich the interstellar medium.
+    \item Explain why astronomers observe the universe at radio, infrared, ultraviolet and X-ray wavelengths. Why are some observations made from space? Discuss the roles of the GMRT, AstroSat and the James Webb Space Telescope.
+  \end{enumerate}
+\end{enumerate}
+
+\newpage
+\section*{Marking Scheme and Answer Key (Instructor Copy)}
+
+\noindent\emph{Award marks for correct reasoning and clear explanation, not only for exact wording. The scheme indicates the main points expected.}
+
+\subsection*{Section A (6 marks)}
+\begin{center}
+\small
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+\textbf{A1} & \textbf{A2} & \textbf{A3} & \textbf{A4} & \textbf{A5} & \textbf{A6} \\
+\midrule
+(c) & (b) & (c) & (a) & (b) & (c) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Section B (2 marks each)}
+\begin{itemize}
+  \item \textbf{B1.} The atmosphere absorbs UV, X-rays and much of the infrared and blurs images; space avoids these problems (1). Examples: Hubble, James Webb, Chandra, AstroSat (any two) (1).
+  \item \textbf{B2.} A refractor uses lenses; a reflector uses mirrors (1). Advantage: no chromatic aberration, or can be made much larger, or supported from behind (1).
+  \item \textbf{B3.} The apparent shift of a nearby star against distant background stars as the Earth moves around the Sun (1). $d(\mathrm{pc})=1/p(\mathrm{arcsec})$ (1).
+  \item \textbf{B4.} Apparent magnitude is brightness as seen from Earth; absolute magnitude is brightness at 10~pc (1). The scale is backwards because smaller (more negative) magnitudes mean brighter objects; a difference of 5 magnitudes is a factor of 100 (1).
+\end{itemize}
+
+\subsection*{Section C (3 marks each)}
+\begin{itemize}
+  \item \textbf{C1.} Axes: luminosity against temperature/colour, with temperature decreasing to the right (1). Main sequence diagonal from hot, bright to cool, faint (1). Giants/supergiants above/right and white dwarfs below/left; Sun on the main sequence at about 5800~K and $1L_\odot$ (1).
+  \item \textbf{C2.} Nuclear fusion of hydrogen into helium in the core, mainly the proton--proton chain, converting a small mass into energy via $E=mc^2$ (2). Hydrostatic equilibrium and a negative feedback loop regulate the fusion rate (1).
+  \item \textbf{C3.} Main sequence $\to$ red giant (core hydrogen exhausted, shell burning) $\to$ helium flash/AGB $\to$ planetary nebula $\to$ white dwarf (2). White dwarf is supported by electron degeneracy pressure and has a maximum mass of about $1.4\Msun$ (1).
+\end{itemize}
+
+\subsection*{Section D (7 marks; answer either (a) or (b))}
+\textbf{D1(a) Life cycle of a massive star:}
+\begin{itemize}
+  \item Forms from a molecular cloud; reaches the main sequence and fuses hydrogen (1).
+  \item Successive fusion stages: helium, carbon, neon, oxygen, silicon, culminating in iron (2).
+  \item Iron core cannot release energy by fusion; core collapses when it exceeds the Chandrasekhar limit (1).
+  \item Core-collapse supernova (Type II), dispersing outer layers (1).
+  \item Remnant: neutron star (about 1.4--3$\Msun$) or black hole (above about 3$\Msun$) (1).
+  \item Enrichment of the ISM with heavy elements, seeding new stars and planets (1).
+\end{itemize}
+
+\noindent\textbf{D1(b) Multi-wavelength astronomy:}
+\begin{itemize}
+  \item Radio: cold hydrogen (21~cm), pulsars, radio galaxies, molecular gas (1).
+  \item Infrared: dust, cool stars, early galaxies, exoplanet atmospheres (1).
+  \item Ultraviolet: hot stars, white dwarfs, quasars (1).
+  \item X-ray: million-degree gas, accretion disks, neutron stars and black holes (1).
+  \item Space needed because the atmosphere absorbs UV/X-rays and much of IR and blurs images (1).
+  \item GMRT: Indian low-frequency radio interferometer for pulsars, galaxies and the ISM; AstroSat: Indian multi-wavelength satellite (UV and X-ray); JWST: infrared space telescope at L2 for early galaxies and exoplanet atmospheres (2 marks for all three, 1 for two).
+\end{itemize}
+
+\vfill
+\noindent\emph{Total: 30 marks.}
+
+\end{document}

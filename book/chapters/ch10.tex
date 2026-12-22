@@ -1,0 +1,241 @@
+\chapter{Galaxies, Clusters and Dark Matter}
+\chaptermark{Galaxies, Clusters and Dark Matter}
+\label{ch:galaxies}
+
+\begin{chapterquote}
+``The universe is not only queerer than we suppose, but queerer than we can suppose.''\\[2pt]
+--- J.~B.~S. Haldane
+\end{chapterquote}
+
+The Milky Way is only one galaxy among billions. When we look beyond it, we find galaxies of different shapes, sizes and colours, organised into groups, clusters, filaments and vast voids. And the more closely we study them, the more we find that most of the mass is not in the stars at all. In this chapter we survey the world of galaxies, the large-scale structure of the universe, and the evidence for dark matter.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item outline how galaxies were discovered to lie beyond the Milky Way;
+  \item classify galaxies into spiral, elliptical and irregular types and describe their properties;
+  \item describe galaxy clusters, groups, superclusters, filaments and voids;
+  \item explain the evidence for dark matter and why it is needed;
+  \item discuss how galaxies form and evolve through mergers and interactions.
+\end{itemize}
+\end{objectives}
+
+\section{The discovery of galaxies}
+
+For centuries, the faint fuzzy patches called ``nebulae'' were a puzzle. Immanuel Kant suggested in 1755 that some of them might be ``island universes''---great systems of stars lying far beyond the Milky Way. Others, including William Herschel, thought they were clouds within our galaxy. The debate came to a head in 1920 in the Shapley--Curtis debate, in which Harlow Shapley argued that the nebulae were nearby gas clouds and Heber Curtis argued that they were distant galaxies.
+
+The question was settled by Edwin Hubble in 1923--1924. Using the 2.5~m Hooker telescope at Mount Wilson, Hubble resolved individual stars in the Andromeda Nebula (M31) and identified a Cepheid variable. Using the period--luminosity relation for Cepheids, he estimated its distance as about 900,000 light-years---far outside the Milky Way. (The modern distance is about 2.5 million light-years, because Hubble's calibration was later revised.) The ``nebulae'' were indeed island universes. Hubble went on to show that nearly all galaxies are moving away from us, a discovery that led to modern cosmology (Chapter~11).
+
+\begin{didyouknow}
+The Andromeda Galaxy is the most distant object visible to the naked eye, about 2.5 million light-years away. The light reaching your eye from Andromeda tonight left it long before humans existed. Under dark skies, it appears as a faint smudge in the constellation Andromeda; a photograph with a long exposure reveals its spiral structure and its dwarf companions.
+\end{didyouknow}
+
+\section{Types of galaxies}
+
+Hubble arranged galaxies into a ``tuning fork'' classification, which is still used today:
+
+\begin{itemize}
+  \item \textbf{Spiral galaxies} have a flattened disc, a central bulge and spiral arms. They are labelled Sa, Sb, Sc (and SBa, SBb, SBc for barred spirals), where early types (Sa) have large bulges and tightly wound arms, and late types (Sc) have smaller bulges and more open arms. Spirals are rich in gas and dust and typically have ongoing star formation, giving them blue arms and redder bulges.
+  \item \textbf{Elliptical galaxies} are smooth, round or oval systems with little or no cold gas or dust, and little ongoing star formation. They are labelled E0 (round) to E7 (highly elongated). They are dominated by old, red stars and are often found in clusters. Giant ellipticals can contain trillions of stars, while dwarf ellipticals are much smaller.
+  \item \textbf{Lenticular galaxies} (S0) are intermediate: they have a disc and bulge but no prominent spiral arms, and little gas.
+  \item \textbf{Irregular galaxies} have no regular shape, are often small and gas-rich, and may be undergoing vigorous star formation or interactions. The Magellanic Clouds, satellites of the Milky Way, are irregulars.
+\end{itemize}
+
+The Hubble sequence is not an evolutionary sequence: a spiral does not simply turn into an elliptical. It is a classification of types. Dwarf galaxies are the most numerous galaxies in the universe; the giant spirals and ellipticals that dominate our images are relatively rare. The Milky Way is a barred spiral of type SBbc, and Andromeda is a spiral, while the Triangulum Galaxy (M33) is a smaller spiral.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\scriptsize]
+  % Spiral
+  \begin{scope}[shift={(-4.2,0)}]
+    \fill[yellow!70] (0,0) circle (0.22);
+    \foreach \a in {0,90,180,270} {
+      \draw[thick,blue!55!black,rotate=\a] (0.15,0) .. controls (0.7,0.35) and (1.2,0.1) .. (1.45,-0.45);
+    }
+    \node at (0,-1.55) {(a) Spiral};
+  \end{scope}
+  % Elliptical
+  \begin{scope}[shift={(0,0)}]
+    \fill[orange!30] (0,0) ellipse (1.25 and 0.75);
+    \draw[orange!70!black,thick] (0,0) ellipse (1.25 and 0.75);
+    \fill[orange!55] (0,0) circle (0.28);
+    \node at (0,-1.55) {(b) Elliptical};
+  \end{scope}
+  % Irregular
+  \begin{scope}[shift={(4.2,0)}]
+    \fill[violet!25] (-0.9,-0.4) .. controls (-0.2,-1.1) and (0.8,-0.9) .. (1.1,-0.2)
+      .. controls (1.4,0.5) and (0.6,1.0) .. (0.0,0.8)
+      .. controls (-0.8,0.7) and (-1.2,0.4) .. (-0.9,-0.4);
+    \draw[violet!60!black,thick] (-0.9,-0.4) .. controls (-0.2,-1.1) and (0.8,-0.9) .. (1.1,-0.2)
+      .. controls (1.4,0.5) and (0.6,1.0) .. (0.0,0.8)
+      .. controls (-0.8,0.7) and (-1.2,0.4) .. (-0.9,-0.4);
+    \foreach \x/\y in {-0.5/0.1, 0.2/0.4, 0.7/-0.2, 0.1/-0.5, -0.3/0.5} {
+      \fill[blue!60!black] (\x,\y) circle (0.06);
+    }
+    \node at (0,-1.55) {(c) Irregular};
+  \end{scope}
+\end{tikzpicture}
+\caption{Schematic representations of the three main galaxy types: spiral, elliptical and irregular. Real galaxies have much more complex structure; the diagram is not to scale.}
+\label{fig:galaxytypes}
+\end{figure}
+
+\begin{worked}
+Why do spiral galaxies typically look bluer than elliptical galaxies?
+
+\textbf{Solution.} The blue light in spiral arms comes from young, hot, massive stars, which live only a few million years and therefore trace recent star formation. Spiral galaxies are rich in gas and dust and continue to form stars. Elliptical galaxies contain mostly old, low-mass, cooler stars and have little cold gas, so they lack young blue stars and appear redder.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is a galaxy? How did Hubble prove that Andromeda is outside the Milky Way?
+  \item Describe the three main types of galaxies and give a characteristic of each.
+  \item What is the Hubble tuning fork? What do the labels Sa, Sb, Sc mean?
+  \item Why are spiral galaxies blue and ellipticals red?
+  \item What are irregular galaxies? Give an example.
+  \item Why is the Hubble sequence not an evolutionary sequence?
+  \item What type of galaxy is the Milky Way? What about Andromeda?
+  \item Why are dwarf galaxies important despite being faint?
+  \item What is a lenticular galaxy?
+  \item How do galaxy interactions affect their appearance?
+\end{enumerate}
+\end{practice}
+
+\section{Galaxy formation and evolution}
+
+Galaxies are not static. They form from the collapse of gas in the early universe and grow through mergers and the accretion of gas. In the \emph{hierarchical} picture, small structures form first and merge into larger ones. The Milky Way itself has acquired smaller galaxies over its history, and its halo contains their debris.
+
+When two galaxies collide, the stars rarely collide with each other because the distances between stars are enormous. However, the gas clouds collide and shock, triggering bursts of star formation, and the gravitational interaction produces tidal tails, bridges and rings. Over billions of years, repeated mergers build giant elliptical galaxies, especially in dense cluster environments. Spirals that fall into clusters may lose their gas to the hot intracluster medium and become lenticular or elliptical.
+
+At the centres of many galaxies lie supermassive black holes. When they accrete gas, they can become extremely luminous \emph{active galactic nuclei} (AGN) or \emph{quasars}, outshining the rest of the galaxy. Feedback from AGN---jets and outflows---can heat or expel gas and regulate star formation. The study of galaxy evolution therefore connects star formation, mergers, black holes and cosmology. Observations with Hubble and JWST of distant, young galaxies show that the universe was much more active in star formation in the past, and that galaxy shapes and sizes have changed over cosmic time.
+
+\begin{keyidea}[Galaxies grow by merging]
+The largest galaxies are built by the merger of smaller ones. Collisions trigger bursts of star formation and produce distorted shapes. In dense clusters, environmental effects can strip galaxies of their gas and suppress star formation.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is hierarchical galaxy formation?
+  \item Why do stars in colliding galaxies rarely collide with each other?
+  \item What happens to gas when two galaxies collide?
+  \item What is an active galactic nucleus? What powers it?
+  \item How can AGN feedback affect a galaxy?
+  \item Why are giant ellipticals often found in galaxy clusters?
+  \item What is a starburst galaxy?
+  \item How have Hubble and JWST observations changed our picture of galaxy evolution?
+  \item What is the role of mergers in building the Milky Way?
+  \item Why does environment affect galaxy type?
+\end{enumerate}
+\end{practice}
+
+\section{Clusters and the large-scale structure of the universe}
+
+Galaxies are not distributed uniformly. They are found in groups, clusters and larger structures separated by vast empty regions.
+
+\begin{itemize}
+  \item The \textbf{Local Group} contains the Milky Way, Andromeda, the Triangulum Galaxy and about 80 smaller galaxies, spread over a region roughly 10 million light-years across. The Local Group is dominated by the Milky Way and Andromeda.
+  \item \textbf{Galaxy clusters} contain hundreds to thousands of galaxies, bound by gravity and immersed in hot intracluster gas (observed in X-rays). The Virgo Cluster, about 54 million light-years away, is the nearest large cluster and contains over 1,000 galaxies. The Coma Cluster is another rich cluster. Clusters are the largest gravitationally bound structures in the universe.
+  \item \textbf{Superclusters} are larger collections of clusters and groups, such as the Virgo Supercluster and the Laniakea Supercluster. They are not fully bound and are still forming.
+  \item On the largest scales, galaxies form a \textbf{cosmic web} of filaments, sheets, clusters and vast \textbf{voids}. The Sloan Digital Sky Survey and other surveys have mapped this pattern using hundreds of thousands of galaxies. The web is thought to trace the distribution of dark matter, with galaxies forming where dark matter halos are densest.
+\end{itemize}
+
+The existence of large-scale structure is a key constraint on cosmology: it reflects the tiny density fluctuations present in the early universe, amplified by gravity over billions of years. The cosmic microwave background (Chapter~11) shows those seeds as temperature ripples of about one part in 100,000.
+
+\begin{worked}
+The Local Group is about 10 million light-years across. How long does light take to cross it? How does that compare with the age of the universe?
+
+\textbf{Solution.} Light takes about 10 million years to cross the Local Group. This is less than 1\% of the age of the universe (13.8 billion years). The Local Group is therefore a relatively small structure on cosmic scales, and its galaxies are gravitationally bound; it is not expanding internally.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is the Local Group? Name its largest members.
+  \item What is a galaxy cluster? How many galaxies does a rich cluster contain?
+  \item What is the Virgo Cluster? How far away is it?
+  \item What is the cosmic web? What are voids?
+  \item What is a supercluster? Give an example.
+  \item Why is the intracluster gas hot? How is it observed?
+  \item How does the large-scale structure of the universe reflect the early universe?
+  \item What is the difference between a galaxy group and a galaxy cluster?
+  \item Why are clusters not expanding?
+  \item How do surveys such as the Sloan Digital Sky Survey help us map the universe?
+\end{enumerate}
+\end{practice}
+
+\section{Dark matter}
+
+When astronomers measure the masses of galaxies and clusters, they find far more mass than can be accounted for by the visible stars, gas and dust. This missing mass is called \emph{dark matter}. It does not emit, absorb or reflect light, but it reveals itself through its gravity.
+
+The evidence for dark matter comes from several independent directions:
+
+\begin{itemize}
+  \item \textbf{Galaxy rotation curves.} In the 1970s Vera Rubin and others measured the velocities of gas and stars in spiral galaxies and found that rotation speeds remain roughly constant (or even rise) far beyond the visible disc. Applying Newtonian gravity, this implies a large amount of unseen mass in an extended halo. Without dark matter, the rotation speed should fall as the square root of distance beyond the visible matter.
+  \item \textbf{Galaxy clusters.} In 1933 Fritz Zwicky measured the velocities of galaxies in the Coma Cluster and found that they were moving too fast to be held together by the visible mass. X-ray observations later showed that clusters contain large amounts of hot gas, and gravitational lensing reveals even more mass.
+  \item \textbf{Gravitational lensing.} Massive objects bend light from background galaxies. The amount of bending by clusters is much greater than expected from the visible mass alone. In the Bullet Cluster, the mass inferred from lensing is separated from the hot gas, which is what you would expect if dark matter and gas behaved differently during a collision.
+  \item \textbf{Cosmic microwave background.} The pattern of temperature fluctuations in the CMB can be fitted with a model containing about 5\% ordinary matter, 27\% dark matter and 68\% dark energy. This is the standard \emph{$\Lambda$CDM} model.
+  \item \textbf{Structure formation.} Computer simulations of cosmic structure formation require dark matter to produce the observed cosmic web; ordinary matter alone would not have had time to clump into galaxies.
+\end{itemize}
+
+What is dark matter? Its nature is unknown. It must be \emph{cold} (non-relativistic) to allow structure to form, and it must interact gravitationally but not electromagnetically. Candidates include weakly interacting massive particles (WIMPs), axions, sterile neutrinos and primordial black holes. Massive compact halo objects (MACHOs) such as brown dwarfs, planets and black holes have been searched for and cannot account for most of the dark matter. Direct detection experiments, collider searches and astronomical observations are all being used to identify it. Dark matter is one of the greatest unsolved problems in physics.
+
+Dark matter is not the same as dark energy. Dark matter clusters and slows the expansion of the universe; dark energy is a smooth, repulsive influence that accelerates the expansion (Chapter~11). Together they make up about 95\% of the universe's energy content.
+
+\begin{worked}
+A spiral galaxy has a measured rotation speed of $200$~km\,s$^{-1}$ at a radius of 10~kpc. Estimate the mass enclosed within that radius and compare it with the visible mass (roughly $10^{10}\Msun$).
+
+\textbf{Solution.} Using $v^2=GM/r$,
+\[
+M=\frac{v^2r}{G}
+=\frac{(2.0\times10^5)^2(10\times3.09\times10^{19})}{6.67\times10^{-11}}
+\approx1.9\times10^{41}\ \mathrm{kg}\approx9.5\times10^{10}\Msun.
+\]
+The total mass is about ten times the visible mass, implying a substantial dark matter halo.
+\end{worked}
+
+\begin{keyidea}[Dark matter is inferred, not seen]
+Dark matter is detected through its gravitational effects on rotation curves, galaxy clusters, lensing and the CMB. It is about 27\% of the universe's energy content, while ordinary matter is only about 5\%. Its particle nature remains unknown.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is dark matter? Why is it called ``dark''?
+  \item Explain how galaxy rotation curves provide evidence for dark matter.
+  \item What did Zwicky discover in the Coma Cluster?
+  \item What is gravitational lensing? How does the Bullet Cluster support dark matter?
+  \item What does the cosmic microwave background tell us about dark matter?
+  \item Why does structure formation require dark matter?
+  \item What is a WIMP? Why is it a candidate for dark matter?
+  \item What are MACHOs, and why are they not the main form of dark matter?
+  \item What is the difference between dark matter and dark energy?
+  \item Why is the nature of dark matter considered one of the biggest unsolved problems in physics?
+  \item What fraction of the universe's energy content is dark matter? What fraction is ordinary matter?
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item Hubble proved that spiral nebulae are distant galaxies by detecting Cepheids in Andromeda. Galaxies are classified as spiral, elliptical, lenticular and irregular.
+  \item Spiral galaxies have gas, dust and ongoing star formation; ellipticals are dominated by old stars and have little gas. The Hubble sequence is not an evolutionary sequence.
+  \item Galaxies form hierarchically through mergers and gas accretion. Collisions trigger star formation and can transform spirals into ellipticals. AGN feedback regulates star formation.
+  \item Galaxies are grouped into the Local Group, clusters, superclusters and the cosmic web of filaments and voids. The Virgo Cluster is the nearest rich cluster.
+  \item Dark matter is inferred from flat rotation curves, cluster dynamics, gravitational lensing, the CMB and structure formation. It makes up about 27\% of the universe; ordinary matter is about 5\%.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Galaxy}, \textbf{Shapley--Curtis debate}, \textbf{Cepheid variable}, \textbf{Hubble sequence}, \textbf{spiral galaxy}, \textbf{elliptical galaxy}, \textbf{lenticular galaxy}, \textbf{irregular galaxy}, \textbf{dwarf galaxy}, \textbf{hierarchical formation}, \textbf{starburst}, \textbf{AGN}, \textbf{quasar}, \textbf{Local Group}, \textbf{galaxy cluster}, \textbf{Virgo Cluster}, \textbf{intracluster gas}, \textbf{supercluster}, \textbf{cosmic web}, \textbf{void}, \textbf{dark matter}, \textbf{rotation curve}, \textbf{gravitational lensing}, \textbf{Bullet Cluster}, \textbf{$\Lambda$CDM}, \textbf{WIMP}, \textbf{MACHO}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 10.1.} (1) A gravitationally bound system of stars, gas, dust and dark matter; Hubble resolved a Cepheid in Andromeda and derived a distance far outside the Milky Way. (2) Spiral: disc, arms, star formation; elliptical: smooth, old stars, little gas; irregular: no regular shape, gas-rich. (3) A classification scheme; Sa has a large bulge and tight arms, Sc has a small bulge and open arms. (4) Spirals have young blue stars from ongoing star formation; ellipticals have old red stars. (5) Galaxies with no regular structure; Magellanic Clouds. (6) It is a morphological classification, not an evolutionary path; mergers can change type. (7) Milky Way is SBbc; Andromeda is a spiral (SA(s)b). (8) They are the most numerous and preserve clues to the early universe and dark matter. (9) A galaxy with a disc and bulge but no spiral arms, little gas. (10) Interactions trigger starbursts, produce tidal tails and can transform morphology.
+
+\textbf{Practice Problems 10.2.} (1) Small structures form first and merge into larger ones. (2) The distances between stars are huge compared with stellar sizes. (3) Gas clouds collide, shock and form new stars. (4) A galactic nucleus powered by accretion onto a supermassive black hole; it can outshine the galaxy. (5) Jets and winds heat or expel gas, reducing star formation. (6) Dense cluster environments promote mergers and gas stripping, building giant ellipticals. (7) A galaxy with an exceptionally high star formation rate. (8) They reveal distant, younger galaxies and show that galaxies have grown and changed over time. (9) The Milky Way has merged with smaller galaxies, including Gaia--Enceladus. (10) Dense environments strip gas and promote mergers, favouring early-type galaxies.
+
+\textbf{Practice Problems 10.3.} (1) The group containing the Milky Way, Andromeda and about 80 smaller galaxies; Milky Way and Andromeda dominate. (2) A gravitationally bound collection of hundreds to thousands of galaxies; rich clusters have over 1,000. (3) The nearest rich cluster, about 54 million light-years away. (4) The network of filaments and clusters of galaxies on the largest scales; voids are large underdense regions. (5) A large grouping of clusters; Laniakea. (6) It is heated by shocks and feedback to millions of degrees; observed in X-rays. (7) It reflects the growth of tiny density fluctuations from the early universe. (8) A group is a small collection of tens of galaxies; a cluster has hundreds to thousands. (9) They are gravitationally bound and have decoupled from cosmic expansion. (10) They map the positions of millions of galaxies over large volumes, revealing structure.
+
+\textbf{Practice Problems 10.4.} (1) Matter that does not interact electromagnetically but exerts gravity. (2) Rotation speeds stay flat at large radii, implying more mass than visible. (3) Galaxies in Coma move too fast to be bound by visible mass. (4) The bending of light by mass; in the Bullet Cluster, lensing mass is separated from the hot gas, indicating collisionless dark matter. (5) It implies about 5\% ordinary matter, 27\% dark matter, 68\% dark energy. (6) Dark matter provides the gravitational seeds needed for structure to grow fast enough. (7) A weakly interacting massive particle hypothesised to be a thermal relic; its interactions are weak but gravitational. (8) Massive compact halo objects; searches show they cannot account for most dark matter. (9) Dark matter clusters and attracts; dark energy is smooth and causes accelerated expansion. (10) Its nature is unknown and it constitutes most of the mass in the universe. (11) About 27\% dark matter, about 5\% ordinary matter.
+
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos}, chapters on galaxies and cosmology.
+  \item B.~W. Carroll and D.~A. Ostlie, \emph{An Introduction to Modern Astrophysics}, Chapters 26--27.
+  \item NASA's \emph{Galaxies} pages and the Hubble Deep Field images.
+  \item Vera Rubin's autobiographical and popular writings on dark matter; SDSS image galleries.
+\end{itemize}

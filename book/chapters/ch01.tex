@@ -1,0 +1,302 @@
+\chapter{The Celestial Sphere and the Night Sky}
+\chaptermark{The Celestial Sphere and the Night Sky}
+\label{ch:sky}
+
+\begin{chapterquote}
+``We are a way for the cosmos to know itself.''\\[2pt]
+--- Carl Sagan, \emph{Cosmos}
+\end{chapterquote}
+
+Step outside on a clear, dark night and the sky looks like a vast dome dotted with lights. Some lights are steady and form recognisable patterns; one or two may shine with a steady, non-twinkling light; a faint, milky band may arch overhead. With a little practice you can learn to name objects, predict when they will appear, and understand why the scene changes from hour to hour and from month to month. This chapter helps you build that skill. We begin with the simple but powerful idea of the \emph{celestial sphere}, then learn how astronomers label positions on the sky and why those labels are more useful than they first appear.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item describe what is meant by the celestial sphere and identify its main reference points and circles;
+  \item distinguish constellations from asterisms and explain why the zodiac is special;
+  \item use the altitude--azimuth and equatorial coordinate systems at a qualitative level;
+  \item explain the diurnal and annual motion of the sky and why the visible constellations change with the seasons;
+  \item estimate angular sizes and separations using simple hand-and-arm measurements.
+\end{itemize}
+\end{objectives}
+
+\section{What we see when we look up}
+
+To the unaided eye, the sky is a theatre of light. Most of the bright points are \emph{stars}, enormous balls of glowing gas so far away that they appear as points. A few are \emph{planets}---smaller bodies that shine by reflected sunlight and that slowly wander among the stars. The Sun and the Moon dominate the daytime and night-time sky respectively. A faint band of light, the \emph{Milky Way}, is the combined glow of countless stars in our own galaxy. With binoculars you may see star clusters, a few nebulae, the moons of Jupiter, and the craters of the Moon. With a camera and a long exposure, the stars trace circular arcs as the Earth turns.
+
+The first thing to appreciate is that the sky does not show us distances directly. A bright star may be close and intrinsically faint, while a faint star may be enormously distant and intrinsically brilliant. What we see is how much light reaches us. Astronomy is therefore a detective story: from a few properties of the light that arrives, we infer the nature of the objects that sent it.
+
+\begin{didyouknow}
+The Sun and the Moon both look about the same size on the sky, roughly half a degree across. This is a coincidence. The Sun is about 400 times wider than the Moon, and it is also about 400 times farther away. Because this ratio happens to be almost the same in both cases, their angular sizes are nearly equal---which is why total solar eclipses are possible.
+\end{didyouknow}
+
+A useful practical skill is to estimate angles with your hand held at arm's length. Your little finger is about $1^\circ$ wide; three fingers held together span about $5^\circ$; a closed fist is about $10^\circ$; and a fully spread hand is about $20^\circ$. These are rough numbers that differ from person to person, but they turn your hand into a portable protractor. The Moon's diameter is about $0.5^\circ$, so it is half the width of your little finger. The Plough (Big Dipper) covers roughly $25^\circ$ from end to end.
+
+\begin{worked}
+The Moon has an angular diameter of about $30'$ (30 arcminutes). How many of your little fingers, held at arm's length, would fit across the Moon?
+
+\textbf{Solution.} One little finger is about $1^\circ=60'$. Thus the Moon's diameter is about half a finger-width. In practice one finger covers the Moon easily, with room to spare.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Explain, in one or two sentences, the difference between the \emph{apparent brightness} of a star and its \emph{actual brightness}. Why can the brightest-looking star in the sky be less luminous than a faint-looking star?
+  \item The Sun and the Moon have nearly the same angular size. The Moon is about 400 times closer than the Sun. What does this tell you about their relative physical sizes?
+  \item Estimate the altitude of the Sun at noon if it appears about nine hand-widths above the horizon (spread hand).
+  \item Why is the Milky Way visible as a band rather than as individual stars in a single direction? (Hint: think of the shape of our galaxy and our place in it.)
+\end{enumerate}
+\end{practice}
+
+\section{The celestial sphere: a useful illusion}
+
+Although the sky looks like a dome, it has no physical surface. The stars are at wildly different distances, and there is no roof above us. Nevertheless, we can imagine a huge sphere surrounding the Earth, with the stars ``painted'' on its inside. This imaginary sphere is the \emph{celestial sphere}. Every direction in the sky corresponds to a point on the sphere. Because we are at the centre, the sphere lets us describe positions by direction only, which is exactly what we can measure with our eyes or a telescope.
+
+Several reference features turn out to be useful:
+
+\begin{itemize}
+  \item The \emph{zenith} is the point directly overhead. The \emph{nadir} is directly below, underneath your feet.
+  \item The \emph{horizon} is the great circle $90^\circ$ from the zenith. It divides the visible sky from the part hidden by the Earth.
+  \item The \emph{celestial poles} are the points about which the sky appears to rotate. The north celestial pole (NCP) lies close to the star Polaris; the south celestial pole (SCP) lies close to the faint southern star Sigma Octantis. In the northern hemisphere the NCP is above the northern horizon by an angle equal to your latitude.
+  \item The \emph{celestial equator} is the great circle halfway between the poles. It is the projection of the Earth's equator onto the sky.
+  \item The \emph{ecliptic} is the great circle traced by the Sun during the year. It is inclined to the celestial equator by about $23.5^\circ$.
+  \item The \emph{meridian} is the great circle passing through the zenith, the poles and the north--south points of the horizon. The Sun crosses the meridian at local noon.
+\end{itemize}
+
+Figure~\ref{fig:celestialsphere} shows these features schematically. The sky appears to rotate from east to west about the line joining the celestial poles. This apparent rotation is caused not by the sky but by the Earth spinning on its own axis. The celestial sphere is thus a convenient stage set: we attach the stars to it, and then combine the Earth's rotation with the Earth's orbital motion to understand why the sky looks different at different times.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.05,>=Stealth,font=\small]
+  \def\R{3.1}
+  % celestial sphere
+  \draw[thick,spublue] (0,0) circle (\R);
+  % horizon
+  \draw[semithick] (0,0) ellipse ({\R} and 0.85);
+  \node[anchor=north] at (0.85,-0.97) {Horizon};
+  % zenith-nadir axis
+  \draw[dashed] (0,-\R)--(0,\R);
+  \node[above] at (0,\R) {Zenith};
+  \node[below] at (0,-\R) {Nadir};
+  % celestial axis, pole altitude 40 deg above north
+  \coordinate (P) at ({(\R)*cos(130)},{(\R)*sin(130)});
+  \coordinate (Q) at ({(\R)*cos(-50)},{(\R)*sin(-50)});
+  \draw[dashed,thick,spugold] (Q)--(P);
+  \node[above left,align=right] at (P) {North celestial pole};
+  \node[below right,align=left] at (Q) {South celestial pole};
+  % celestial equator (schematic great circle perpendicular to the axis)
+  \draw[semithick,teal,rotate around={40:(0,0)}] (0,0) ellipse ({\R} and 1.0);
+  \node[teal,anchor=west] at (2.08,1.63) {Celestial equator};
+  % ecliptic, tilted 23.5 deg to equator (schematic)
+  \draw[semithick,orange!80!black,dashed,rotate around={63.5:(0,0)}] (0,0) ellipse ({\R} and 1.0);
+  \node[orange!80!black,anchor=west] at (1.28,2.68) {Ecliptic};
+  % north-east labels
+  \node[anchor=east] at (-\R,0.05) {N};
+  \node[anchor=west] at (\R,0.05) {S};
+  % observer
+  \fill (0,0) circle (1.5pt);
+  \node[anchor=west] at (0.08,0.1) {Observer};
+\end{tikzpicture}
+\caption{A schematic celestial sphere for an observer in the northern hemisphere. The horizon, celestial equator, ecliptic and celestial axis are shown. The sphere is drawn as if viewed from outside, and the equator/ecliptic ellipses are schematic; the angular size of the figure is not to scale.}
+\label{fig:celestialsphere}
+\end{figure}
+
+\begin{keyidea}[Why a sphere?]
+The celestial sphere is not a physical object. It is a model that converts ``which direction?'' into ``which point on an imaginary globe?''. Astronomers still use it because positions on it can be measured directly and because the Earth's rotation appears, in this picture, as a simple daily rotation of the whole sphere.
+\end{keyidea}
+
+\section{Constellations and the zodiac}
+
+Long before written history, people grouped the brighter stars into patterns. A \emph{constellation} is a region of the sky containing a recognisable star pattern. Modern astronomy recognises 88 constellations, covering the entire sky, as agreed by the International Astronomical Union (IAU). These boundaries are official regions, not just pictures. An \emph{asterism} is a smaller, familiar pattern that is not one of the 88 official constellations: the Big Dipper (Plough) is an asterism within the larger constellation Ursa Major, and the Summer Triangle is an asterism made of stars from three different constellations.
+
+The stars in a constellation usually lie at very different distances from us. They appear together only because they happen to lie along nearly the same line of sight. A constellation is therefore not a physical group of stars (with a few exceptions, such as the stars of the Pleiades, which really are associated). The apparent pattern changes only very slowly over thousands of years, because the stars move through space at different velocities. Constellations as we know them are a convenience of the human eye, but they are a historically and culturally important one: they provide a common map of the sky.
+
+\begin{didyouknow}
+Many cultures have their own star groupings. Indian astronomy developed the system of 27 \emph{nakshatras} (sometimes 28), divisions of the ecliptic used to track the Moon. The names and boundaries differ from the Greek--Arabic constellations, but the purpose is similar: to divide the sky into manageable regions that can be observed and remembered.
+\end{didyouknow}
+
+The \emph{zodiac} is the band of constellations through which the Sun, Moon and planets appear to move. It is centred on the ecliptic. Astrology divides this band into twelve equal signs of $30^\circ$ each, named after twelve constellations. Modern astronomy recognises a thirteenth constellation, Ophiuchus, through which the Sun also passes for about two weeks each year. The signs of astrology no longer match the actual positions of the Sun because of a slow wobble of the Earth's axis called \emph{precession}. Over about 26,000 years, the Earth's rotation axis traces a cone, and the vernal equinox drifts westward along the ecliptic. The zodiac's astrological signs retain their ancient names and dates, but the Sun may now be in a different constellation from the sign assigned to a person's birth date. This is a good example of why astronomical observations, rather than tradition alone, define the sky.
+
+\begin{worked}
+On a particular date the Sun is in the direction of the constellation Gemini as seen from Earth. Which constellation is high in the sky at midnight on that date?
+
+\textbf{Solution.} At midnight we face the part of the sky opposite the Sun. If the Sun is in Gemini, the midnight sky in that direction is occupied by the constellation opposite Gemini on the zodiac, namely Sagittarius. More generally, the constellation at the midnight meridian is roughly $180^\circ$ away from the Sun along the ecliptic.
+\end{worked}
+
+\begin{keyidea}[Constellations vs.\ zodiac]
+Constellations are named regions of the sky (88 in total). The zodiac is a specific band of those constellations along the ecliptic, used historically to track the Sun, Moon and planets. The zodiac is not a separate sphere or a set of magical regions; it is simply the region where solar-system bodies are always found.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item What is the difference between a constellation and an asterism? Give one example of each.
+  \item Why are the stars of a constellation not necessarily members of a single physical group?
+  \item Name the 12 traditional signs of the zodiac. Why is Ophiuchus sometimes called the ``13th zodiac constellation''?
+  \item Explain what precession is and why it means that astrological signs no longer correspond to the Sun's actual position.
+  \item Why do the planets always appear within the zodiac band rather than anywhere in the sky?
+\end{enumerate}
+\end{practice}
+
+\section{Finding positions: altitude and azimuth}
+
+To describe where an object is in the sky, we need a coordinate system, just as we need latitude and longitude on the Earth. The simplest system is the \emph{altitude--azimuth} (or horizontal) system.
+
+\begin{itemize}
+  \item \emph{Altitude} is the angle above the horizon, measured from $0^\circ$ at the horizon to $90^\circ$ at the zenith. It can also be negative for objects below the horizon.
+  \item \emph{Azimuth} is the angle measured along the horizon from a chosen reference direction, usually north, going eastward. Thus north is $0^\circ$, east is $90^\circ$, south is $180^\circ$, and west is $270^\circ$ (or $360^\circ$).
+\end{itemize}
+
+The altitude--azimuth system is intuitive: it tells you exactly where to look. But it has a major disadvantage. Because the Earth rotates, the altitude and azimuth of a star change continuously. A star rising in the east has a low altitude and an azimuth near $90^\circ$; hours later it may be high in the south. The coordinates also depend on where you are on Earth. Southern-hemisphere observers see a completely different part of the celestial sphere. For catalogues and for comparing observations made at different times and places, we need a system fixed to the sky.
+
+\begin{keyidea}[A local system]
+Altitude and azimuth are \emph{local} and \emph{time-dependent}. They are excellent for pointing a telescope right now, but poor for recording an object's permanent position.
+\end{keyidea}
+
+\begin{worked}
+An observer is at latitude $31.7^\circ$N (approximately the latitude of Mandi). What is the altitude of Polaris, and at what azimuth does it appear?
+
+\textbf{Solution.} Polaris lies very close to the north celestial pole. The altitude of the celestial pole above the northern horizon equals the observer's latitude. Therefore Polaris appears at an altitude of about $31.7^\circ$, almost exactly due north (azimuth $0^\circ$). At the equator ($0^\circ$ latitude) the pole sits on the horizon; at the North Pole ($90^\circ$N) it is at the zenith.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item A star is at altitude $35^\circ$ and azimuth $120^\circ$. Describe where you would look.
+  \item At what altitude would the north celestial pole appear to an observer at the equator? At the North Pole?
+  \item Why can an observer in India never see the Southern Cross (Crux) at the northern horizon? What would they need to do to see it?
+  \item Two observers, one in India and one in Australia, observe the same star at the same moment. Is its altitude the same for both? Is its declination the same? Explain.
+  \item Give one situation in which altitude--azimuth coordinates are more useful than equatorial coordinates, and one in which they are less useful.
+\end{enumerate}
+\end{practice}
+
+\section{Finding positions: right ascension and declination}
+
+The \emph{equatorial coordinate system} is fixed to the celestial sphere and is therefore the standard system of Astronomy. It uses two coordinates, analogous to longitude and latitude on Earth:
+
+\begin{itemize}
+  \item \emph{Right ascension} (RA, symbol $\alpha$) is measured eastward along the celestial equator from the \emph{vernal equinox} (the point where the Sun crosses the celestial equator in March). It is usually expressed in hours, minutes and seconds, with $24^\mathrm{h}=360^\circ$, so $1^\mathrm{h}=15^\circ$. RA is like celestial longitude.
+  \item \emph{Declination} (Dec, symbol $\delta$) is the angular distance north or south of the celestial equator, from $-90^\circ$ at the south celestial pole to $+90^\circ$ at the north celestial pole. Dec is like celestial latitude.
+\end{itemize}
+
+Every star has fixed RA and Dec (apart from slow precession and small proper motions). When astronomers publish a catalogue entry, they give these coordinates together with the epoch to which they refer, commonly J2000.0. To find an object, a telescope can be pointed by its equatorial mount, and the object's position is recorded independently of the observer's location.
+
+Why is RA measured in hours? Because the sky rotates at a steady rate: $15^\circ$ per hour. The \emph{local sidereal time} (LST) is the right ascension of the point on the celestial equator currently crossing the local meridian. When an object's RA equals the LST, the object is on the meridian, at its highest point in the sky. This link between RA and time is what makes RA convenient for both catalogue work and scheduling observations.
+
+\begin{keyidea}[Altitude of the pole]
+The altitude of the north celestial pole above the northern horizon is equal to the observer's latitude. This is the key that connects the local sky to the equatorial coordinate system. Equatorial coordinates do not depend on the observer; altitude and azimuth do.
+\end{keyidea}
+
+\begin{worked}
+The bright star Vega has RA $18^\mathrm{h}37^\mathrm{m}$ and Dec $+38.8^\circ$.
+\begin{enumerate}
+  \item Is Vega circumpolar at Mandi (latitude $31.7^\circ$N)?
+  \item Roughly how long after sunset would Vega be highest in the sky if the Sun were at RA $6^\mathrm{h}$ (i.e., during the June solstice)?
+\end{enumerate}
+
+\textbf{Solution.}
+\begin{enumerate}
+  \item A star is circumpolar if its declination exceeds $90^\circ-\phi$, where $\phi$ is the latitude. For $\phi=31.7^\circ$, this threshold is $58.3^\circ$. Vega's declination is $38.8^\circ$, so it is not circumpolar at Mandi: it rises and sets each night.
+  \item The sky turns by $2^\mathrm{h}$ of RA in one hour of time. Vega is on the meridian when LST $=18^\mathrm{h}37^\mathrm{m}$. The Sun is on the meridian at local noon, when LST equals the Sun's RA ($6^\mathrm{h}$). Between noon and midnight LST increases by $12^\mathrm{h}$, reaching $18^\mathrm{h}$ at midnight. Thus Vega is near the meridian around midnight (about $37$ minutes before midnight, since RA $18^\mathrm{h}37^\mathrm{m}$ corresponds to $12^\mathrm{h}37^\mathrm{m}$ after noon).
+\end{enumerate}
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Convert $6^\mathrm{h}$ of right ascension into degrees. How many degrees does the sky rotate in 2 hours?
+  \item Define right ascension and declination. What are the RA and Dec of the north celestial pole? What is the RA of the vernal equinox?
+  \item Why is the equatorial system preferred for star catalogues?
+  \item A star has RA $12^\mathrm{h}$ and Dec $0^\circ$. What does its declination tell you about where it lies relative to the celestial equator? If the LST is $12^\mathrm{h}$, where is the star?
+  \item At latitude $31.7^\circ$N, which bright stars of the Big Dipper (Dec about $50^\circ$--$60^\circ$) are circumpolar? (Consider the circumpolar threshold.)
+  \item The Moon is at RA $4^\mathrm{h}$ and the Sun at RA $16^\mathrm{h}$. Is the Moon visible in the evening sky, the morning sky, or near the Sun? Explain in terms of phase.
+\end{enumerate}
+\end{practice}
+
+\section{The daily and yearly motion of the sky}
+
+\subsection{The daily motion}
+
+The most obvious motion of the sky is its daily rotation. Stars rise in the east, climb to their highest point when they cross the meridian, and set in the west. Photograph the sky for several hours and the stars trace circular arcs centred on the celestial pole. The stars close to the pole never rise or set at all; they trace small circles and remain above the horizon all night. These are the \emph{circumpolar stars}. Their number depends on your latitude: the higher the latitude, the more of the sky is circumpolar. At the North Pole, every visible star is circumpolar; at the equator, no star is circumpolar and all rise and set perpendicular to the horizon.
+
+The angle of the celestial pole above the horizon also determines how the stars move. At the equator the stars rise and set nearly vertically. At mid-latitudes the paths are slanted, and at high latitudes the sky appears to wheel around a point close to the zenith. This is why star trails in long-exposure photographs look like arcs around a point; the centre of the circles is the celestial pole.
+
+\begin{worked}
+How far does a star move across the sky in 3 hours of time? In 40 minutes?
+
+\textbf{Solution.} The Earth rotates $360^\circ$ in about 24 hours, i.e.\ $15^\circ$ per hour. In 3 hours a star moves $45^\circ$; in 40 minutes it moves $10^\circ$. These are angular distances along its diurnal circle, not changes of altitude, which depend on the star's position and the observer's latitude.
+\end{worked}
+
+\subsection{The annual motion}
+
+The sky also changes from month to month. The reason is the Earth's revolution around the Sun. As the Earth moves along its orbit, the Sun appears to move eastward against the background stars, completing a circuit of the ecliptic in about one year. This is why the constellation behind the Sun changes throughout the year, and why different constellations are visible at different seasons.
+
+At any time, the constellations near the direction of the Sun are hidden by daylight. The constellations opposite the Sun are visible at midnight. Six months later, the Earth is on the opposite side of its orbit, so the midday and midnight directions are reversed. Orion dominates the winter evening sky in the northern hemisphere; Scorpius and Sagittarius dominate summer evenings. The sky is not changing: we are changing our vantage point.
+
+The annual motion also explains the \emph{seasons} (discussed in detail in Chapter~2). The axis of the Earth's rotation is tilted by about $23.5^\circ$ relative to the perpendicular to its orbit. As the Earth orbits, the northern and southern hemispheres alternately receive more direct sunlight. The seasons are not caused by the changing distance from the Sun: in fact the Earth is closest to the Sun in early January, during the northern winter. The tilt, not the distance, is the controlling factor.
+
+\begin{didyouknow}
+Because the Earth's axis is tilted, the Sun's path across the sky is higher in summer and lower in winter. The midday Sun at Mandi is high overhead in June, but only about $35^\circ$ above the southern horizon in December. The difference in the length of the day follows from the same tilt: in summer the Sun spends more time above the horizon.
+\end{didyouknow}
+
+\begin{keyidea}[Two motions, two timescales]
+The daily motion (rotation) has a period of about 24 hours. The annual motion (revolution) has a period of about 365.25 days. The daily motion makes the sky turn; the annual motion makes different parts of the sky appear at different seasons. Both are consequences of the Earth's motion, not of the stars moving around us.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item Describe how the night sky would look to an observer at the North Pole during a 24-hour period.
+  \item Why do the constellations visible at midnight change over the course of a year? Answer in terms of the Earth's orbit.
+  \item Explain why the same constellation (e.g.\ Orion) is not visible in the evening sky in June but is visible in December.
+  \item If the Earth did not rotate but still orbited the Sun, how would the sky appear to change? What would be the length of a day and a year in that case?
+  \item Why is the statement ``the Sun moves through the zodiac'' correct from an observational point of view but misleading if taken literally?
+  \item A student says, ``It is summer because we are closer to the Sun.'' Give two observations that contradict this statement.
+\end{enumerate}
+\end{practice}
+
+\section{Finding your way around the sky}
+
+The sky becomes much friendlier once you know a few landmarks. In the northern hemisphere, Polaris marks the north and is the hub of the diurnal rotation. The two ``pointer'' stars of the Big Dipper (Merak and Dubhe) point toward Polaris; the distance from Merak to Dubhe, extended about five times, lands near Polaris. The Big Dipper itself is a useful guide: the opposite pair of stars in the bowl point southward toward Leo, and the handle curves toward the bright star Arcturus in Boötes.
+
+Orion, with its distinctive belt of three stars, is the great signpost of the winter sky. The belt points one way toward Sirius, the brightest star in the night sky, and the other way toward Aldebaran in Taurus. Above and to the left of Orion's belt lies Betelgeuse, a red supergiant; below and to the right is Rigel, a blue supergiant. The contrast in colour between these two stars is a direct visual clue to their different temperatures (Chapter~7).
+
+In the southern hemisphere, the Southern Cross (Crux) and the two bright stars Alpha and Beta Centauri point to the south celestial pole. Polaris is not visible there. Knowing the seasonal constellations and the direction of the celestial pole is the first step toward using star charts and planetarium apps. A printed star chart, a planisphere or a free app such as Stellarium will let you identify what is above you at any date and time. Learning one new constellation per week is a realistic goal for a semester.
+
+\begin{practice}
+\begin{enumerate}
+  \item Use the Big Dipper to locate Polaris. Explain the geometry of the method.
+  \item Why is Orion visible in the evening in December but not in June? What about its position in the southern hemisphere?
+  \item Find a free star-chart app or a printed planisphere and identify three bright stars visible on the next clear night. Record their altitude and azimuth, and compare with the app's values.
+  \item Orion's belt points to Sirius and Aldebaran. What other bright stars can you identify from nearby constellations?
+  \item Observe the Moon at the same time on two consecutive nights. How much has its position relative to the stars changed? Roughly how many degrees is that? (The Moon moves about $13^\circ$ per day against the stars.)
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item The celestial sphere is an imaginary sphere surrounding the Earth on which celestial directions are mapped. Its main features include the zenith, nadir, horizon, celestial poles, celestial equator, ecliptic and meridian.
+  \item There are 88 official constellations. Constellations are regions, not physical groups; asterisms are familiar patterns within them. The zodiac is the band along which the Sun, Moon and planets move. Precession slowly shifts the positions of the equinoxes and hence the astrological signs.
+  \item Altitude--azimuth coordinates are local and time-dependent. Equatorial coordinates (right ascension and declination) are fixed to the sky and are used in catalogues. The altitude of the celestial pole equals the observer's latitude.
+  \item The daily motion is due to Earth's rotation; the annual motion is due to Earth's revolution. Different constellations are visible at different seasons because the Earth's orbital position changes.
+  \item Practical sky-watching uses hand angles, bright landmark stars and the celestial pole.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Celestial sphere}, \textbf{zenith}, \textbf{nadir}, \textbf{horizon}, \textbf{meridian}, \textbf{celestial equator}, \textbf{ecliptic}, \textbf{celestial pole}, \textbf{constellation}, \textbf{asterism}, \textbf{zodiac}, \textbf{precession}, \textbf{altitude}, \textbf{azimuth}, \textbf{right ascension}, \textbf{declination}, \textbf{vernal equinox}, \textbf{local sidereal time}, \textbf{circumpolar star}, \textbf{diurnal motion}, \textbf{annual motion}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 1.1.} (1) Apparent brightness is the brightness as seen from Earth, which depends on both intrinsic luminosity and distance; actual brightness (luminosity) is the total power emitted. (3) About $90^\circ$ (nine spread hands), i.e.\ near the zenith. (4) The Milky Way is the disc of our galaxy seen edge-on from inside.
+
+\textbf{Practice Problems 1.2.} (1) A constellation is an official region of the sky; an asterism is an informal recognisable pattern. Example: Ursa Major (constellation) and the Big Dipper (asterism). (3) Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpius, Sagittarius, Capricornus, Aquarius, Pisces; the Sun also passes through Ophiuchus. (4) Precession is the slow conical wobble of Earth's axis with a period of about 26,000 years, which shifts the equinoxes and the zodiacal positions over time. (5) The planets orbit the Sun near the ecliptic plane, and hence appear near the ecliptic.
+
+\textbf{Practice Problems 1.3.} (2) Altitude of NCP is $0^\circ$ at the equator and $90^\circ$ at the North Pole. (4) Altitude differs, declination is the same (neglecting precession). (5) Altitude--azimuth is useful for pointing now; equatorial is useful for catalogues and records across time and place.
+
+\textbf{Practice Problems 1.4.} (1) $6^\mathrm{h}=90^\circ$; 2 hours $=30^\circ$. (2) NCP: Dec $+90^\circ$ (RA undefined); vernal equinox: RA $0^\mathrm{h}$, Dec $0^\circ$. (3) Because it is fixed to the sky and independent of time and observer. (4) It lies on the celestial equator; when LST $=12^\mathrm{h}$ it is on the meridian. (5) Stars with Dec $>58.3^\circ$ are circumpolar at Mandi. (6) The Moon is $12^\mathrm{h}$ east of the Sun, so it is about full and rises near sunset; it is visible in the evening sky.
+
+\textbf{Practice Problems 1.5.} (2) As the Earth moves around the Sun, the direction opposite the Sun changes, so the midnight sky shows different constellations. (3) In June Orion is close to the Sun's direction and is lost in daylight; in December it is opposite the Sun. (4) With no rotation but with revolution, the sky would slowly turn through $360^\circ$ in one year: the Sun would rise and set once a year, and stars would drift slowly across the sky. A ``day'' would be a year long. (6) Earth is actually closest to the Sun in early January, when the northern hemisphere is in winter; seasons are set by axial tilt, not distance.
+
+\textbf{Practice Problems 1.6.} (1) Extend the line through Merak and Dubhe about five times the distance between them toward the north; it points near Polaris. (2) Orion is opposite the Sun in December, so it is visible all night; in June it is near the Sun and lost in daylight. (4) The belt points toward Sirius (southeast) and Aldebaran (northwest). (5) About $13^\circ$ per day.
+
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos: Astronomy in the New Millennium}, Cambridge University Press --- Chapter 1 (the sky) and Chapter 2 (the celestial sphere).
+  \item N.~DeGrasse Tyson, \emph{Astrophysics for People in a Hurry}, Norton --- a lively overview for non-specialists.
+  \item Stellarium (free planetarium software, \url{www.stellarium.org}) and NASA's \emph{Sky Cal} (free) for planning observations.
+  \item Any good planisphere or monthly star chart; compare with what you see.
+\end{itemize}

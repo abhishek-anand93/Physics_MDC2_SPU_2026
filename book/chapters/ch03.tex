@@ -1,0 +1,297 @@
+\chapter{The Sun and the Solar System}
+\chaptermark{The Sun and the Solar System}
+\label{ch:sun}
+
+\begin{chapterquote}
+``Somewhere, something incredible is waiting to be known.''\\[2pt]
+--- attributed to Carl Sagan
+\end{chapterquote}
+
+Every star we see at night is a sun, and our Sun is the one star we can study in detail. It provides almost all the energy that drives the Earth's climate, weather and life. Around it orbit eight planets, along with dwarf planets, moons, asteroids, comets and countless smaller bodies. In this chapter we examine the Sun as a star, survey the planets, and learn the three laws that govern planetary motion.
+
+\begin{objectives}
+After studying this chapter you should be able to:
+\begin{itemize}
+  \item describe the Sun's composition, internal structure, energy source and sunspot cycle;
+  \item distinguish terrestrial from Jovian planets and describe the main features of each planet;
+  \item state and apply Kepler's three laws of planetary motion at a conceptual level;
+  \item explain what qualifies as a planet and why Pluto is classified as a dwarf planet.
+\end{itemize}
+\end{objectives}
+
+\section{The Sun's family}
+
+The Solar System consists of the Sun and everything gravitationally bound to it. The Sun contains about $99.86\%$ of the total mass; the planets, moons, asteroids and comets make up the rest. The eight planets orbit in nearly the same plane (the ecliptic), in the same direction, and on nearly circular paths. This regularity is a strong clue that the Solar System formed from a rotating disk of material (Chapter~4).
+
+Distances in the Solar System are measured conveniently in \emph{astronomical units} (AU). One AU is the average Earth--Sun distance, about $1.496\times10^{11}$~m. Light takes about 8 minutes 20 seconds to travel this distance. Neptune, the outermost planet, is about 30 AU from the Sun, so sunlight takes about 4.2 hours to reach it.
+
+A sense of scale is essential. Imagine the Sun reduced to a grapefruit about 10~cm across. The Earth would then be a grain of sand about 1~mm across, orbiting at a distance of about 11~m. Jupiter would be a small marble about 1~cm across at about 56~m. Neptune would be a peppercorn at about 320~m. Space is overwhelmingly empty, and the planets are tiny compared with the distances between them.
+
+\begin{worked}
+Light takes about 8.3 minutes to reach the Earth from the Sun. How far is the Sun from the Earth, in metres?
+
+\textbf{Solution.} Distance $=$ speed $\times$ time $= (3.0\times10^8\ \mathrm{m\,s^{-1}})\times(8.3\times60\ \mathrm{s}) \approx 1.5\times10^{11}$~m. This is one astronomical unit.
+\end{worked}
+
+\section{The Sun as a typical star}
+
+The Sun is a main-sequence star of spectral type G2V, with a surface temperature of about $5770$~K (roughly $5500^\circ$C). It is not unusual in composition: by mass it is about 73\% hydrogen, 25\% helium and 2\% heavier elements, similar to the primordial material from which the universe formed. Its mass is about $2\times10^{30}$~kg, some 333,000 times the Earth's mass, and its radius is about 696,000~km, about 109 Earth radii. In terms of stellar populations, the Sun is more massive and more luminous than most stars---most stars are dim red dwarfs---but it is a perfectly ordinary example of a main-sequence star of its type.
+
+\subsection{Internal structure}
+
+The Sun is not a solid body; it is a ball of plasma held together by gravity and kept from collapsing by the pressure of hot gas and radiation. Its interior is divided into layers:
+
+\begin{itemize}
+  \item The \emph{core}, the central region out to about a quarter of the solar radius, has a temperature of about 15 million kelvin and a density about 150 times that of water. Nuclear fusion occurs here.
+  \item The \emph{radiative zone} surrounds the core. Energy is carried outward by radiation, through a dense plasma; a photon may take tens of thousands of years to random-walk its way out.
+  \item The \emph{convective zone} extends from about 70\% of the radius to the surface. Here energy is carried by convection, like boiling water. Rising hot plasma and sinking cooler plasma produce the granulation visible on the surface.
+  \item The \emph{photosphere} is the visible surface, a thin layer about 500~km thick. It is the source of most of the sunlight we see.
+  \item The \emph{chromosphere} is a transparent layer a few thousand kilometres above the photosphere, visible during total eclipses or with special filters.
+  \item The \emph{corona} is the outer, extremely hot atmosphere, extending millions of kilometres. Its temperature is one to three million kelvin---much hotter than the photosphere. Why the corona is so hot is still an active research problem, and a major objective of missions such as India's Aditya-L1.
+\end{itemize}
+
+Figure~\ref{fig:sunlayers} shows these regions schematically. The Sun has no sharp surface, but the photosphere appears to have one because its density drops rapidly with height. The Sun's outer atmosphere is not static: it continuously streams outward as the \emph{solar wind}, a flow of charged particles that fills the Solar System and shapes the tails of comets.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\scriptsize,>=Stealth]
+  \fill[orange!6] (0,0) circle (3.3);
+  \fill[orange!13] (0,0) circle (3.0);
+  \fill[orange!24] (0,0) circle (2.85);
+  \fill[orange!40] (0,0) circle (2.0);
+  \fill[orange!68] (0,0) circle (0.75);
+  \draw[thick] (0,0) circle (3.85);
+  \draw[thick] (0,0) circle (3.3);
+  \draw[thick] (0,0) circle (3.0);
+  \draw[thick] (0,0) circle (2.85);
+  \draw[thick] (0,0) circle (2.0);
+  \draw[thick] (0,0) circle (0.75);
+  % labels
+  \draw[->] (0.35,0.35) -- (4.3,0.35) node[right] {Core};
+  \draw[->] (1.3,1.2) -- (4.3,1.25) node[right] {Radiative zone};
+  \draw[->] (2.35,1.75) -- (4.3,2.15) node[right] {Convective zone};
+  \draw[->] (3.02,0.6) -- (4.3,3.0) node[right] {Photosphere};
+  \draw[->] (3.4,-0.8) -- (4.3,-1.2) node[right] {Chromosphere};
+  \draw[->] (3.8,-1.6) -- (4.3,-2.1) node[right] {Corona};
+  \node[align=center] at (0,0) {Sun};
+\end{tikzpicture}
+\caption{A schematic cutaway of the Sun, showing the core, radiative zone, convective zone, photosphere, chromosphere and corona. The layer thicknesses are not to scale: the chromosphere and corona are much thinner and more extended, respectively, than drawn.}
+\label{fig:sunlayers}
+\end{figure}
+
+\subsection{How the Sun shines}
+
+The Sun's energy comes from \emph{nuclear fusion} in its core. Under the extreme temperature and density there, protons can overcome their electrical repulsion and fuse into helium nuclei. In the Sun the dominant process is the \emph{proton--proton chain}, in which four protons combine to form one helium-4 nucleus, releasing two positrons, two neutrinos and about 26.7~MeV of energy. The mass of the helium nucleus is slightly less than the mass of the four protons; the missing mass has been converted into energy according to Einstein's relation $E=mc^2$ (Chapter~7). Each second the Sun converts about 4 million tonnes of mass into energy, and about 600 million tonnes of hydrogen into helium. This sounds enormous, but it is only a tiny fraction of the Sun's mass, and the Sun has enough fuel to shine for about another five billion years.
+
+\begin{didyouknow}
+The Sun's energy output is about $3.8\times10^{26}$~W. Of the energy radiated by the Sun, only about one part in two billion is intercepted by the Earth. Yet that tiny fraction powers the climate, the oceans, photosynthesis and almost all life on Earth.
+\end{didyouknow}
+
+\subsection{Sunspots and the solar cycle}
+
+Sunspots are dark patches on the photosphere. They look dark because they are cooler than their surroundings---about $4000$--$4500$~K compared with $5770$~K---but they are still glowing hot; if you could isolate one, it would outshine the full Moon. Sunspots are regions of intense magnetic field that inhibits the upward flow of hot plasma. They typically appear in pairs or groups, and their number waxes and wanes with an average period of about 11 years, the \emph{solar cycle}. At solar maximum there are many sunspots, frequent flares and coronal mass ejections; at solar minimum the Sun is relatively quiet. The cycle is caused by the Sun's differential rotation twisting its magnetic field, which eventually becomes buoyant and erupts through the surface.
+
+Solar activity can affect the Earth. Charged particles from flares and coronal mass ejections travel through the Solar System and can disrupt satellites, communications, power grids and GPS. They also produce auroras when they funnel along Earth's magnetic field into the upper atmosphere. The most famous such event, the Carrington event of 1859, produced auroras visible near the equator and disturbed telegraph systems. Understanding and predicting space weather is a major practical reason to study the Sun.
+
+\begin{worked}
+The Sun converts about $4.0\times10^9$~kg of mass into energy each second. How much mass does it convert in one year? How does this compare with the mass of the Earth?
+
+\textbf{Solution.} One year is $3.16\times10^7$~s, so the mass converted is
+\[
+m=(4.0\times10^9\ \mathrm{kg\,s^{-1}})(3.16\times10^7\ \mathrm{s})\approx1.3\times10^{17}\ \mathrm{kg}.
+\]
+The Earth's mass is $6.0\times10^{24}$~kg, so in a year the Sun converts only about $2\times10^{-8}$ Earth masses into energy---a tiny fraction of its own mass, confirming that the Sun can shine for billions of years.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item List the layers of the Sun from the centre outward and state one key property of each.
+  \item What is the Sun's energy source? Why does the core need to be so hot?
+  \item Why do sunspots appear dark? Are they really cold?
+  \item What is the solar cycle, and what is its approximate period?
+  \item How does solar activity affect the Earth? Give two examples.
+  \item Why is the Sun called a ``typical'' star even though most stars are red dwarfs? Explain the sense in which it is typical.
+  \item Estimate the time light takes to travel from the Sun to Neptune (30~AU).
+\end{enumerate}
+\end{practice}
+
+\section{The terrestrial planets}
+
+The four inner planets---Mercury, Venus, Earth and Mars---are called \emph{terrestrial} (Earth-like) planets. They are small, dense, rocky bodies with central iron cores, thin or moderate atmospheres, and solid surfaces marked by craters, volcanoes, canyons or riverbeds. They orbit close to the Sun.
+
+\begin{itemize}
+  \item \textbf{Mercury} is the smallest planet and closest to the Sun, at 0.39~AU. It has almost no atmosphere, so its surface temperature swings from about $430^\circ$C in daytime to $-180^\circ$C at night. It rotates slowly (about 59 Earth days) and orbits in 88 days, so a Mercury ``day'' is very different from an Earth day. Its heavily cratered surface resembles the Moon's. Despite being closest to the Sun, Mercury is not the hottest planet.
+  \item \textbf{Venus} is similar in size to Earth but has a runaway greenhouse atmosphere of carbon dioxide about 90 times as massive as Earth's, with clouds of sulfuric acid. The surface temperature is about $464^\circ$C, hot enough to melt lead, and the pressure is about 90 times Earth's. Venus rotates slowly and backwards (retrograde) with a period of 243 days. Its thick clouds make it the brightest planet in our sky.
+  \item \textbf{Earth} is the largest terrestrial planet, at 1~AU. It has liquid water on its surface, a protective atmosphere, a strong magnetic field and plate tectonics. These conditions make it the only known planet with life. Its rotation and orbital periods define our day and year.
+  \item \textbf{Mars}, at 1.52~AU, is smaller than Earth and has a thin atmosphere of carbon dioxide, about 1\% of Earth's surface pressure. Its red colour comes from iron oxide dust. Mars has the largest volcano in the Solar System, Olympus Mons (about 22~km high), and a vast canyon system, Valles Marineris. Its polar caps contain water ice and carbon dioxide ice. Mars has two small moons, Phobos and Deimos, and shows evidence of ancient water flow. Rovers and orbiters continue to search for signs of past or present habitability.
+\end{itemize}
+
+\begin{keyidea}[Why Mercury is not the hottest planet]
+Mercury is closest to the Sun, but it has almost no atmosphere to trap heat, so its nights are extremely cold. Venus, though farther from the Sun, has a thick carbon-dioxide atmosphere that traps heat through the greenhouse effect, making its surface hotter than Mercury's.
+\end{keyidea}
+
+\section{The Jovian planets}
+
+The four outer planets---Jupiter, Saturn, Uranus and Neptune---are called \emph{Jovian} (Jupiter-like) planets. They are much larger and more massive than the terrestrial planets, have low densities, and are composed mainly of hydrogen, helium and ices rather than rock. They have many moons and ring systems. Jupiter and Saturn are \emph{gas giants}, dominated by hydrogen and helium; Uranus and Neptune are \emph{ice giants}, containing significant amounts of water, ammonia and methane ices.
+
+\begin{itemize}
+  \item \textbf{Jupiter} is the largest planet, with 318 Earth masses and 11 Earth radii. It orbits at 5.2~AU and rotates in under 10 hours, producing a visible bulge at its equator. Its atmosphere shows bands, zones and the Great Red Spot, a huge storm larger than Earth that has persisted for centuries. Jupiter has a strong magnetic field and dozens of moons, including the four Galilean moons (Io, Europa, Ganymede and Callisto) discovered by Galileo in 1610. Its gravity influences the asteroid belt and shields the inner Solar System from some comets.
+  \item \textbf{Saturn} is famous for its bright ring system, made of billions of particles of water ice and rock, ranging from dust grains to house-sized boulders. Its average density is only about $0.69$~g\,cm$^{-3}$, less than that of water. It orbits at 9.6~AU and has a large family of moons, including Titan, which has a thick nitrogen atmosphere and lakes of liquid methane and ethane, and Enceladus, which vents water vapour from a subsurface ocean.
+  \item \textbf{Uranus} orbits at 19.2~AU. Its axis is tilted by about $98^\circ$, so it is tipped almost on its side relative to its orbit; this produces extreme seasonal cycles. It has a blue-green colour due to methane in its atmosphere and a system of faint rings and moons.
+  \item \textbf{Neptune} is the farthest planet, at 30~AU. It has a deep blue colour, a dynamic atmosphere with the fastest winds in the Solar System (up to about $2000$~km\,h$^{-1}$), and a large moon, Triton, which orbits backwards (retrograde) and may be a captured Kuiper Belt object.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Selected properties of the eight planets. Distances are semi-major axes in AU; diameters and masses are relative to Earth; rotation is the sidereal rotation period. Moon counts are approximate and have increased as small moons are discovered.}
+\label{tab:planets}
+\begin{tabular}{@{}lrrrrll@{}}
+\toprule
+\textbf{Planet} & \textbf{Distance (AU)} & \textbf{Diameter (Earth=1)} & \textbf{Mass (Earth=1)} & \textbf{Rotation} & \textbf{Orbit} & \textbf{Moons} \\
+\midrule
+Mercury & 0.39 & 0.38 & 0.06 & 58.6 d & 88 d & 0 \\
+Venus & 0.72 & 0.95 & 0.82 & 243 d (retro) & 225 d & 0 \\
+Earth & 1.00 & 1.00 & 1.00 & 23 h 56 m & 365.25 d & 1 \\
+Mars & 1.52 & 0.53 & 0.11 & 24 h 37 m & 687 d & 2 \\
+Jupiter & 5.20 & 11.2 & 318 & 9 h 56 m & 11.9 yr & many \\
+Saturn & 9.58 & 9.45 & 95 & 10 h 42 m & 29.5 yr & many \\
+Uranus & 19.2 & 4.01 & 14.5 & 17 h 14 m & 84 yr & many \\
+Neptune & 30.1 & 3.88 & 17.1 & 16 h 06 m & 165 yr & many \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{worked}
+Earth receives about $1360$~W\,m$^{-2}$ of sunlight at the top of its atmosphere. Roughly how much sunlight per square metre would Mars receive at 1.52~AU?
+
+\textbf{Solution.} The intensity of sunlight falls as the inverse square of distance. Mars is 1.52 times farther from the Sun than Earth, so
+\[
+I_{\mathrm{Mars}}\approx I_{\mathrm{Earth}}\times\frac{1}{(1.52)^2}\approx 1360\times0.43\approx 585\ \mathrm{W\,m^{-2}}.
+\]
+Mars receives less than half the sunlight per square metre that Earth does, which is one reason its surface is colder.
+\end{worked}
+
+\begin{practice}
+\begin{enumerate}
+  \item Make a table comparing terrestrial and Jovian planets under the headings: size, density, composition, atmosphere, moons, rings.
+  \item How many planets are there in the Solar System? Name them in order from the Sun.
+  \item Why is Venus hotter than Mercury even though Mercury is closer to the Sun?
+  \item Describe two distinctive features of Jupiter and two of Saturn.
+  \item What is special about Uranus's rotation axis? What effect does this have on its seasons?
+  \item Why are Jupiter and Saturn called gas giants, while Uranus and Neptune are called ice giants?
+  \item What is the Great Red Spot? What are the Galilean moons?
+  \item Why do the terrestrial planets have solid surfaces while the giant planets do not?
+  \item If the Sun were a grapefruit 10~cm across, how far away would the Earth be in this scale model? (Use the real Sun's diameter of about $1.4\times10^6$~km and the Earth--Sun distance.)
+\end{enumerate}
+\end{practice}
+
+\section{Kepler's laws of planetary motion}
+
+In the early 17th century, Johannes Kepler used the detailed observations of Mars made by Tycho Brahe to deduce three laws that describe planetary motion. They are qualitative in this course, but the third law is simple enough to use quantitatively.
+
+\begin{itemize}
+  \item \textbf{First law (law of orbits):} every planet moves in an ellipse with the Sun at one focus. An ellipse is a flattened circle; its \emph{semi-major axis} $a$ is half the long diameter. The distance from the centre to a focus is $ae$, where $e$ is the eccentricity. A circle is the special case $e=0$. Most planetary orbits are nearly circular; for example, Earth's eccentricity is only 0.017.
+  \item \textbf{Second law (law of areas):} a line joining a planet to the Sun sweeps out equal areas in equal times. This means that a planet moves faster when it is near the Sun (perihelion) and slower when it is far from the Sun (aphelion). Earth is closest to the Sun in early January and moves slightly faster then.
+  \item \textbf{Third law (law of periods):} the square of the orbital period $T$ is proportional to the cube of the semi-major axis $a$:
+  \[
+  T^2 \propto a^3.
+  \]
+  If $T$ is measured in Earth years and $a$ in AU, the constant is 1, so $T^2=a^3$.
+\end{itemize}
+
+Kepler's laws were empirical: they described \emph{how} the planets move. It was Isaac Newton who explained \emph{why}. Newton's law of universal gravitation,
+\[
+F=G\frac{m_1m_2}{r^2},
+\]
+says that every mass attracts every other mass with a force proportional to the product of their masses and inversely proportional to the square of their separation. Combined with his laws of motion, this leads to elliptical orbits with the Sun at a focus, equal areas, and the third law. Gravity also explains the motion of moons, comets, asteroids, artificial satellites and even galaxies.
+
+\begin{worked}
+\begin{enumerate}
+  \item Use Kepler's third law to find the orbital period of Mars, given $a=1.52$~AU.
+  \item The orbital period of Jupiter is 11.86 years. Find its semi-major axis.
+\end{enumerate}
+
+\textbf{Solution.}
+\begin{enumerate}
+  \item $T^2=a^3=(1.52)^3=3.51$, so $T\approx\sqrt{3.51}=1.87$~years. Mars takes about 687 days.
+  \item $T^2=a^3$ gives $a=T^{2/3}=(11.86)^{2/3}\approx5.2$~AU.
+\end{enumerate}
+\end{worked}
+
+\begin{keyidea}[Reading Kepler's laws]
+The first law tells you the \emph{shape} (ellipse, Sun at a focus). The second tells you the \emph{speed} (faster near the Sun). The third tells you the \emph{timetable} ($T^2\propto a^3$). All three follow from Newton's law of gravity.
+\end{keyidea}
+
+\begin{practice}
+\begin{enumerate}
+  \item State Kepler's three laws in your own words.
+  \item Why does a planet move faster at perihelion than at aphelion?
+  \item An asteroid orbits at 2.8~AU. Estimate its orbital period.
+  \item A comet has a semi-major axis of 10~AU. Estimate its period.
+  \item Venus is at 0.72~AU. Estimate its orbital period and compare with the known value of 225 days.
+  \item If a planet were twice as far from the Sun as Earth, how many times longer would its year be?
+  \item What does Kepler's third law imply about the relation between orbital distance and orbital speed? (Hint: faster inner planets.)
+  \item How did Newton's law of gravitation explain Kepler's laws? Which of Kepler's laws follows most directly from the inverse-square force?
+  \item Why are most planetary orbits nearly circular, although Newton's laws permit highly elliptical orbits?
+\end{enumerate}
+\end{practice}
+
+\section{What is a planet?}
+
+Until 2006 there was no formal definition of a planet, and Pluto, discovered in 1930, was counted as the ninth planet. As astronomers discovered more and more icy bodies in the outer Solar System---some comparable in size to Pluto---it became necessary to define the term. In 2006 the International Astronomical Union defined a planet as a celestial body that:
+\begin{enumerate}
+  \item orbits the Sun;
+  \item has enough mass for its self-gravity to make it nearly round;
+  \item has cleared the neighbourhood around its orbit.
+\end{enumerate}
+
+Pluto fails the third condition: its orbit overlaps the Kuiper Belt, and its mass is much smaller than the combined mass of nearby bodies. It is therefore classified as a \emph{dwarf planet}, along with Ceres, Eris, Haumea and Makemake, and more objects are likely to be added. Pluto remains an important object of study: NASA's New Horizons spacecraft flew past it in 2015 and revealed a complex world with nitrogen-ice plains, mountains of water ice and a thin atmosphere.
+
+The current Solar System inventory includes eight planets, at least five dwarf planets, about 300 known moons (and more being discovered), millions of asteroids, and countless comets. The distinction between a planet and a dwarf planet is a matter of classification, not of scientific importance: small bodies can tell us a great deal about the early Solar System.
+
+\begin{didyouknow}
+Pluto's orbit is tilted by about $17^\circ$ relative to the ecliptic and is so eccentric that it sometimes comes closer to the Sun than Neptune. This does not make it a comet; it is a Kuiper Belt object. The New Horizons mission took about nine and a half years to reach it.
+\end{didyouknow}
+
+\begin{practice}
+\begin{enumerate}
+  \item State the three criteria for a planet adopted by the IAU in 2006.
+  \item Why was Pluto reclassified as a dwarf planet?
+  \item Name three other dwarf planets.
+  \item Why is the discovery of new Kuiper Belt objects relevant to the planet definition?
+  \item Is the Moon a planet? Explain.
+  \item Do you think Pluto should be considered a planet? Give arguments for and against. What does this debate tell you about scientific classification?
+\end{enumerate}
+\end{practice}
+
+\section{Summary}
+\begin{itemize}
+  \item The Sun contains $99.86\%$ of the Solar System's mass and is a G-type main-sequence star with a surface temperature near $5770$~K.
+  \item Its interior comprises a core, radiative zone and convective zone, surrounded by the photosphere, chromosphere and corona. Nuclear fusion in the core converts hydrogen to helium and supplies its energy.
+  \item Sunspots are cooler regions of strong magnetic field; their number varies with an 11-year solar cycle. Solar activity produces flares, coronal mass ejections, auroras and space weather.
+  \item The four terrestrial planets (Mercury, Venus, Earth, Mars) are small, rocky and dense. The four Jovian planets (Jupiter, Saturn, Uranus, Neptune) are large, gaseous or icy and have many moons and rings.
+  \item Kepler's laws describe planetary orbits as ellipses with the Sun at a focus, equal areas in equal times, and $T^2\propto a^3$. Newton's law of gravitation explains them.
+  \item The IAU defines a planet as a body that orbits the Sun, is round under its own gravity, and has cleared its orbital neighbourhood. Pluto is a dwarf planet.
+\end{itemize}
+
+\section*{Key terms}
+\noindent\textbf{Astronomical unit}, \textbf{photosphere}, \textbf{chromosphere}, \textbf{corona}, \textbf{convective zone}, \textbf{radiative zone}, \textbf{core}, \textbf{nuclear fusion}, \textbf{sunspot}, \textbf{solar cycle}, \textbf{solar wind}, \textbf{coronal mass ejection}, \textbf{terrestrial planet}, \textbf{Jovian planet}, \textbf{gas giant}, \textbf{ice giant}, \textbf{Kepler's laws}, \textbf{semi-major axis}, \textbf{eccentricity}, \textbf{perihelion}, \textbf{aphelion}, \textbf{dwarf planet}.
+
+\section*{Answers to selected problems}
+\textbf{Practice Problems 3.1.} (1) Core (fusion, $\sim15$ million K); radiative zone (energy transported by radiation); convective zone (energy transported by convection); photosphere (visible surface); chromosphere (thin atmosphere); corona (hot extended outer atmosphere). (2) Nuclear fusion; high temperature is needed to overcome electrostatic repulsion. (3) They are cooler ($\sim4000$--$4500$~K) than the surrounding photosphere; they are not truly cold. (4) About 11 years. (5) Auroras; disruption of satellites, communication, power grids. (6) It is a typical main-sequence star of its mass and age; it is more massive than the majority of stars, which are red dwarfs. (7) About 4.2 hours.
+
+\textbf{Practice Problems 3.2.} (2) Eight: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. (3) Venus has a thick CO$_2$ atmosphere and a strong greenhouse effect; Mercury has almost no atmosphere. (4) Jupiter: Great Red Spot, strong magnetic field, fast rotation, Galilean moons. Saturn: prominent rings, low density, Titan and Enceladus. (5) Tilt about $98^\circ$; extreme seasons, each pole receives long periods of sunlight and darkness. (6) Gas giants are dominated by H and He; ice giants contain large amounts of water, ammonia and methane ices. (7) A long-lived storm in Jupiter's atmosphere; Io, Europa, Ganymede and Callisto. (8) Terrestrial planets accreted from rock and metal close to the Sun; giant planets formed beyond the frost line where ices could condense and grew massive enough to capture hydrogen and helium. (9) Scale factor $=10\ \mathrm{cm}/(1.4\times10^{11}\ \mathrm{cm})\approx7\times10^{-11}$; Earth--Sun distance becomes $1.5\times10^{13}\ \mathrm{cm}\times7\times10^{-11}\approx10$~m, in agreement with the 11~m scale model above (the exact value depends on the size assumed for the grapefruit).
+
+\textbf{Practice Problems 3.3.} (3) $T=2.8^{3/2}\approx4.7$ years. (4) $T=10^{3/2}\approx31.6$ years. (5) $T=0.72^{3/2}\approx0.61$ years $\approx223$ days. (6) $T=2^{3/2}\approx2.83$ times longer. (7) Inner planets have shorter periods and higher orbital speeds. (9) Many orbits are nearly circular because the planets formed from a disk of gas and dust with relatively low eccentricity; subsequent gravitational interactions can increase eccentricity.
+
+\textbf{Practice Problems 3.4.} (1) Orbits the Sun; round under self-gravity; has cleared its orbital neighbourhood. (2) It has not cleared its neighbourhood and shares its orbital region with other Kuiper Belt objects. (3) Ceres, Eris, Haumea, Makemake. (4) The discovery of many similar bodies showed that Pluto is one of a population, not a unique planet. (5) No: the Moon orbits the Earth, not the Sun; it is a satellite. (6) Open discussion: Pluto is round, orbits the Sun, and has a complex geology; but it has not cleared its orbit. Classification reflects the need for categories that group similar objects.
+
+\section*{Further reading and viewing}
+\begin{itemize}
+  \item J.~M. Pasachoff and A.~Filippenko, \emph{The Cosmos}, chapters on the Sun and the Solar System.
+  \item NASA Solar System Exploration (\url{solarsystem.nasa.gov}) for images and mission updates.
+  \item ISRO Aditya-L1 and Chandrayaan mission pages (\url{www.isro.gov.in}).
+  \item B.~W. Carroll and D.~A. Ostlie, \emph{An Introduction to Modern Astrophysics}, qualitative sections on the Sun and Kepler's laws.
+\end{itemize}

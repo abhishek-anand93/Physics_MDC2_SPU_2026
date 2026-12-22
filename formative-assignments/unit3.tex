@@ -1,0 +1,198 @@
+% ======================================================================
+%  FORMATIVE ASSIGNMENT 3 -- UNIT III
+%  BPHYS-MDC-201: Astronomy and Astrophysics
+%  Compile with: pdflatex unit3.tex  (run twice)
+% ======================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[a4paper,margin=2.0cm,top=2.0cm,bottom=2.0cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{booktabs,tabularx}
+\usepackage{hyperref}
+
+\definecolor{spublue}{RGB}{16,48,96}
+\definecolor{spugold}{RGB}{183,132,34}
+\hypersetup{colorlinks=true,linkcolor=spublue,urlcolor=spublue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Formative Assignment 3}
+\fancyhead[R]{\small BPHYS-MDC-201}
+\fancyfoot[L]{\tiny\itshape Independent study material --- not affiliated with SPU Mandi}
+\fancyfoot[C]{\small Page \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newtcolorbox{instructions}{
+  enhanced,breakable,colback=spublue!5,colframe=spublue,
+  title={Instructions},fonttitle=\bfseries,coltitle=white,
+  arc=2mm,left=3mm,right=3mm,top=2mm,bottom=2mm,
+  before upper={\small}
+}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Astronomy and Astrophysics}\\[2pt]
+{\small BPHYS-MDC-201 \quad$\cdot$\quad B.Sc. Physics (Major), Semester II (MDC)}\\[2pt]
+{\small Based on the syllabus provided by Sardar Patel University, Mandi}\\[8pt]
+{\large\bfseries Formative Assignment 3}\\[3pt]
+{\large Unit III: Galaxies and Cosmology}\\[4pt]
+{\small Time: 45 minutes \quad$\cdot$\quad Maximum marks: 30}\\[4pt]
+{\small\itshape Independent, unofficial study material.}\\[1pt]
+{\small\itshape Not affiliated with, sponsored by, or endorsed by Sardar Patel University, Mandi.}\\[1pt]
+{\small\itshape Prepared with AI assistance: DeepSeek's \texttt{deepseek-flash} model via DeepSeek Harness 0.3.0-rc.4.}
+\end{center}
+
+\vspace{0.2cm}
+\noindent\textbf{Name:} \rule{5.0cm}{0.4pt}\qquad
+\textbf{Roll No.:} \rule{3.0cm}{0.4pt}\qquad
+\textbf{Date:} \rule{2.3cm}{0.4pt}
+
+\begin{instructions}
+\begin{itemize}
+  \item This is an independent formative assignment prepared in accordance with the syllabus provided by Sardar Patel University, Mandi. It is not an official University examination or assessment.
+  \item Attempt \textbf{all} questions. Section D has an internal choice: answer \textbf{either} (a) \textbf{or} (b).
+  \item The marks for each question are indicated in the section headings.
+  \item Write clearly and use diagrams wherever they help your answer.
+  \item It is intended to give you feedback on your understanding; explain your reasoning, not just the final answer.
+\end{itemize}
+\end{instructions}
+
+\vspace{0.2cm}
+\textcolor{spublue}{\rule{\linewidth}{0.8pt}}
+
+\section*{Section A: Multiple Choice Questions \hfill (6 $\times$ 1 = 6 marks)}
+\begin{enumerate}[label=\textbf{A\arabic*.},leftmargin=2.4em,itemsep=4pt]
+  \item The Sun is approximately how far from the centre of the Milky Way?
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item 8 parsecs
+    \item 8 kiloparsecs
+    \item 100 kiloparsecs
+    \item 1 light-year
+  \end{enumerate}
+  \item Which type of galaxy has a smooth, nearly featureless appearance and is dominated by old stars with little cold gas?
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item Spiral
+    \item Elliptical
+    \item Irregular
+    \item Barred spiral
+  \end{enumerate}
+  \item Which observation is the strongest evidence for dark matter in spiral galaxies?
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item Flat rotation curves
+    \item The colour of the bulge
+    \item The number of detected stars
+    \item The temperature of the CMB
+  \end{enumerate}
+  \item The temperature of the cosmic microwave background today is about
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item 2.7 K
+    \item 3000 K
+    \item 13.8 K
+    \item 100,000 K
+  \end{enumerate}
+  \item Hubble's law is expressed as
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item $v=H_0d$
+    \item $F=ma$
+    \item $E=mc^2$
+    \item $T^2\propto a^3$
+  \end{enumerate}
+  \item The age of the universe is approximately
+  \begin{enumerate}[label=(\alph*),leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+    \item 4.6 billion years
+    \item 13.8 billion years
+    \item 100 billion years
+    \item 1 million years
+  \end{enumerate}
+\end{enumerate}
+
+\section*{Section B: Very Short Answers \hfill (4 $\times$ 2 = 8 marks)}
+\begin{enumerate}[label=\textbf{B\arabic*.},leftmargin=2.4em,itemsep=6pt]
+  \item What is the interstellar medium? Name any two of its phases. \hfill (2)
+  \item What is dark matter? Give one piece of evidence for its existence. \hfill (2)
+  \item What is the cosmic microwave background? Why is it at a temperature of about 2.7~K today? \hfill (2)
+  \item What is the habitable zone? Name one condition necessary for habitability and one possible biosignature. \hfill (2)
+\end{enumerate}
+
+\section*{Section C: Short Answers \hfill (3 $\times$ 3 = 9 marks)}
+\begin{enumerate}[label=\textbf{C\arabic*.},leftmargin=2.4em,itemsep=6pt]
+  \item Describe three important pieces of evidence for the Big Bang model. \hfill (3)
+  \item Describe the three main types of galaxies, giving one characteristic of each. Where does the Milky Way fit in this classification? \hfill (3)
+  \item Explain any two methods used to detect exoplanets. \hfill (3)
+\end{enumerate}
+
+\section*{Section D: Long Answer \hfill (1 $\times$ 7 = 7 marks)}
+\begin{enumerate}[label=\textbf{D\arabic*.},leftmargin=2.4em,itemsep=6pt]
+  \item Answer \textbf{either} (a) \textbf{or} (b). \hfill (7)
+  \begin{enumerate}[label=(\alph*),leftmargin=1.8em,itemsep=4pt,topsep=4pt]
+    \item Explain the evidence for dark matter on the scale of galaxies and galaxy clusters. Describe the present-day composition of the universe (ordinary matter, dark matter and dark energy) and how the accelerating expansion was discovered.
+    \item Describe India's contributions to astronomy, from the ancient period to modern times. Your answer should include Aryabhata, the Jantar Mantar, and at least three modern ISRO missions or Indian astronomical facilities.
+  \end{enumerate}
+\end{enumerate}
+
+\newpage
+\section*{Marking Scheme and Answer Key (Instructor Copy)}
+
+\noindent\emph{Award marks for correct reasoning and clear explanation, not only for exact wording. The scheme indicates the main points expected.}
+
+\subsection*{Section A (6 marks)}
+\begin{center}
+\small
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+\textbf{A1} & \textbf{A2} & \textbf{A3} & \textbf{A4} & \textbf{A5} & \textbf{A6} \\
+\midrule
+(b) & (b) & (a) & (a) & (a) & (b) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Section B (2 marks each)}
+\begin{itemize}
+  \item \textbf{B1.} The ISM is the gas and dust between stars (1). Any two phases: molecular clouds, neutral atomic hydrogen (H~I), warm ionised gas (H~II regions), hot ionised gas (1).
+  \item \textbf{B2.} Dark matter is matter that does not emit or absorb light but is inferred from its gravity (1). Evidence: flat galaxy rotation curves, galaxy cluster velocities, gravitational lensing, or the CMB (1).
+  \item \textbf{B3.} The CMB is the relic radiation released at recombination, about 380,000 years after the Big Bang (1). Expansion of the universe has stretched and cooled it from about 3000~K to 2.725~K (1).
+  \item \textbf{B4.} The habitable zone is the region around a star where liquid water could exist on a planet's surface (1). A condition: suitable atmosphere, sufficient mass, water, stable climate or magnetic field. A biosignature: oxygen/ozone or methane (especially in disequilibrium); carbon dioxide and water are habitability indicators rather than biosignatures by themselves (1).
+\end{itemize}
+
+\subsection*{Section C (3 marks each)}
+\begin{itemize}
+  \item \textbf{C1.} Any three, with brief explanation: (i) Hubble expansion; (ii) cosmic microwave background; (iii) abundances of light elements (Big Bang nucleosynthesis); (iv) large-scale structure / oldest stars. 3 marks, 1 each.
+  \item \textbf{C2.} Spiral: disc, arms, gas and star formation; elliptical: smooth, old stars, little gas; irregular: no regular shape, often small and gas-rich. Milky Way is a barred spiral (SBbc). 3 marks.
+  \item \textbf{C3.} Any two methods with principle: radial velocity (stellar wobble, Doppler shift; minimum mass and period); transit (dip in brightness; radius ratio and period); microlensing; direct imaging; astrometry. 3 marks (about 1.5 marks per method).
+\end{itemize}
+
+\subsection*{Section D (7 marks; answer either (a) or (b))}
+\textbf{D1(a) Dark matter and the composition of the universe:}
+\begin{itemize}
+  \item Flat rotation curves of spiral galaxies imply mass beyond visible stars (2).
+  \item Galaxy clusters: Zwicky's velocities, hot intracluster gas and gravitational lensing show too much mass (2).
+  \item Composition: about 68\% dark energy, 27\% dark matter and 5\% ordinary matter (1).
+  \item Accelerating expansion discovered in 1998 using distant Type Ia supernovae as standard candles; Nobel Prize 2011 (1).
+  \item Clear explanation of why dark energy is needed for acceleration (1).
+\end{itemize}
+
+\noindent\textbf{D1(b) India's contributions to astronomy:}
+\begin{itemize}
+  \item Aryabhata: Earth's rotation, explanation of eclipses, sidereal day, trigonometric methods (1).
+  \item Jantar Mantar: masonry observatories of Jai Singh~II, Samrat Yantra and other instruments (1).
+  \item ISRO and early missions: Aryabhata (1975), Chandrayaan-1 (2008, water on Moon) (1).
+  \item Mangalyaan (2013--14), first Mars mission on first attempt; Chandrayaan-3 (2023, south pole landing) (1).
+  \item AstroSat (2015) and Aditya-L1 (2023) (1).
+  \item Ground facilities such as GMRT, Hanle/Devasthal telescopes, LIGO-India (1).
+  \item Coherent structure and scientific significance (1).
+\end{itemize}
+
+\vfill
+\noindent\emph{Total: 30 marks.}
+
+\end{document}
